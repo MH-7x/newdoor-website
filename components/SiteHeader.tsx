@@ -606,15 +606,18 @@ export function SiteHeader() {
                 <span>WhatsApp</span>
               </a>
             </div>
-            <p className="pt-1 text-center text-xs text-[#5F6367]">
-              <a href={PHONE_HREF} className="font-semibold text-[#191919]">
-                {PHONE_DISPLAY}
-              </a>{" "}
-              ·{" "}
-              <a href={EMAIL_HREF} className="break-all hover:underline">
-                {EMAIL_ADDRESS}
-              </a>
-            </p>
+            <div className="pt-1 text-center text-xs text-[#5F6367] space-y-0.5">
+              <p>
+                <a href={PHONE_HREF} className="font-semibold text-[#191919]">
+                  {PHONE_DISPLAY}
+                </a>
+              </p>
+              <p>
+                <a href={EMAIL_HREF} className="hover:underline">
+                  {EMAIL_ADDRESS}
+                </a>
+              </p>
+            </div>
           </div>
         </div>
       </div>

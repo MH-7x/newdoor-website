@@ -55,26 +55,26 @@ export function CtaBand({
                 </div>
               </div>
 
-              <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col xl:flex-row lg:justify-end gap-3">
+              <div className="lg:col-span-5 flex flex-col sm:flex-row sm:flex-wrap lg:justify-end gap-3">
                 <a
                   href={PHONE_HREF}
-                  className="inline-flex items-center justify-center gap-2 bg-[#FFAD2B] text-[#191919] hover:bg-[#E8991A] transition-colors font-semibold text-base px-6 min-h-[52px]"
+                  className="inline-flex items-center justify-center gap-2 bg-[#FFAD2B] text-[#191919] hover:bg-[#E8991A] transition-colors font-semibold text-base px-5 min-h-[52px] whitespace-nowrap"
                 >
-                  <PhoneIcon className="w-5 h-5" />
+                  <PhoneIcon className="w-5 h-5 shrink-0" />
                   <span>Call {PHONE_DISPLAY}</span>
                 </a>
                 <a
                   href={WHATSAPP_HREF}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-[#0F766B] text-white hover:bg-[#0B5C53] transition-colors font-semibold text-base px-6 min-h-[52px]"
+                  className="inline-flex items-center justify-center gap-2 bg-[#0F766B] text-white hover:bg-[#0B5C53] transition-colors font-semibold text-base px-5 min-h-[52px] whitespace-nowrap"
                 >
-                  <WhatsAppIcon className="w-5 h-5" />
+                  <WhatsAppIcon className="w-5 h-5 shrink-0" />
                   <span>WhatsApp Us</span>
                 </a>
                 <Link
                   href="/contact-us"
-                  className="inline-flex items-center justify-center border-2 border-[#FFAD2B] text-[#FFAD2B] hover:bg-[#FFAD2B] hover:text-[#191919] transition-colors font-semibold text-base px-6 min-h-[52px]"
+                  className="inline-flex items-center justify-center border-2 border-[#FFAD2B] text-[#FFAD2B] hover:bg-[#FFAD2B] hover:text-[#191919] transition-colors font-semibold text-base px-5 min-h-[52px] whitespace-nowrap"
                 >
                   Get a Quote
                 </Link>
