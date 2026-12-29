@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  ClockIcon,
   PhoneIcon,
   MailIcon,
   MapPinIcon,
@@ -8,6 +7,11 @@ import {
   CloseIcon,
   ChevronDownIcon,
   WhatsAppIcon,
+  ClockIcon,
+  TruckIcon,
+  CompassIcon,
+  VillaIcon,
+  ClipboardIcon,
 } from "@/components/Icons";
 import {
   EMAIL_ADDRESS,
@@ -20,34 +24,8 @@ import {
 export function SiteHeader() {
   return (
     <>
-      {/* Desktop Top Utility Bar */}
-      <div className="hidden lg:block bg-[#191919] text-white text-sm border-b border-[#2C2C2C]">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 h-10 flex items-center justify-between gap-6">
-          <div className="flex items-center gap-6">
-            <span className="inline-flex items-center gap-2 text-[#E5E7E9]">
-              <ClockIcon className="w-4 h-4 text-[#FFAD2B]" />
-              Open 24 hours
-            </span>
-            <a
-              href={PHONE_HREF}
-              className="inline-flex items-center gap-2 text-white hover:text-[#FFAD2B] transition-colors font-medium"
-            >
-              <PhoneIcon className="w-4 h-4 text-[#FFAD2B]" />
-              {PHONE_DISPLAY}
-            </a>
-          </div>
-          <a
-            href={EMAIL_HREF}
-            className="inline-flex items-center gap-2 text-[#E5E7E9] hover:text-[#FFAD2B] transition-colors"
-          >
-            <MailIcon className="w-4 h-4 text-[#FFAD2B]" />
-            {EMAIL_ADDRESS}
-          </a>
-        </div>
-      </div>
-
-      {/* Desktop Brand & Contact Boxes Bar (inspired by header.png) */}
-      <div className="hidden lg:block bg-white border-b border-[#DFE1E4]">
+      {/* Desktop Brand & Contact Boxes Bar (top bar removed per user request) */}
+      <div className="hidden lg:block bg-white border-t-[3px] border-t-[#FFAD2B] border-b border-b-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-6 lg:px-8 py-4 flex items-center justify-between gap-8">
           <Link
             href="/"
@@ -73,7 +51,7 @@ export function SiteHeader() {
                 <PhoneIcon className="w-5 h-5" />
               </span>
               <span className="leading-tight">
-                <span className="block text-xs text-[#5F6367]">Call 24 hours</span>
+                <span className="block text-xs text-[#5F6367]">Open 24 hours</span>
                 <span className="block text-sm font-semibold text-[#191919]">
                   {PHONE_DISPLAY}
                 </span>
@@ -115,9 +93,9 @@ export function SiteHeader() {
 
       {/* Sticky Navigation Header (Desktop Nav Row + Mobile Compact Bar) */}
       <header className="sticky top-0 z-30 bg-white border-b border-[#DFE1E4] shadow-[0_1px_4px_rgba(25,25,25,0.06)]">
-        {/* Mobile Header (< 1024px) */}
+        {/* Mobile Header (< 1024px): Logo left + clean 3-line icon right (no call button, no "Menu" text, no dark box) */}
         <div className="lg:hidden border-t-[3px] border-[#FFAD2B]">
-          <div className="px-4 h-17 flex items-center justify-between gap-2">
+          <div className="px-4 h-16 flex items-center justify-between gap-3">
             <Link
               href="/"
               className="shrink-0 inline-flex items-center"
@@ -127,31 +105,20 @@ export function SiteHeader() {
               <img
                 src="/images/logo.svg"
                 alt="NewDoor Movers and Packers"
-                width={152}
-                height={32}
-                className="h-8 w-auto"
+                width={160}
+                height={34}
+                className="h-8.5 w-auto"
               />
             </Link>
 
-            <div className="flex items-center gap-2">
-              <a
-                href={PHONE_HREF}
-                className="inline-flex items-center justify-center gap-1.5 bg-[#FFAD2B] text-[#191919] hover:bg-[#E8991A] transition-colors font-semibold text-sm px-3.5 min-h-[48px]"
-                aria-label="Call NewDoor Movers and Packers on 054 707 0472"
-              >
-                <PhoneIcon className="w-4 h-4" />
-                <span>Call</span>
-              </a>
-              <button
-                type="button"
-                popoverTarget="mobile-nav"
-                className="inline-flex items-center justify-center gap-1.5 bg-[#191919] text-white hover:bg-[#2E2E2E] transition-colors font-semibold text-sm px-3.5 min-h-[48px] cursor-pointer"
-                aria-label="Open menu"
-              >
-                <MenuIcon className="w-5 h-5" />
-                <span>Menu</span>
-              </button>
-            </div>
+            <button
+              type="button"
+              popoverTarget="mobile-nav"
+              className="inline-flex items-center justify-center w-12 h-12 -mr-2 text-[#191919] hover:text-[#E8991A] transition-colors cursor-pointer bg-transparent"
+              aria-label="Open menu"
+            >
+              <MenuIcon className="w-7 h-7" />
+            </button>
           </div>
         </div>
 
@@ -416,196 +383,235 @@ export function SiteHeader() {
         </div>
       </header>
 
-      {/* Native HTML Popover Mobile Menu (plain <a> links so navigation closes cleanly) */}
+      {/* Improved Native HTML Popover Mobile Sidebar (plain <a> links so navigation closes cleanly) */}
       <div id="mobile-nav" popover="auto" aria-label="Mobile navigation">
-        <div className="flex items-center justify-between px-5 py-4 border-b border-[#DFE1E4] bg-[#191919] text-white">
-          {/* Plain <a> inside native popover so navigation closes the menu */}
-          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-          <a href="/" aria-label="NewDoor Movers and Packers — Home">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/images/logo-white.svg"
-              alt="NewDoor Movers and Packers"
-              width={140}
-              height={30}
-              className="h-7 w-auto"
-            />
-          </a>
-          <button
-            type="button"
-            popoverTarget="mobile-nav"
-            popoverTargetAction="hide"
-            className="inline-flex items-center justify-center w-12 h-12 text-white hover:text-[#FFAD2B] cursor-pointer"
-            aria-label="Close menu"
-          >
-            <CloseIcon className="w-6 h-6" />
-          </button>
-        </div>
+        <div className="flex flex-col min-h-full bg-white">
+          {/* Sidebar Top Brand Bar */}
+          <div className="flex items-center justify-between px-5 py-4 bg-[#191919] text-white border-b-[3px] border-[#FFAD2B]">
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <a href="/" aria-label="NewDoor Movers and Packers — Home">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src="/images/logo-white.svg"
+                alt="NewDoor Movers and Packers"
+                width={145}
+                height={31}
+                className="h-7.5 w-auto"
+              />
+            </a>
+            <button
+              type="button"
+              popoverTarget="mobile-nav"
+              popoverTargetAction="hide"
+              className="inline-flex items-center justify-center w-11 h-11 -mr-2 text-white hover:text-[#FFAD2B] transition-colors cursor-pointer"
+              aria-label="Close menu"
+            >
+              <CloseIcon className="w-6 h-6" />
+            </button>
+          </div>
 
-        <nav aria-label="Mobile menu links" className="p-5 divide-y divide-[#DFE1E4]">
-          {/* Plain <a> inside native popover so navigation closes the menu */}
-          {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
-          <a
-            href="/"
-            className="flex items-center min-h-[48px] text-base font-semibold text-[#191919]"
-          >
-            Home
-          </a>
+          {/* Quick Status Strip */}
+          <div className="px-5 py-3 bg-[#F2F2F2] border-b border-[#DFE1E4] flex items-center justify-between text-xs font-medium text-[#191919]">
+            <span className="inline-flex items-center gap-1.5">
+              <ClockIcon className="w-3.5 h-3.5 text-[#191919]" />
+              Open 24 hours
+            </span>
+            <span className="inline-flex items-center gap-1.5 text-[#5F6367]">
+              <MapPinIcon className="w-3.5 h-3.5 text-[#191919]" />
+              Al Quoz, Dubai
+            </span>
+          </div>
 
-          <details className="py-1">
-            <summary className="flex items-center justify-between min-h-[48px] text-base font-semibold text-[#191919] cursor-pointer">
-              <span>Services</span>
-              <ChevronDownIcon className="nd-chevron w-5 h-5 text-[#5F6367] transition-transform" />
-            </summary>
-            <div className="pl-3 pb-3 flex flex-col gap-1">
-              <a href="/services" className="py-2 text-sm font-semibold text-[#191919] underline decoration-[#FFAD2B] decoration-2 underline-offset-4">
-                All services
+          {/* Primary Navigation List */}
+          <nav
+            aria-label="Mobile menu links"
+            className="flex-1 px-4 py-3 space-y-1 overflow-y-auto"
+          >
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+            <a
+              href="/"
+              className="flex items-center gap-3 px-3 min-h-[48px] text-[15px] font-semibold text-[#191919] hover:bg-[#F2F2F2] transition-colors"
+            >
+              <VillaIcon className="w-5 h-5 text-[#5F6367] shrink-0" />
+              <span>Home</span>
+            </a>
+
+            <details className="group">
+              <summary className="flex items-center justify-between px-3 min-h-[48px] text-[15px] font-semibold text-[#191919] hover:bg-[#F2F2F2] transition-colors cursor-pointer">
+                <span className="inline-flex items-center gap-3">
+                  <TruckIcon className="w-5 h-5 text-[#5F6367] shrink-0" />
+                  <span>Services</span>
+                </span>
+                <ChevronDownIcon className="nd-chevron w-4 h-4 text-[#5F6367] transition-transform" />
+              </summary>
+              <div className="ml-5 pl-4 my-1.5 border-l-2 border-[#FFAD2B] flex flex-col gap-0.5">
+                <a
+                  href="/services"
+                  className="py-2 text-sm font-semibold text-[#191919]"
+                >
+                  All moving services
+                </a>
+                <a href="/villa-movers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Villa Movers in Dubai
+                </a>
+                <a href="/apartment-movers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Apartment Movers in Dubai
+                </a>
+                <a href="/house-movers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  House Movers in Dubai
+                </a>
+                <a href="/local-movers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Local Movers in Dubai
+                </a>
+                <a href="/office-movers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Office Movers in Dubai
+                </a>
+                <a href="/furniture-movers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Furniture Movers in Dubai
+                </a>
+                <a href="/cheap-movers-and-packers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Cheap Movers and Packers in Dubai
+                </a>
+                <a href="/piano-movers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Piano Movers in Dubai
+                </a>
+                <a href="/safe-movers-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Safe Movers in Dubai
+                </a>
+                <a href="/furniture-storage-in-dubai" className="py-2 text-sm text-[#5F6367] hover:text-[#191919]">
+                  Furniture Storage in Dubai
+                </a>
+              </div>
+            </details>
+
+            <details className="group">
+              <summary className="flex items-center justify-between px-3 min-h-[48px] text-[15px] font-semibold text-[#191919] hover:bg-[#F2F2F2] transition-colors cursor-pointer">
+                <span className="inline-flex items-center gap-3">
+                  <CompassIcon className="w-5 h-5 text-[#5F6367] shrink-0" />
+                  <span>Areas</span>
+                </span>
+                <ChevronDownIcon className="nd-chevron w-4 h-4 text-[#5F6367] transition-transform" />
+              </summary>
+              <div className="ml-5 pl-4 my-1.5 border-l-2 border-[#FFAD2B] flex flex-col gap-0.5">
+                <p className="pt-1 pb-1 text-xs font-semibold text-[#5F6367]">
+                  Dubai communities
+                </p>
+                <a href="/movers-and-packers-in-palm-jumeirah" className="py-1.5 text-sm text-[#191919]">
+                  Palm Jumeirah
+                </a>
+                <a href="/movers-and-packers-in-business-bay" className="py-1.5 text-sm text-[#191919]">
+                  Business Bay
+                </a>
+                <a href="/movers-and-packers-in-jvc" className="py-1.5 text-sm text-[#191919]">
+                  JVC
+                </a>
+                <a href="/movers-and-packers-in-the-greens" className="py-1.5 text-sm text-[#191919]">
+                  The Greens
+                </a>
+                <a href="/movers-and-packers-in-jlt" className="py-1.5 text-sm text-[#191919]">
+                  JLT
+                </a>
+                <a href="/movers-and-packers-in-arabian-ranches" className="py-1.5 text-sm text-[#191919]">
+                  Arabian Ranches
+                </a>
+                <a href="/movers-and-packers-in-al-barsha" className="py-1.5 text-sm text-[#191919]">
+                  Al Barsha
+                </a>
+                <a href="/movers-and-packers-in-al-warqa" className="py-1.5 text-sm text-[#191919]">
+                  Al Warqa
+                </a>
+                <a href="/movers-and-packers-in-burj-khalifa" className="py-1.5 text-sm text-[#191919]">
+                  Burj Khalifa
+                </a>
+                <a href="/movers-and-packers-in-emirates-hills" className="py-1.5 text-sm text-[#191919]">
+                  Emirates Hills
+                </a>
+                <a href="/movers-and-packers-in-damac-hills" className="py-1.5 text-sm text-[#191919]">
+                  Damac Hills
+                </a>
+                <a href="/movers-and-packers-in-mira" className="py-1.5 text-sm text-[#191919]">
+                  Mira
+                </a>
+                <a href="/movers-and-packers-in-al-khawaneej" className="py-1.5 text-sm text-[#191919]">
+                  Al Khawaneej
+                </a>
+                <a
+                  href="/services#areas-we-serve"
+                  className="py-2 text-sm font-semibold text-[#191919] underline decoration-[#FFAD2B] decoration-2 underline-offset-4"
+                >
+                  See all areas
+                </a>
+
+                <p className="pt-2.5 pb-1 text-xs font-semibold text-[#5F6367]">
+                  Other emirates
+                </p>
+                <a href="/movers-and-packers-in-sharjah" className="py-1.5 text-sm text-[#191919]">
+                  Sharjah
+                </a>
+                <a href="/movers-and-packers-in-al-ain" className="py-1.5 text-sm text-[#191919]">
+                  Al Ain
+                </a>
+                <a href="/movers-and-packers-in-ras-al-khaimah" className="py-1.5 text-sm text-[#191919]">
+                  Ras Al Khaimah
+                </a>
+                <a href="/movers-and-packers-in-fujairah" className="py-1.5 text-sm text-[#191919]">
+                  Fujairah
+                </a>
+                <a href="/movers-and-packers-in-al-ghadeer" className="py-1.5 text-sm text-[#191919]">
+                  Al Ghadeer
+                </a>
+              </div>
+            </details>
+
+            <a
+              href="/about-us"
+              className="flex items-center gap-3 px-3 min-h-[48px] text-[15px] font-semibold text-[#191919] hover:bg-[#F2F2F2] transition-colors"
+            >
+              <ClipboardIcon className="w-5 h-5 text-[#5F6367] shrink-0" />
+              <span>About</span>
+            </a>
+
+            <a
+              href="/contact-us"
+              className="flex items-center gap-3 px-3 min-h-[48px] text-[15px] font-semibold text-[#191919] hover:bg-[#F2F2F2] transition-colors"
+            >
+              <MailIcon className="w-5 h-5 text-[#5F6367] shrink-0" />
+              <span>Contact</span>
+            </a>
+          </nav>
+
+          {/* Anchored Action Footer inside Sidebar */}
+          <div className="p-5 bg-[#F2F2F2] border-t border-[#DFE1E4] space-y-2.5">
+            <a
+              href="/contact-us"
+              className="w-full inline-flex items-center justify-center bg-[#FFAD2B] text-[#191919] hover:bg-[#E8991A] transition-colors font-semibold text-[15px] min-h-[48px]"
+            >
+              Get a Quote
+            </a>
+            <div className="grid grid-cols-2 gap-2.5">
+              <a
+                href={PHONE_HREF}
+                className="inline-flex items-center justify-center gap-2 bg-[#191919] text-white hover:bg-[#2E2E2E] transition-colors font-semibold text-sm min-h-[48px]"
+              >
+                <PhoneIcon className="w-4 h-4 text-[#FFAD2B]" />
+                <span>Call</span>
               </a>
-              <a href="/villa-movers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Villa Movers in Dubai
-              </a>
-              <a href="/apartment-movers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Apartment Movers in Dubai
-              </a>
-              <a href="/house-movers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                House Movers in Dubai
-              </a>
-              <a href="/local-movers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Local Movers in Dubai
-              </a>
-              <a href="/office-movers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Office Movers in Dubai
-              </a>
-              <a href="/furniture-movers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Furniture Movers in Dubai
-              </a>
-              <a href="/cheap-movers-and-packers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Cheap Movers and Packers in Dubai
-              </a>
-              <a href="/piano-movers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Piano Movers in Dubai
-              </a>
-              <a href="/safe-movers-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Safe Movers in Dubai
-              </a>
-              <a href="/furniture-storage-in-dubai" className="py-2 text-sm text-[#5F6367]">
-                Furniture Storage in Dubai
+              <a
+                href={WHATSAPP_HREF}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 bg-[#0F766B] text-white hover:bg-[#0B5C53] transition-colors font-semibold text-sm min-h-[48px]"
+              >
+                <WhatsAppIcon className="w-4 h-4" />
+                <span>WhatsApp</span>
               </a>
             </div>
-          </details>
-
-          <details className="py-1">
-            <summary className="flex items-center justify-between min-h-[48px] text-base font-semibold text-[#191919] cursor-pointer">
-              <span>Areas</span>
-              <ChevronDownIcon className="nd-chevron w-5 h-5 text-[#5F6367] transition-transform" />
-            </summary>
-            <div className="pl-3 pb-3 flex flex-col gap-1">
-              <p className="pt-2 pb-1 text-xs font-semibold text-[#5F6367]">
-                Dubai communities
-              </p>
-              <a href="/movers-and-packers-in-palm-jumeirah" className="py-1.5 text-sm text-[#191919]">
-                Palm Jumeirah
-              </a>
-              <a href="/movers-and-packers-in-business-bay" className="py-1.5 text-sm text-[#191919]">
-                Business Bay
-              </a>
-              <a href="/movers-and-packers-in-jvc" className="py-1.5 text-sm text-[#191919]">
-                JVC
-              </a>
-              <a href="/movers-and-packers-in-the-greens" className="py-1.5 text-sm text-[#191919]">
-                The Greens
-              </a>
-              <a href="/movers-and-packers-in-jlt" className="py-1.5 text-sm text-[#191919]">
-                JLT
-              </a>
-              <a href="/movers-and-packers-in-arabian-ranches" className="py-1.5 text-sm text-[#191919]">
-                Arabian Ranches
-              </a>
-              <a href="/movers-and-packers-in-al-barsha" className="py-1.5 text-sm text-[#191919]">
-                Al Barsha
-              </a>
-              <a href="/movers-and-packers-in-al-warqa" className="py-1.5 text-sm text-[#191919]">
-                Al Warqa
-              </a>
-              <a href="/movers-and-packers-in-burj-khalifa" className="py-1.5 text-sm text-[#191919]">
-                Burj Khalifa
-              </a>
-              <a href="/movers-and-packers-in-emirates-hills" className="py-1.5 text-sm text-[#191919]">
-                Emirates Hills
-              </a>
-              <a href="/movers-and-packers-in-damac-hills" className="py-1.5 text-sm text-[#191919]">
-                Damac Hills
-              </a>
-              <a href="/movers-and-packers-in-mira" className="py-1.5 text-sm text-[#191919]">
-                Mira
-              </a>
-              <a href="/movers-and-packers-in-al-khawaneej" className="py-1.5 text-sm text-[#191919]">
-                Al Khawaneej
-              </a>
-              <a href="/services#areas-we-serve" className="py-2 text-sm font-semibold text-[#191919] underline decoration-[#FFAD2B] decoration-2 underline-offset-4">
-                See all areas
-              </a>
-
-              <p className="pt-3 pb-1 text-xs font-semibold text-[#5F6367]">
-                Other emirates
-              </p>
-              <a href="/movers-and-packers-in-sharjah" className="py-1.5 text-sm text-[#191919]">
-                Sharjah
-              </a>
-              <a href="/movers-and-packers-in-al-ain" className="py-1.5 text-sm text-[#191919]">
-                Al Ain
-              </a>
-              <a href="/movers-and-packers-in-ras-al-khaimah" className="py-1.5 text-sm text-[#191919]">
-                Ras Al Khaimah
-              </a>
-              <a href="/movers-and-packers-in-fujairah" className="py-1.5 text-sm text-[#191919]">
-                Fujairah
-              </a>
-              <a href="/movers-and-packers-in-al-ghadeer" className="py-1.5 text-sm text-[#191919]">
-                Al Ghadeer
-              </a>
-            </div>
-          </details>
-
-          <a
-            href="/about-us"
-            className="flex items-center min-h-[48px] text-base font-semibold text-[#191919]"
-          >
-            About
-          </a>
-          <a
-            href="/contact-us"
-            className="flex items-center min-h-[48px] text-base font-semibold text-[#191919]"
-          >
-            Contact
-          </a>
-        </nav>
-
-        <div className="px-5 pb-8 pt-2 flex flex-col gap-3">
-          <a
-            href="/contact-us"
-            className="w-full inline-flex items-center justify-center bg-[#FFAD2B] text-[#191919] font-semibold text-base min-h-[50px]"
-          >
-            Get a Quote
-          </a>
-          <a
-            href={WHATSAPP_HREF}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-full inline-flex items-center justify-center gap-2 bg-[#0F766B] text-white font-semibold text-base min-h-[50px]"
-          >
-            <WhatsAppIcon className="w-5 h-5" />
-            <span>WhatsApp Us</span>
-          </a>
-          <div className="pt-3 text-sm text-[#5F6367] space-y-1">
-            <p className="font-semibold text-[#191919]">Open 24 hours</p>
-            <p>
-              <a href={PHONE_HREF} className="underline decoration-[#FFAD2B]">
+            <p className="pt-1 text-center text-xs text-[#5F6367]">
+              <a href={PHONE_HREF} className="font-semibold text-[#191919]">
                 {PHONE_DISPLAY}
-              </a>
-            </p>
-            <p className="break-all">
-              <a href={EMAIL_HREF} className="underline decoration-[#FFAD2B]">
+              </a>{" "}
+              ·{" "}
+              <a href={EMAIL_HREF} className="break-all hover:underline">
                 {EMAIL_ADDRESS}
               </a>
             </p>

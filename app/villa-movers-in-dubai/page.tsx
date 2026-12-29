@@ -11,6 +11,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { buildPageMetadata } from "@/lib/site";
+import {
+  VillaIcon,
+  ShieldIcon,
+  TagIcon,
+  StorageIcon,
+  CalendarIcon,
+  CompassIcon,
+  ClipboardIcon,
+} from "@/components/Icons";
 
 export const metadata = buildPageMetadata({
   title: "Villa Movers in Dubai | Free Site Visit & Clear Pricing",
@@ -200,9 +209,14 @@ export default function VillaMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-              Is villa moving the right service for you?
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <VillaIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+                Is villa moving the right service for you?
+              </h2>
+            </div>
             <p>
               Choose villa moving if your home has its own entrance, more than
               one floor or outdoor space. The crew size, the wrapping and the
@@ -493,9 +507,14 @@ export default function VillaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div className="lg:col-span-6 space-y-5">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-              How we protect a villa and its furniture
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
+                <ShieldIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+                How we protect a villa and its furniture
+              </h2>
+            </div>
             <p>
               Large homes have more surfaces to damage, and most scratches
               happen in doorways and on stairs. This is what our villa movers
@@ -581,9 +600,14 @@ export default function VillaMoversPage() {
           </div>
 
           <div className="lg:col-span-6 space-y-5">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-              How much do villa movers cost in Dubai?
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <TagIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+                How much do villa movers cost in Dubai?
+              </h2>
+            </div>
             <p>
               A three-bedroom villa move starts from AED 2,468, and a
               five-bedroom villa starts from AED 3,308. For other sizes, a site
@@ -717,9 +741,14 @@ export default function VillaMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-3 nd-prose">
-              <h2 className="text-2xl font-bold text-[#191919]">
-                When the new villa is not ready
-              </h2>
+              <div className="flex items-center gap-3">
+                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <StorageIcon className="w-5 h-5" />
+                </span>
+                <h2 className="text-2xl font-bold text-[#191919]">
+                  When the new villa is not ready
+                </h2>
+              </div>
               <p>
                 Handover dates slip, and renovations run late. We can move your
                 belongings to a partner facility with CCTV, climate control and
@@ -733,9 +762,14 @@ export default function VillaMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
-              <h2 className="text-2xl font-bold text-[#191919]">
-                Moving a villa in summer
-              </h2>
+              <div className="flex items-center gap-3">
+                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
+                  <CalendarIcon className="w-5 h-5" />
+                </span>
+                <h2 className="text-2xl font-bold text-[#191919]">
+                  Moving a villa in summer
+                </h2>
+              </div>
               <p>
                 Heat slows a crew down and can harm some belongings. Between
                 June and September, ask for an early start if your community
@@ -759,9 +793,14 @@ export default function VillaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-              Villa communities we cover
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <CompassIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+                Villa communities we cover
+              </h2>
+            </div>
             <p>
               We move villas across Dubai. Access works differently in each
               community, so start with the page for yours:{" "}
@@ -843,9 +882,14 @@ export default function VillaMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#191919] text-[#D0D3D6] p-6 sm:p-8 border-t-4 border-[#FFAD2B] space-y-4">
-            <h2 className="text-2xl font-bold text-white">
-              Choosing professional villa movers
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <ClipboardIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl font-bold text-white">
+                Choosing professional villa movers
+              </h2>
+            </div>
             <p>
               Before you book anyone, ask to have the home seen. A price given
               by bedroom count alone will miss the garden, the garage and the

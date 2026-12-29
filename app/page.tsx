@@ -12,7 +12,20 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import { PhoneIcon, WhatsAppIcon, CheckIcon } from "@/components/Icons";
+import {
+  PhoneIcon,
+  WhatsAppIcon,
+  CheckIcon,
+  TruckIcon,
+  BoxIcon,
+  TagIcon,
+  CalendarIcon,
+  WrenchIcon,
+  StorageIcon,
+  CompassIcon,
+  ClipboardIcon,
+  ShieldIcon,
+} from "@/components/Icons";
 import {
   buildPageMetadata,
   PHONE_DISPLAY,
@@ -279,9 +292,14 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6 space-y-4 nd-prose">
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
-                A Dubai moving company working since 2012
-              </h2>
+              <div className="flex items-center gap-3">
+                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <TruckIcon className="w-5 h-5" />
+                </span>
+                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
+                  A Dubai moving company working since 2012
+                </h2>
+              </div>
               <p>
                 We started in 2012 and work from Al Quoz. You can read more{" "}
                 <Link href="/about-us">about our company</Link>. Our team has
@@ -470,9 +488,14 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7 space-y-5">
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
-                What is included in a move
-              </h2>
+              <div className="flex items-center gap-3">
+                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <BoxIcon className="w-5 h-5" />
+                </span>
+                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
+                  What is included in a move
+                </h2>
+              </div>
               <p>
                 A full move covers these jobs. Tell us which ones you need, and
                 the quote will list them.
@@ -667,9 +690,14 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-7 space-y-5 nd-prose">
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
-                How much do movers and packers cost in Dubai?
-              </h2>
+              <div className="flex items-center gap-3">
+                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <TagIcon className="w-5 h-5" />
+                </span>
+                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
+                  How much do movers and packers cost in Dubai?
+                </h2>
+              </div>
               <p>
                 Our moves start from AED 683 for a studio. The final price
                 depends mainly on how much you own, how easy the access is, and
@@ -853,9 +881,14 @@ export default function HomePage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4 nd-prose">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
-              Moving hours and truck rules in Dubai
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
+                <CalendarIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
+                Moving hours and truck rules in Dubai
+              </h2>
+            </div>
             <p>
               Since 1 October 2026, trucks have been restricted on some Dubai
               roads.{" "}
@@ -881,9 +914,14 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-7 space-y-5">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
-              Furniture that needs extra planning
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <WrenchIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
+                Furniture that needs extra planning
+              </h2>
+            </div>
             <p>
               Some pieces cause most of the trouble on moving day. Knowing about
               them early saves time.
@@ -937,9 +975,14 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-4">
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
-                Need storage between two homes?
-              </h2>
+              <div className="flex items-center gap-3">
+                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <StorageIcon className="w-5 h-5" />
+                </span>
+                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
+                  Need storage between two homes?
+                </h2>
+              </div>
               <p>
                 If your lease ends before the new keys arrive, we can collect
                 your furniture and place it in a partner storage facility. The
@@ -964,9 +1007,14 @@ export default function HomePage() {
       {/* Section: Areas we cover — Dark Directory Band */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 nd-prose-dark">
-          <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-tight">
-            Areas we cover
-          </h2>
+          <div className="flex items-center gap-3">
+            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+              <CompassIcon className="w-5 h-5" />
+            </span>
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-tight">
+              Areas we cover
+            </h2>
+          </div>
           <p className="max-w-3xl">
             Most of our work is in Dubai. We have guides for{" "}
             <Link href="/movers-and-packers-in-palm-jumeirah">
@@ -1075,9 +1123,14 @@ export default function HomePage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div className="lg:col-span-6 space-y-4">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
-              How to choose movers and packers in Dubai
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
+                <ShieldIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
+                How to choose movers and packers in Dubai
+              </h2>
+            </div>
             <p>
               Compare at least two or three companies, and ask each one the same
               questions:
@@ -1112,9 +1165,14 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
-              A simple plan for the last two weeks
-            </h2>
+            <div className="flex items-center gap-3">
+              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <ClipboardIcon className="w-5 h-5" />
+              </span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
+                A simple plan for the last two weeks
+              </h2>
+            </div>
             <ul className="space-y-3.5">
               <li className="border-l-4 border-[#FFAD2B] pl-4">
                 <strong className="text-[#191919]">Two weeks before:</strong>{" "}
