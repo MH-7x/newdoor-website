@@ -1,26 +1,187 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-kumbh-sans), system-ui, -apple-system, sans-serif;
+  --font-heading: var(--font-fira-sans), system-ui, -apple-system, sans-serif;
+
+  --color-brand: #FFAD2B;
+  --color-brand-hover: #E8991A;
+  --color-charcoal: #191919;
+  --color-charcoal-surface: #242424;
+  --color-charcoal-border: #333333;
+  --color-ink-body: #5F6367;
+  --color-ink-muted: #74787C;
+  --color-ink-on-dark: #B5B8BB;
+  --color-surface-muted: #F2F2F2;
+  --color-border-subtle: #DFE1E4;
+  --color-whatsapp: #128C7E;
+  --color-whatsapp-dark: #0F766B;
+  --color-danger: #B91C1C;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-ink-body);
+    background-color: #ffffff;
+    font-size: 16px;
+    line-height: 1.65;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.015em;
+  }
+
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 2px;
+  }
+
+  table {
+    font-variant-numeric: tabular-nums;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* Brand roof angle derived from NewDoor's slanted orange roof panels */
+.nd-roof-panel {
+  clip-path: polygon(16% 0%, 100% 0%, 84% 100%, 0% 100%);
+}
+
+.nd-hero-slant {
+  clip-path: polygon(14% 0%, 100% 0%, 100% 100%, 0% 100%);
+}
+
+/* Native HTML Popover mobile drawer (zero client JS) */
+#mobile-nav {
+  position: fixed;
+  inset: 0 0 0 auto;
+  margin: 0;
+  margin-left: auto;
+  width: min(90vw, 380px);
+  height: 100dvh;
+  max-height: 100dvh;
+  background-color: #ffffff;
+  color: #191919;
+  border: 0;
+  border-left: 3px solid #FFAD2B;
+  padding: 0;
+  overflow-y: auto;
+  box-shadow: -8px 0 32px rgba(25, 25, 25, 0.28);
+}
+
+#mobile-nav::backdrop {
+  background-color: rgba(25, 25, 25, 0.65);
+}
+
+#mobile-nav:not(:popover-open) {
+  display: none;
+}
+
+/* Native <details> FAQ and submenu styling */
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] > summary .nd-chevron {
+  transform: rotate(180deg);
+}
+
+/* Floating action button gentle pulse ring */
+@keyframes nd-fab-pulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  70% {
+    transform: scale(1.26);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.26);
+    opacity: 0;
+  }
+}
+
+.nd-fab-ring::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  border: 2px solid currentColor;
+  animation: nd-fab-pulse 2.6s ease-out infinite;
+  pointer-events: none;
+}
+
+/* Accessible prose links (zero specificity via :where so button utilities win) */
+:where(.nd-prose) a {
+  color: #191919;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #FFAD2B;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: background-color 150ms ease, color 150ms ease;
+}
+
+:where(.nd-prose) a:hover {
+  background-color: rgba(255, 173, 43, 0.22);
+}
+
+:where(.nd-prose-dark) a {
+  color: #FFAD2B;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(255, 173, 43, 0.65);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  transition: color 150ms ease;
+}
+
+:where(.nd-prose-dark) a:hover {
+  color: #ffffff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .nd-fab-ring::before {
+    animation: none;
+    display: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
 }
