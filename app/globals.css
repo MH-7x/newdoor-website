@@ -167,8 +167,25 @@ details[open] > summary .nd-chevron {
   color: #ffffff;
 }
 
+/* CSS-only scroll-snap carousel rails (zero client JS) */
+.nd-scroll-rail {
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #FFAD2B #DFE1E4;
+}
+
+.nd-scroll-rail-dark {
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: #FFAD2B #2E2E2E;
+}
+
 @media (prefers-reduced-motion: reduce) {
-  html {
+  html,
+  .nd-scroll-rail,
+  .nd-scroll-rail-dark {
     scroll-behavior: auto;
   }
 
