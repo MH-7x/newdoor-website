@@ -17,8 +17,7 @@ export const metadata = buildPageMetadata({
   description:
     "Movers and packers in JVC for apartments, townhouses and villas. Learn the community's moving hours, district access and lift tips, then get a quote.",
   canonical: `${SITE_URL}/movers-and-packers-in-jvc`,
-  ogImage:
-    `${SITE_URL}/images/jvc-townhouse-movers-carport.webp`,
+  ogImage: `${SITE_URL}/images/jvc-townhouse-movers-carport.webp`,
   ogImageAlt:
     "Movers carry a wrapped headboard from a white JVC townhouse, with mid-rise apartment blocks behind",
 });
@@ -28,8 +27,7 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id":
-        `${SITE_URL}/movers-and-packers-in-jvc#webpage`,
+      "@id": `${SITE_URL}/movers-and-packers-in-jvc#webpage`,
       url: `${SITE_URL}/movers-and-packers-in-jvc`,
       name: "Movers and Packers in JVC | Flats, Townhouses & Villas",
       description:
@@ -48,18 +46,15 @@ const PAGE_JSON_LD = {
           "Movers carry a wrapped headboard from a white JVC townhouse, with mid-rise apartment blocks behind",
       },
       breadcrumb: {
-        "@id":
-          `${SITE_URL}/movers-and-packers-in-jvc#breadcrumb`,
+        "@id": `${SITE_URL}/movers-and-packers-in-jvc#breadcrumb`,
       },
       mainEntity: {
-        "@id":
-          `${SITE_URL}/movers-and-packers-in-jvc#service`,
+        "@id": `${SITE_URL}/movers-and-packers-in-jvc#service`,
       },
     },
     {
       "@type": "Service",
-      "@id":
-        `${SITE_URL}/movers-and-packers-in-jvc#service`,
+      "@id": `${SITE_URL}/movers-and-packers-in-jvc#service`,
       name: "Movers and Packers in JVC",
       serviceType: "Moving and Packing",
       url: `${SITE_URL}/movers-and-packers-in-jvc`,
@@ -76,13 +71,11 @@ const PAGE_JSON_LD = {
           name: "Dubai",
         },
       },
-      image:
-        `${SITE_URL}/images/jvc-townhouse-movers-carport.webp`,
+      image: `${SITE_URL}/images/jvc-townhouse-movers-carport.webp`,
     },
     {
       "@type": "BreadcrumbList",
-      "@id":
-        `${SITE_URL}/movers-and-packers-in-jvc#breadcrumb`,
+      "@id": `${SITE_URL}/movers-and-packers-in-jvc#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
@@ -100,11 +93,9 @@ const PAGE_JSON_LD = {
     },
     {
       "@type": "FAQPage",
-      "@id":
-        `${SITE_URL}/movers-and-packers-in-jvc#faq`,
+      "@id": `${SITE_URL}/movers-and-packers-in-jvc#faq`,
       isPartOf: {
-        "@id":
-          `${SITE_URL}/movers-and-packers-in-jvc#webpage`,
+        "@id": `${SITE_URL}/movers-and-packers-in-jvc#webpage`,
       },
       mainEntity: [
         {
@@ -189,8 +180,8 @@ export default function JvcMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                Know your district first
-              </h2>
+              Know your district first
+            </h2>
             <p>
               JVC is divided into numbered districts, from 10 to 19, inside a
               ring of main roads. The number matters more than the street name,
@@ -225,8 +216,8 @@ export default function JvcMoversPage() {
 
           <div className="lg:col-span-7 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                Moving hours and permits in JVC
-              </h2>
+              Moving hours and permits in JVC
+            </h2>
             <p>
               Dubai Holding&apos;s community rules list Jumeirah Village Circle
               among its communities. The published rules say:
@@ -299,8 +290,8 @@ export default function JvcMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                Apartment blocks
-              </h2>
+              Apartment blocks
+            </h2>
             <p>
               Most JVC blocks are mid-rise, with studios and one or two-bedroom
               flats in large numbers. The usual problem is not the height. It is
@@ -348,8 +339,8 @@ export default function JvcMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                House moving in a JVC townhouse
-              </h2>
+              House moving in a JVC townhouse
+            </h2>
             <p>
               Townhouses here usually have two or three floors and a covered
               carport. They look simple from outside, but the stairs are narrow
@@ -378,8 +369,8 @@ export default function JvcMoversPage() {
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                Villa relocation in Jumeirah Village Circle
-              </h2>
+              Villa relocation in Jumeirah Village Circle
+            </h2>
             <p>
               The community also has older two-bedroom villas and larger family
               villas around the parks. They have their own gates and small
@@ -410,9 +401,9 @@ export default function JvcMoversPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4 nd-prose">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                  Furniture movers in JVC
-                </h2>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+                Furniture movers in JVC
+              </h2>
               <p>
                 People in JVC move often, and a lot of furniture changes hands
                 between neighbours. If you have sold a sofa to someone in the
@@ -427,7 +418,8 @@ export default function JvcMoversPage() {
                 <li>the time slot each building allows</li>
               </ul>
               <p>
-                Our <Link href="/furniture-movers-in-dubai">furniture movers</Link>{" "}
+                Our{" "}
+                <Link href="/furniture-movers-in-dubai">furniture movers</Link>{" "}
                 dismantle and rebuild beds, wardrobes and tables. Tell us if a
                 piece has already been rebuilt several times, because flat-pack
                 joints get weaker with each move.
@@ -437,8 +429,8 @@ export default function JvcMoversPage() {
 
           <div className="pt-8 border-t border-[#DFE1E4] max-w-3xl space-y-4 nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                Office movers for small JVC businesses
-              </h2>
+              Office movers for small JVC businesses
+            </h2>
             <p>
               Many people run a business from a JVC flat or from a small
               ground-floor unit. Salons, clinics, nurseries and online shops all
@@ -519,9 +511,9 @@ export default function JvcMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-6 space-y-4 nd-prose">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                  Saving money on a JVC move
-                </h2>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+                Saving money on a JVC move
+              </h2>
               <p>
                 The cheapest hour is the one you do not pay for. In JVC, time is
                 usually lost while waiting for a lift, looking for parking or
@@ -557,9 +549,9 @@ export default function JvcMoversPage() {
             </div>
 
             <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                  Moving out of JVC
-                </h2>
+              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+                Moving out of JVC
+              </h2>
               <p>Before you hand back the keys, close these points:</p>
               <ol className="space-y-3 pl-5 list-decimal marker:font-bold marker:text-[#191919]">
                 <li>
@@ -581,8 +573,8 @@ export default function JvcMoversPage() {
 
           <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-4 max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
-                Why choose NewDoor in JVC?
-              </h2>
+              Why choose NewDoor in JVC?
+            </h2>
             <p>
               JVC movers often arrive with one plan for every address. We ask
               about the district, the building and the stairs, then choose the
@@ -638,13 +630,7 @@ export default function JvcMoversPage() {
                 works before the day.
               </p>
             </FaqItem>
-            <FaqItem question="Can I see customer reviews?">
-              <p>
-                We will add reviews to our website as customers write them. You
-                can also ask us how we would handle your building, and judge the
-                answer.
-              </p>
-            </FaqItem>
+
             <FaqItem question="Can I move from one JVC district to another in a day?">
               <p>
                 For a flat or a small townhouse, yes. You may need a move-out
