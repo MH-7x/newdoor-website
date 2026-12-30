@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Dubai Silicon Oasis | Homes, Offices",
   description:
     "Movers and packers in Dubai Silicon Oasis for free zone offices, Cedre and Semmer villas and flats. Get the right approvals and a free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis",
+    `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/dubai-silicon-oasis-office-movers-screens.webp",
+    `${SITE_URL}/images/dubai-silicon-oasis-office-movers-screens.webp`,
   ogImageAlt:
     "Two movers place padded computer screens into numbered crates in a bright office in Dubai Silicon Oasis",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis",
+        `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis`,
       name: "Movers and Packers in Dubai Silicon Oasis | Homes, Offices",
       description:
         "Movers and packers in Dubai Silicon Oasis for free zone offices, Cedre and Semmer villas and flats. Get the right approvals and a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/dubai-silicon-oasis-office-movers-screens.webp",
+        url: `${SITE_URL}/images/dubai-silicon-oasis-office-movers-screens.webp`,
         caption:
           "Two movers place padded computer screens into numbered crates in a bright office in Dubai Silicon Oasis",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis#service",
+          `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis#service",
+        `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis#service`,
       name: "Movers and Packers in Dubai Silicon Oasis",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis",
+      url: `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis`,
       description:
         "Movers and packers in Dubai Silicon Oasis for free zone offices, Cedre and Semmer villas and flats. Get the right approvals and a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/dubai-silicon-oasis-office-movers-screens.webp",
+        `${SITE_URL}/images/dubai-silicon-oasis-office-movers-screens.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Dubai Silicon Oasis",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis",
+          item: `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis#faq",
+        `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-silicon-oasis#webpage",
+          `${SITE_URL}/movers-and-packers-in-dubai-silicon-oasis#webpage`,
       },
       mainEntity: [
         {

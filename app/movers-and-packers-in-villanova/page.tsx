@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Villanova Dubai | Townhouse Moves",
   description:
     "Movers and packers in Villanova, Dubailand, for Amaranta, La Rosa, La Violeta and La Quinta homes. Permit steps, stair tips and free quotes.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-villanova",
+    `${SITE_URL}/movers-and-packers-in-villanova`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/villanova-dubai-townhouse-movers-street.webp",
+    `${SITE_URL}/images/villanova-dubai-townhouse-movers-street.webp`,
   ogImageAlt:
     "A mover rolls labelled boxes down the path of a cream townhouse with arched details in Villanova, Dubai",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-villanova#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-villanova",
+        `${SITE_URL}/movers-and-packers-in-villanova#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-villanova`,
       name: "Movers and Packers in Villanova Dubai | Townhouse Moves",
       description:
         "Movers and packers in Villanova, Dubailand, for Amaranta, La Rosa, La Violeta and La Quinta homes. Permit steps, stair tips and free quotes.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/villanova-dubai-townhouse-movers-street.webp",
+        url: `${SITE_URL}/images/villanova-dubai-townhouse-movers-street.webp`,
         caption:
           "A mover rolls labelled boxes down the path of a cream townhouse with arched details in Villanova, Dubai",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-villanova#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-villanova#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-villanova#service",
+          `${SITE_URL}/movers-and-packers-in-villanova#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-villanova#service",
+        `${SITE_URL}/movers-and-packers-in-villanova#service`,
       name: "Movers and Packers in Villanova",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-villanova",
+      url: `${SITE_URL}/movers-and-packers-in-villanova`,
       description:
         "Movers and packers in Villanova, Dubailand, for Amaranta, La Rosa, La Violeta and La Quinta homes. Permit steps, stair tips and free quotes.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/villanova-dubai-townhouse-movers-street.webp",
+        `${SITE_URL}/images/villanova-dubai-townhouse-movers-street.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-villanova#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-villanova#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Villanova",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-villanova",
+          item: `${SITE_URL}/movers-and-packers-in-villanova`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-villanova#faq",
+        `${SITE_URL}/movers-and-packers-in-villanova#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-villanova#webpage",
+          `${SITE_URL}/movers-and-packers-in-villanova#webpage`,
       },
       mainEntity: [
         {

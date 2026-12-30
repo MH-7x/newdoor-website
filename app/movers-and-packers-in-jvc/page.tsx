@@ -10,15 +10,15 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in JVC | Flats, Townhouses & Villas",
   description:
     "Movers and packers in JVC for apartments, townhouses and villas. Learn the community's moving hours, district access and lift tips, then get a quote.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-jvc",
+  canonical: `${SITE_URL}/movers-and-packers-in-jvc`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/jvc-townhouse-movers-carport.webp",
+    `${SITE_URL}/images/jvc-townhouse-movers-carport.webp`,
   ogImageAlt:
     "Movers carry a wrapped headboard from a white JVC townhouse, with mid-rise apartment blocks behind",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jvc#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jvc",
+        `${SITE_URL}/movers-and-packers-in-jvc#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-jvc`,
       name: "Movers and Packers in JVC | Flats, Townhouses & Villas",
       description:
         "Movers and packers in JVC for apartments, townhouses and villas. Learn the community's moving hours, district access and lift tips, then get a quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/jvc-townhouse-movers-carport.webp",
+        url: `${SITE_URL}/images/jvc-townhouse-movers-carport.webp`,
         caption:
           "Movers carry a wrapped headboard from a white JVC townhouse, with mid-rise apartment blocks behind",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jvc#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-jvc#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jvc#service",
+          `${SITE_URL}/movers-and-packers-in-jvc#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jvc#service",
+        `${SITE_URL}/movers-and-packers-in-jvc#service`,
       name: "Movers and Packers in JVC",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jvc",
+      url: `${SITE_URL}/movers-and-packers-in-jvc`,
       description:
         "Movers and packers in JVC for apartments, townhouses and villas. Learn the community's moving hours, district access and lift tips, then get a quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/jvc-townhouse-movers-carport.webp",
+        `${SITE_URL}/images/jvc-townhouse-movers-carport.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jvc#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-jvc#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in JVC",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-jvc",
+          item: `${SITE_URL}/movers-and-packers-in-jvc`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jvc#faq",
+        `${SITE_URL}/movers-and-packers-in-jvc#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jvc#webpage",
+          `${SITE_URL}/movers-and-packers-in-jvc#webpage`,
       },
       mainEntity: [
         {

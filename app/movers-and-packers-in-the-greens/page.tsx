@@ -8,16 +8,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in The Greens | Low-Rise Flats",
   description:
     "Movers and packers in The Greens for studios to 4-bedroom flats. Plan the parking, the lift and the Emaar permit, and get a free quote for your move.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens",
+    `${SITE_URL}/movers-and-packers-in-the-greens`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/the-greens-movers-courtyard-low-rise.webp",
+    `${SITE_URL}/images/the-greens-movers-courtyard-low-rise.webp`,
   ogImageAlt:
     "Movers push a trolley of boxes through a leafy courtyard between low-rise apartment buildings in The Greens",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens",
+        `${SITE_URL}/movers-and-packers-in-the-greens#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-the-greens`,
       name: "Movers and Packers in The Greens | Low-Rise Flats",
       description:
         "Movers and packers in The Greens for studios to 4-bedroom flats. Plan the parking, the lift and the Emaar permit, and get a free quote for your move.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/the-greens-movers-courtyard-low-rise.webp",
+        url: `${SITE_URL}/images/the-greens-movers-courtyard-low-rise.webp`,
         caption:
           "Movers push a trolley of boxes through a leafy courtyard between low-rise apartment buildings in The Greens",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-the-greens#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens#service",
+          `${SITE_URL}/movers-and-packers-in-the-greens#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens#service",
+        `${SITE_URL}/movers-and-packers-in-the-greens#service`,
       name: "Movers and Packers in The Greens",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens",
+      url: `${SITE_URL}/movers-and-packers-in-the-greens`,
       description:
         "Movers and packers in The Greens for studios to 4-bedroom flats. Plan the parking, the lift and the Emaar permit, and get a free quote for your move.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/the-greens-movers-courtyard-low-rise.webp",
+        `${SITE_URL}/images/the-greens-movers-courtyard-low-rise.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-the-greens#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in The Greens",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens",
+          item: `${SITE_URL}/movers-and-packers-in-the-greens`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens#faq",
+        `${SITE_URL}/movers-and-packers-in-the-greens#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-the-greens#webpage",
+          `${SITE_URL}/movers-and-packers-in-the-greens#webpage`,
       },
       mainEntity: [
         {

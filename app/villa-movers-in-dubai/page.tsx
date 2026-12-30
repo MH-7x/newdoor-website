@@ -11,15 +11,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Villa Movers in Dubai | Free Site Visit & Clear Pricing",
   description:
     "Villa movers in Dubai for multi-floor homes, gardens and gated communities. Prices from AED 2,468. Book a free site visit and get a room-by-room plan.",
-  canonical: "https://newdoormoversandpackers.com/villa-movers-in-dubai",
+  canonical: `${SITE_URL}/villa-movers-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/villa-movers-dubai-wrapped-sofa-driveway.webp",
+    `${SITE_URL}/images/villa-movers-dubai-wrapped-sofa-driveway.webp`,
   ogImageAlt:
     "Movers carry a wrapped three-seat sofa from a villa's front door to a truck on the driveway",
 });
@@ -29,76 +29,76 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://newdoormoversandpackers.com/villa-movers-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/villa-movers-in-dubai",
+      "@id": `${SITE_URL}/villa-movers-in-dubai#webpage`,
+      url: `${SITE_URL}/villa-movers-in-dubai`,
       name: "Villa Movers in Dubai | Free Site Visit & Clear Pricing",
       description:
         "Villa movers in Dubai for multi-floor homes, gardens and gated communities. Prices from AED 2,468. Book a free site visit and get a room-by-room plan.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/villa-movers-dubai-wrapped-sofa-driveway.webp",
+        url: `${SITE_URL}/images/villa-movers-dubai-wrapped-sofa-driveway.webp`,
         caption:
           "Movers carry a wrapped three-seat sofa from a villa's front door to a truck on the driveway",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/villa-movers-in-dubai#breadcrumb",
+          `${SITE_URL}/villa-movers-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/villa-movers-in-dubai#service",
+          `${SITE_URL}/villa-movers-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
-      "@id": "https://newdoormoversandpackers.com/villa-movers-in-dubai#service",
+      "@id": `${SITE_URL}/villa-movers-in-dubai#service`,
       name: "Villa Movers in Dubai",
       serviceType: "Villa Moving",
-      url: "https://newdoormoversandpackers.com/villa-movers-in-dubai",
+      url: `${SITE_URL}/villa-movers-in-dubai`,
       description:
         "Villa movers in Dubai for multi-floor homes, gardens and gated communities. Prices from AED 2,468. Book a free site visit and get a room-by-room plan.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/villa-movers-dubai-wrapped-sofa-driveway.webp",
+        `${SITE_URL}/images/villa-movers-dubai-wrapped-sofa-driveway.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/villa-movers-in-dubai#breadcrumb",
+        `${SITE_URL}/villa-movers-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Villa Movers in Dubai",
-          item: "https://newdoormoversandpackers.com/villa-movers-in-dubai",
+          item: `${SITE_URL}/villa-movers-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
-      "@id": "https://newdoormoversandpackers.com/villa-movers-in-dubai#faq",
+      "@id": `${SITE_URL}/villa-movers-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/villa-movers-in-dubai#webpage",
+          `${SITE_URL}/villa-movers-in-dubai#webpage`,
       },
       mainEntity: [
         {

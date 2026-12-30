@@ -8,16 +8,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Motor City | Uptown & Green Homes",
   description:
     "Movers and packers in Motor City for Uptown flats, Green Community villas and offices. Narrow streets, lifts and prices explained. Free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city",
+    `${SITE_URL}/movers-and-packers-in-motor-city`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/motor-city-uptown-apartment-movers-street.webp",
+    `${SITE_URL}/images/motor-city-uptown-apartment-movers-street.webp`,
   ogImageAlt:
     "Movers wheel a wrapped bookcase along a paved street between low-rise apartment blocks in Uptown Motor City",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city",
+        `${SITE_URL}/movers-and-packers-in-motor-city#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-motor-city`,
       name: "Movers and Packers in Motor City | Uptown & Green Homes",
       description:
         "Movers and packers in Motor City for Uptown flats, Green Community villas and offices. Narrow streets, lifts and prices explained. Free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/motor-city-uptown-apartment-movers-street.webp",
+        url: `${SITE_URL}/images/motor-city-uptown-apartment-movers-street.webp`,
         caption:
           "Movers wheel a wrapped bookcase along a paved street between low-rise apartment blocks in Uptown Motor City",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-motor-city#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city#service",
+          `${SITE_URL}/movers-and-packers-in-motor-city#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city#service",
+        `${SITE_URL}/movers-and-packers-in-motor-city#service`,
       name: "Movers and Packers in Motor City",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city",
+      url: `${SITE_URL}/movers-and-packers-in-motor-city`,
       description:
         "Movers and packers in Motor City for Uptown flats, Green Community villas and offices. Narrow streets, lifts and prices explained. Free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/motor-city-uptown-apartment-movers-street.webp",
+        `${SITE_URL}/images/motor-city-uptown-apartment-movers-street.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-motor-city#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Motor City",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city",
+          item: `${SITE_URL}/movers-and-packers-in-motor-city`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city#faq",
+        `${SITE_URL}/movers-and-packers-in-motor-city#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-motor-city#webpage",
+          `${SITE_URL}/movers-and-packers-in-motor-city#webpage`,
       },
       mainEntity: [
         {

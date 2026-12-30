@@ -1,15 +1,15 @@
 import Link from "next/link";
 import { PageBanner } from "@/components/PageHero";
 import { JsonLd } from "@/components/JsonLd";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Terms and Conditions | NewDoor Movers and Packers",
   description:
     "Read the terms for booking a move with NewDoor Movers and Packers: what is included, payment, cancellations, items we do not carry and your duties.",
-  canonical: "https://newdoormoversandpackers.com/terms-and-conditions",
+  canonical: `${SITE_URL}/terms-and-conditions`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/newdoor-social-share.webp",
+    `${SITE_URL}/images/newdoor-social-share.webp`,
   ogImageAlt:
     "Orange and charcoal graphic with the NewDoor Movers and Packers logo",
 });
@@ -19,40 +19,40 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://newdoormoversandpackers.com/terms-and-conditions#webpage",
-      url: "https://newdoormoversandpackers.com/terms-and-conditions",
+      "@id": `${SITE_URL}/terms-and-conditions#webpage`,
+      url: `${SITE_URL}/terms-and-conditions`,
       name: "Terms and Conditions | NewDoor Movers and Packers",
       description:
         "Read the terms for booking a move with NewDoor Movers and Packers: what is included, payment, cancellations, items we do not carry and your duties.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       dateModified: "2026-12-29",
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/terms-and-conditions#breadcrumb",
+          `${SITE_URL}/terms-and-conditions#breadcrumb`,
       },
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/terms-and-conditions#breadcrumb",
+        `${SITE_URL}/terms-and-conditions#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Terms and Conditions",
-          item: "https://newdoormoversandpackers.com/terms-and-conditions",
+          item: `${SITE_URL}/terms-and-conditions`,
         },
       ],
     },

@@ -1,6 +1,14 @@
 import type { Metadata } from "next";
 
-export const SITE_URL = "https://newdoormoversandpackers.com";
+function resolveSiteUrl(): string {
+  const raw = process.env.APP_URL?.trim().replace(/^["']|["']$/g, "").trim();
+  if (!raw) {
+    return "https://newdoormoversandpackers.com";
+  }
+  return raw.replace(/\/+$/, "");
+}
+
+export const SITE_URL = resolveSiteUrl();
 export const SITE_NAME = "NewDoor Movers and Packers";
 export const PHONE_DISPLAY = "054 707 0472";
 export const PHONE_HREF = "tel:+971547070472";
@@ -75,14 +83,14 @@ export const SITEWIDE_JSON_LD = {
   "@graph": [
     {
       "@type": "MovingCompany",
-      "@id": "https://newdoormoversandpackers.com/#business",
+      "@id": `${SITE_URL}/#business`,
       name: "NewDoor Movers and Packers",
-      url: "https://newdoormoversandpackers.com/",
+      url: `${SITE_URL}/`,
       description:
         "NewDoor Movers and Packers is a moving company in Al Quoz, Dubai. It moves homes, villas, apartments and offices in Dubai and to other emirates, with packing, furniture assembly and storage through a partner facility.",
       foundingDate: "2012",
-      logo: "https://newdoormoversandpackers.com/images/logo-square.png",
-      image: "https://newdoormoversandpackers.com/images/newdoor-social-share.webp",
+      logo: `${SITE_URL}/images/logo-square.png`,
+      image: `${SITE_URL}/images/newdoor-social-share.webp`,
       telephone: "+971547070472",
       email: "newdoormoversandpackers@gmail.com",
       priceRange: "From AED 683",
@@ -158,11 +166,11 @@ export const SITEWIDE_JSON_LD = {
     },
     {
       "@type": "WebSite",
-      "@id": "https://newdoormoversandpackers.com/#website",
-      url: "https://newdoormoversandpackers.com/",
+      "@id": `${SITE_URL}/#website`,
+      url: `${SITE_URL}/`,
       name: "NewDoor Movers and Packers",
       inLanguage: "en-AE",
-      publisher: { "@id": "https://newdoormoversandpackers.com/#business" },
+      publisher: { "@id": `${SITE_URL}/#business` },
     },
   ],
 };

@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Nad Al Sheba | Villas & Storage",
   description:
     "Movers and packers in Nad Al Sheba 1 to 4 for family villas and new townhouses. Packing, storage and permit advice, with a free visit and quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba",
+    `${SITE_URL}/movers-and-packers-in-nad-al-sheba`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/nad-al-sheba-villa-movers-courtyard.webp",
+    `${SITE_URL}/images/nad-al-sheba-villa-movers-courtyard.webp`,
   ogImageAlt:
     "Movers stack labelled boxes in the walled courtyard of a large family villa in Nad Al Sheba, Dubai",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba",
+        `${SITE_URL}/movers-and-packers-in-nad-al-sheba#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-nad-al-sheba`,
       name: "Movers and Packers in Nad Al Sheba | Villas & Storage",
       description:
         "Movers and packers in Nad Al Sheba 1 to 4 for family villas and new townhouses. Packing, storage and permit advice, with a free visit and quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/nad-al-sheba-villa-movers-courtyard.webp",
+        url: `${SITE_URL}/images/nad-al-sheba-villa-movers-courtyard.webp`,
         caption:
           "Movers stack labelled boxes in the walled courtyard of a large family villa in Nad Al Sheba, Dubai",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-nad-al-sheba#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba#service",
+          `${SITE_URL}/movers-and-packers-in-nad-al-sheba#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba#service",
+        `${SITE_URL}/movers-and-packers-in-nad-al-sheba#service`,
       name: "Movers and Packers in Nad Al Sheba",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba",
+      url: `${SITE_URL}/movers-and-packers-in-nad-al-sheba`,
       description:
         "Movers and packers in Nad Al Sheba 1 to 4 for family villas and new townhouses. Packing, storage and permit advice, with a free visit and quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/nad-al-sheba-villa-movers-courtyard.webp",
+        `${SITE_URL}/images/nad-al-sheba-villa-movers-courtyard.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-nad-al-sheba#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Nad Al Sheba",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba",
+          item: `${SITE_URL}/movers-and-packers-in-nad-al-sheba`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba#faq",
+        `${SITE_URL}/movers-and-packers-in-nad-al-sheba#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-sheba#webpage",
+          `${SITE_URL}/movers-and-packers-in-nad-al-sheba#webpage`,
       },
       mainEntity: [
         {

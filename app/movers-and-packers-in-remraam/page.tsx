@@ -9,15 +9,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Remraam | Moves and Storage",
   description:
     "Movers and packers in Remraam for Al Ramth and Al Thamam flats. Moving out during the building works? See storage, permit and price details.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-remraam",
+  canonical: `${SITE_URL}/movers-and-packers-in-remraam`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/remraam-apartment-movers-courtyard-path.webp",
+    `${SITE_URL}/images/remraam-apartment-movers-courtyard-path.webp`,
   ogImageAlt:
     "Movers push a trolley of labelled boxes along a garden path between low-rise apartment blocks in Remraam",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-remraam#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-remraam",
+        `${SITE_URL}/movers-and-packers-in-remraam#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-remraam`,
       name: "Movers and Packers in Remraam | Moves and Storage",
       description:
         "Movers and packers in Remraam for Al Ramth and Al Thamam flats. Moving out during the building works? See storage, permit and price details.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/remraam-apartment-movers-courtyard-path.webp",
+        url: `${SITE_URL}/images/remraam-apartment-movers-courtyard-path.webp`,
         caption:
           "Movers push a trolley of labelled boxes along a garden path between low-rise apartment blocks in Remraam",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-remraam#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-remraam#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-remraam#service",
+          `${SITE_URL}/movers-and-packers-in-remraam#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-remraam#service",
+        `${SITE_URL}/movers-and-packers-in-remraam#service`,
       name: "Movers and Packers in Remraam",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-remraam",
+      url: `${SITE_URL}/movers-and-packers-in-remraam`,
       description:
         "Movers and packers in Remraam for Al Ramth and Al Thamam flats. Moving out during the building works? See storage, permit and price details.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/remraam-apartment-movers-courtyard-path.webp",
+        `${SITE_URL}/images/remraam-apartment-movers-courtyard-path.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-remraam#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-remraam#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Remraam",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-remraam",
+          item: `${SITE_URL}/movers-and-packers-in-remraam`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-remraam#faq",
+        `${SITE_URL}/movers-and-packers-in-remraam#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-remraam#webpage",
+          `${SITE_URL}/movers-and-packers-in-remraam#webpage`,
       },
       mainEntity: [
         {

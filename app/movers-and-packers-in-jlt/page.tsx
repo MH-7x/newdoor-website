@@ -9,15 +9,15 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in JLT | Cluster-by-Cluster Help",
   description:
     "Movers and packers in JLT for lakeside flats and offices. Find the right cluster entrance, book the service lift and get a free quote for your tower.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-jlt",
+  canonical: `${SITE_URL}/movers-and-packers-in-jlt`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/jlt-movers-lakeside-tower-podium.webp",
+    `${SITE_URL}/images/jlt-movers-lakeside-tower-podium.webp`,
   ogImageAlt:
     "Movers wheel boxes along a lakeside walkway towards an apartment tower in Jumeirah Lake Towers",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jlt#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jlt",
+        `${SITE_URL}/movers-and-packers-in-jlt#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-jlt`,
       name: "Movers and Packers in JLT | Cluster-by-Cluster Help",
       description:
         "Movers and packers in JLT for lakeside flats and offices. Find the right cluster entrance, book the service lift and get a free quote for your tower.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/jlt-movers-lakeside-tower-podium.webp",
+        url: `${SITE_URL}/images/jlt-movers-lakeside-tower-podium.webp`,
         caption:
           "Movers wheel boxes along a lakeside walkway towards an apartment tower in Jumeirah Lake Towers",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jlt#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-jlt#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jlt#service",
+          `${SITE_URL}/movers-and-packers-in-jlt#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jlt#service",
+        `${SITE_URL}/movers-and-packers-in-jlt#service`,
       name: "Movers and Packers in JLT",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jlt",
+      url: `${SITE_URL}/movers-and-packers-in-jlt`,
       description:
         "Movers and packers in JLT for lakeside flats and offices. Find the right cluster entrance, book the service lift and get a free quote for your tower.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/jlt-movers-lakeside-tower-podium.webp",
+        `${SITE_URL}/images/jlt-movers-lakeside-tower-podium.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jlt#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-jlt#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in JLT",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-jlt",
+          item: `${SITE_URL}/movers-and-packers-in-jlt`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jlt#faq",
+        `${SITE_URL}/movers-and-packers-in-jlt#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jlt#webpage",
+          `${SITE_URL}/movers-and-packers-in-jlt#webpage`,
       },
       mainEntity: [
         {

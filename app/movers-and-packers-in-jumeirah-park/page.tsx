@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Jumeirah Park | District by District",
   description:
     "Movers and packers in Jumeirah Park for Legacy, Regional and Heritage villas and townhouses. Permit steps, garden packing and clear prices.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park",
+    `${SITE_URL}/movers-and-packers-in-jumeirah-park`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/jumeirah-park-villa-movers-portico.webp",
+    `${SITE_URL}/images/jumeirah-park-villa-movers-portico.webp`,
   ogImageAlt:
     "Movers load boxes from the covered portico of a two-storey family villa in Jumeirah Park, Dubai",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park",
+        `${SITE_URL}/movers-and-packers-in-jumeirah-park#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-jumeirah-park`,
       name: "Movers and Packers in Jumeirah Park | District by District",
       description:
         "Movers and packers in Jumeirah Park for Legacy, Regional and Heritage villas and townhouses. Permit steps, garden packing and clear prices.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/jumeirah-park-villa-movers-portico.webp",
+        url: `${SITE_URL}/images/jumeirah-park-villa-movers-portico.webp`,
         caption:
           "Movers load boxes from the covered portico of a two-storey family villa in Jumeirah Park, Dubai",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-jumeirah-park#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park#service",
+          `${SITE_URL}/movers-and-packers-in-jumeirah-park#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park#service",
+        `${SITE_URL}/movers-and-packers-in-jumeirah-park#service`,
       name: "Movers and Packers in Jumeirah Park",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park",
+      url: `${SITE_URL}/movers-and-packers-in-jumeirah-park`,
       description:
         "Movers and packers in Jumeirah Park for Legacy, Regional and Heritage villas and townhouses. Permit steps, garden packing and clear prices.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/jumeirah-park-villa-movers-portico.webp",
+        `${SITE_URL}/images/jumeirah-park-villa-movers-portico.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-jumeirah-park#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Jumeirah Park",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park",
+          item: `${SITE_URL}/movers-and-packers-in-jumeirah-park`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park#faq",
+        `${SITE_URL}/movers-and-packers-in-jumeirah-park#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-park#webpage",
+          `${SITE_URL}/movers-and-packers-in-jumeirah-park#webpage`,
       },
       mainEntity: [
         {

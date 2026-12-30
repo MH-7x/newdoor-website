@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Dubai Sports City | Flats & Villas",
   description:
     "Movers and packers in Dubai Sports City for canal-side flats, Victory Heights villas and small offices. Lift, match-day and permit advice inside.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city",
+    `${SITE_URL}/movers-and-packers-in-dubai-sports-city`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/dubai-sports-city-apartment-movers-canal.webp",
+    `${SITE_URL}/images/dubai-sports-city-apartment-movers-canal.webp`,
   ogImageAlt:
     "Movers unload a bicycle and labelled boxes near a canal-side apartment tower in Dubai Sports City",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city",
+        `${SITE_URL}/movers-and-packers-in-dubai-sports-city#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-dubai-sports-city`,
       name: "Movers and Packers in Dubai Sports City | Flats & Villas",
       description:
         "Movers and packers in Dubai Sports City for canal-side flats, Victory Heights villas and small offices. Lift, match-day and permit advice inside.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/dubai-sports-city-apartment-movers-canal.webp",
+        url: `${SITE_URL}/images/dubai-sports-city-apartment-movers-canal.webp`,
         caption:
           "Movers unload a bicycle and labelled boxes near a canal-side apartment tower in Dubai Sports City",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-dubai-sports-city#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city#service",
+          `${SITE_URL}/movers-and-packers-in-dubai-sports-city#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city#service",
+        `${SITE_URL}/movers-and-packers-in-dubai-sports-city#service`,
       name: "Movers and Packers in Dubai Sports City",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city",
+      url: `${SITE_URL}/movers-and-packers-in-dubai-sports-city`,
       description:
         "Movers and packers in Dubai Sports City for canal-side flats, Victory Heights villas and small offices. Lift, match-day and permit advice inside.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/dubai-sports-city-apartment-movers-canal.webp",
+        `${SITE_URL}/images/dubai-sports-city-apartment-movers-canal.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-dubai-sports-city#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Dubai Sports City",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city",
+          item: `${SITE_URL}/movers-and-packers-in-dubai-sports-city`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city#faq",
+        `${SITE_URL}/movers-and-packers-in-dubai-sports-city#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-sports-city#webpage",
+          `${SITE_URL}/movers-and-packers-in-dubai-sports-city#webpage`,
       },
       mainEntity: [
         {

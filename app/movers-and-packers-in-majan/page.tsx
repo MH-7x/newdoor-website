@@ -10,15 +10,15 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Majan Dubai | Apartment Moves",
   description:
     "Movers and packers in Majan, Dubailand, for studios and family flats. See clear starting prices, lift tips and permit steps, then ask for a free quote.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-majan",
+  canonical: `${SITE_URL}/movers-and-packers-in-majan`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/majan-dubailand-apartment-movers-ramp.webp",
+    `${SITE_URL}/images/majan-dubailand-apartment-movers-ramp.webp`,
   ogImageAlt:
     "A mover steers a wrapped washing machine up a ramp beside a mid-rise apartment building in Majan, Dubailand",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-majan#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-majan",
+        `${SITE_URL}/movers-and-packers-in-majan#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-majan`,
       name: "Movers and Packers in Majan Dubai | Apartment Moves",
       description:
         "Movers and packers in Majan, Dubailand, for studios and family flats. See clear starting prices, lift tips and permit steps, then ask for a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/majan-dubailand-apartment-movers-ramp.webp",
+        url: `${SITE_URL}/images/majan-dubailand-apartment-movers-ramp.webp`,
         caption:
           "A mover steers a wrapped washing machine up a ramp beside a mid-rise apartment building in Majan, Dubailand",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-majan#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-majan#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-majan#service",
+          `${SITE_URL}/movers-and-packers-in-majan#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-majan#service",
+        `${SITE_URL}/movers-and-packers-in-majan#service`,
       name: "Movers and Packers in Majan",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-majan",
+      url: `${SITE_URL}/movers-and-packers-in-majan`,
       description:
         "Movers and packers in Majan, Dubailand, for studios and family flats. See clear starting prices, lift tips and permit steps, then ask for a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/majan-dubailand-apartment-movers-ramp.webp",
+        `${SITE_URL}/images/majan-dubailand-apartment-movers-ramp.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-majan#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-majan#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Majan",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-majan",
+          item: `${SITE_URL}/movers-and-packers-in-majan`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-majan#faq",
+        `${SITE_URL}/movers-and-packers-in-majan#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-majan#webpage",
+          `${SITE_URL}/movers-and-packers-in-majan#webpage`,
       },
       mainEntity: [
         {

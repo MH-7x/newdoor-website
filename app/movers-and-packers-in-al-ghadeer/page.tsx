@@ -9,16 +9,16 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Al Ghadeer | Dubai Border Moves",
   description:
     "Movers and packers in Al Ghadeer for flats, townhouses and villas on the Dubai and Abu Dhabi border. See which papers you need and get a free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer",
+    `${SITE_URL}/movers-and-packers-in-al-ghadeer`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/al-ghadeer-movers-low-rise-village.webp",
+    `${SITE_URL}/images/al-ghadeer-movers-low-rise-village.webp`,
   ogImageAlt:
     "Movers carry a wrapped desk from a small white townhouse on a quiet lane in Al Ghadeer",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer",
+        `${SITE_URL}/movers-and-packers-in-al-ghadeer#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-al-ghadeer`,
       name: "Movers and Packers in Al Ghadeer | Dubai Border Moves",
       description:
         "Movers and packers in Al Ghadeer for flats, townhouses and villas on the Dubai and Abu Dhabi border. See which papers you need and get a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/al-ghadeer-movers-low-rise-village.webp",
+        url: `${SITE_URL}/images/al-ghadeer-movers-low-rise-village.webp`,
         caption:
           "Movers carry a wrapped desk from a small white townhouse on a quiet lane in Al Ghadeer",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-al-ghadeer#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer#service",
+          `${SITE_URL}/movers-and-packers-in-al-ghadeer#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer#service",
+        `${SITE_URL}/movers-and-packers-in-al-ghadeer#service`,
       name: "Movers and Packers in Al Ghadeer",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer",
+      url: `${SITE_URL}/movers-and-packers-in-al-ghadeer`,
       description:
         "Movers and packers in Al Ghadeer for flats, townhouses and villas on the Dubai and Abu Dhabi border. See which papers you need and get a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/al-ghadeer-movers-low-rise-village.webp",
+        `${SITE_URL}/images/al-ghadeer-movers-low-rise-village.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-al-ghadeer#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Al Ghadeer",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer",
+          item: `${SITE_URL}/movers-and-packers-in-al-ghadeer`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer#faq",
+        `${SITE_URL}/movers-and-packers-in-al-ghadeer#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-ghadeer#webpage",
+          `${SITE_URL}/movers-and-packers-in-al-ghadeer#webpage`,
       },
       mainEntity: [
         {

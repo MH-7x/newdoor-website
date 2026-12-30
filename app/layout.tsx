@@ -10,6 +10,7 @@ import {
   DEFAULT_OG_IMAGE,
   DEFAULT_OG_IMAGE_ALT,
   SITE_NAME,
+  SITE_URL,
   SITEWIDE_JSON_LD,
 } from "@/lib/site";
 import "./globals.css";
@@ -35,6 +36,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: SITE_NAME,
     template: "%s",

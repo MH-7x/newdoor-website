@@ -6,15 +6,15 @@ import { ContentImage } from "@/components/ContentImage";
 import { CtaBand } from "@/components/CtaBand";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { JsonLd } from "@/components/JsonLd";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "About NewDoor Movers and Packers | Al Quoz, Dubai",
   description:
     "NewDoor Movers and Packers has moved homes and offices from Al Quoz, Dubai since 2012. Meet the company: our team, trucks, services and how we work.",
-  canonical: "https://newdoormoversandpackers.com/about-us",
+  canonical: `${SITE_URL}/about-us`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/about-newdoor-crew-planning-move.webp",
+    `${SITE_URL}/images/about-newdoor-crew-planning-move.webp`,
   ogImageAlt:
     "Movers and a team leader look at a floor plan on a truck tailgate before starting a move",
 });
@@ -24,46 +24,46 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "AboutPage",
-      "@id": "https://newdoormoversandpackers.com/about-us#webpage",
-      url: "https://newdoormoversandpackers.com/about-us",
+      "@id": `${SITE_URL}/about-us#webpage`,
+      url: `${SITE_URL}/about-us`,
       name: "About NewDoor Movers and Packers | Al Quoz, Dubai",
       description:
         "NewDoor Movers and Packers has moved homes and offices from Al Quoz, Dubai since 2012. Meet the company: our team, trucks, services and how we work.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/about-newdoor-crew-planning-move.webp",
+        url: `${SITE_URL}/images/about-newdoor-crew-planning-move.webp`,
         caption:
           "Movers and a team leader look at a floor plan on a truck tailgate before starting a move",
       },
       mainEntity: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       breadcrumb: {
-        "@id": "https://newdoormoversandpackers.com/about-us#breadcrumb",
+        "@id": `${SITE_URL}/about-us#breadcrumb`,
       },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://newdoormoversandpackers.com/about-us#breadcrumb",
+      "@id": `${SITE_URL}/about-us#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "About Us",
-          item: "https://newdoormoversandpackers.com/about-us",
+          item: `${SITE_URL}/about-us`,
         },
       ],
     },

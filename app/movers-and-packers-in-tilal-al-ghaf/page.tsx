@@ -8,16 +8,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Tilal Al Ghaf | Villas, Townhouses",
   description:
     "Movers and packers in Tilal Al Ghaf for new townhouses, villas and mansions. How to plan around handover, fit-out and new floors, plus a free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf",
+    `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/tilal-al-ghaf-villa-movers-new-home.webp",
+    `${SITE_URL}/images/tilal-al-ghaf-villa-movers-new-home.webp`,
   ogImageAlt:
     "Movers bring a blanket-wrapped dining table into a new modern villa with large windows in Tilal Al Ghaf",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf",
+        `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf`,
       name: "Movers and Packers in Tilal Al Ghaf | Villas, Townhouses",
       description:
         "Movers and packers in Tilal Al Ghaf for new townhouses, villas and mansions. How to plan around handover, fit-out and new floors, plus a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/tilal-al-ghaf-villa-movers-new-home.webp",
+        url: `${SITE_URL}/images/tilal-al-ghaf-villa-movers-new-home.webp`,
         caption:
           "Movers bring a blanket-wrapped dining table into a new modern villa with large windows in Tilal Al Ghaf",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf#service",
+          `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf#service",
+        `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf#service`,
       name: "Movers and Packers in Tilal Al Ghaf",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf",
+      url: `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf`,
       description:
         "Movers and packers in Tilal Al Ghaf for new townhouses, villas and mansions. How to plan around handover, fit-out and new floors, plus a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/tilal-al-ghaf-villa-movers-new-home.webp",
+        `${SITE_URL}/images/tilal-al-ghaf-villa-movers-new-home.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Tilal Al Ghaf",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf",
+          item: `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf#faq",
+        `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-tilal-al-ghaf#webpage",
+          `${SITE_URL}/movers-and-packers-in-tilal-al-ghaf#webpage`,
       },
       mainEntity: [
         {

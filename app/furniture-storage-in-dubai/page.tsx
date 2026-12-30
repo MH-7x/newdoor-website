@@ -10,15 +10,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Furniture Storage in Dubai | Short & Long Term",
   description:
     "Furniture storage in Dubai with collection, wrapping and return. Partner facility with CCTV, climate control and fire protection. Ask for a quote.",
-  canonical: "https://newdoormoversandpackers.com/furniture-storage-in-dubai",
+  canonical: `${SITE_URL}/furniture-storage-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/furniture-storage-dubai-wrapped-sofa-unit.webp",
+    `${SITE_URL}/images/furniture-storage-dubai-wrapped-sofa-unit.webp`,
   ogImageAlt:
     "A mover places a covered sofa on a pallet in a clean, bright indoor storage unit in Dubai",
 });
@@ -29,78 +29,78 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/furniture-storage-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/furniture-storage-in-dubai",
+        `${SITE_URL}/furniture-storage-in-dubai#webpage`,
+      url: `${SITE_URL}/furniture-storage-in-dubai`,
       name: "Furniture Storage in Dubai | Short & Long Term",
       description:
         "Furniture storage in Dubai with collection, wrapping and return. Partner facility with CCTV, climate control and fire protection. Ask for a quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/furniture-storage-dubai-wrapped-sofa-unit.webp",
+        url: `${SITE_URL}/images/furniture-storage-dubai-wrapped-sofa-unit.webp`,
         caption:
           "A mover places a covered sofa on a pallet in a clean, bright indoor storage unit in Dubai",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/furniture-storage-in-dubai#breadcrumb",
+          `${SITE_URL}/furniture-storage-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/furniture-storage-in-dubai#service",
+          `${SITE_URL}/furniture-storage-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/furniture-storage-in-dubai#service",
+        `${SITE_URL}/furniture-storage-in-dubai#service`,
       name: "Furniture Storage in Dubai",
       serviceType: "Furniture Storage",
-      url: "https://newdoormoversandpackers.com/furniture-storage-in-dubai",
+      url: `${SITE_URL}/furniture-storage-in-dubai`,
       description:
         "Furniture storage in Dubai with collection, wrapping and return. Partner facility with CCTV, climate control and fire protection. Ask for a quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/furniture-storage-dubai-wrapped-sofa-unit.webp",
+        `${SITE_URL}/images/furniture-storage-dubai-wrapped-sofa-unit.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/furniture-storage-in-dubai#breadcrumb",
+        `${SITE_URL}/furniture-storage-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Furniture Storage in Dubai",
-          item: "https://newdoormoversandpackers.com/furniture-storage-in-dubai",
+          item: `${SITE_URL}/furniture-storage-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/furniture-storage-in-dubai#faq",
+        `${SITE_URL}/furniture-storage-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/furniture-storage-in-dubai#webpage",
+          `${SITE_URL}/furniture-storage-in-dubai#webpage`,
       },
       mainEntity: [
         {

@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Nad Al Hamar | House Shifting",
   description:
     "Movers and packers in Nad Al Hamar for big walled villas and main-road flats. Learn how we plan volume, heavy pieces and timing. Free home visit.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar",
+    `${SITE_URL}/movers-and-packers-in-nad-al-hamar`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/nad-al-hamar-villa-movers-boundary-wall.webp",
+    `${SITE_URL}/images/nad-al-hamar-villa-movers-boundary-wall.webp`,
   ogImageAlt:
     "Movers guide a wrapped double-door fridge past the high wall of a large villa in Nad Al Hamar, Dubai",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar",
+        `${SITE_URL}/movers-and-packers-in-nad-al-hamar#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-nad-al-hamar`,
       name: "Movers and Packers in Nad Al Hamar | House Shifting",
       description:
         "Movers and packers in Nad Al Hamar for big walled villas and main-road flats. Learn how we plan volume, heavy pieces and timing. Free home visit.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/nad-al-hamar-villa-movers-boundary-wall.webp",
+        url: `${SITE_URL}/images/nad-al-hamar-villa-movers-boundary-wall.webp`,
         caption:
           "Movers guide a wrapped double-door fridge past the high wall of a large villa in Nad Al Hamar, Dubai",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-nad-al-hamar#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar#service",
+          `${SITE_URL}/movers-and-packers-in-nad-al-hamar#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar#service",
+        `${SITE_URL}/movers-and-packers-in-nad-al-hamar#service`,
       name: "Movers and Packers in Nad Al Hamar",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar",
+      url: `${SITE_URL}/movers-and-packers-in-nad-al-hamar`,
       description:
         "Movers and packers in Nad Al Hamar for big walled villas and main-road flats. Learn how we plan volume, heavy pieces and timing. Free home visit.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/nad-al-hamar-villa-movers-boundary-wall.webp",
+        `${SITE_URL}/images/nad-al-hamar-villa-movers-boundary-wall.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-nad-al-hamar#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Nad Al Hamar",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar",
+          item: `${SITE_URL}/movers-and-packers-in-nad-al-hamar`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar#faq",
+        `${SITE_URL}/movers-and-packers-in-nad-al-hamar#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-nad-al-hamar#webpage",
+          `${SITE_URL}/movers-and-packers-in-nad-al-hamar#webpage`,
       },
       mainEntity: [
         {

@@ -17,15 +17,15 @@ import {
   BrandTagIcon,
   ArrowRightIcon,
 } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Moving and Packing Services in Dubai | NewDoor Movers",
   description:
     "Moving and packing services in Dubai for villas, flats, offices, furniture, pianos and safes, plus storage. Find the right one and get a free quote.",
-  canonical: "https://newdoormoversandpackers.com/services",
+  canonical: `${SITE_URL}/services`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/moving-services-dubai-crew-truck-ramp.webp",
+    `${SITE_URL}/images/moving-services-dubai-crew-truck-ramp.webp`,
   ogImageAlt:
     "Three movers load a sofa, a desk and sealed boxes into a white truck from a paved Dubai forecourt",
 });
@@ -35,112 +35,112 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "CollectionPage",
-      "@id": "https://newdoormoversandpackers.com/services#webpage",
-      url: "https://newdoormoversandpackers.com/services",
+      "@id": `${SITE_URL}/services#webpage`,
+      url: `${SITE_URL}/services`,
       name: "Moving and Packing Services in Dubai | NewDoor Movers",
       description:
         "Moving and packing services in Dubai for villas, flats, offices, furniture, pianos and safes, plus storage. Find the right one and get a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/moving-services-dubai-crew-truck-ramp.webp",
+        url: `${SITE_URL}/images/moving-services-dubai-crew-truck-ramp.webp`,
         caption:
           "Three movers load a sofa, a desk and sealed boxes into a white truck from a paved Dubai forecourt",
       },
       breadcrumb: {
-        "@id": "https://newdoormoversandpackers.com/services#breadcrumb",
+        "@id": `${SITE_URL}/services#breadcrumb`,
       },
       mainEntity: {
-        "@id": "https://newdoormoversandpackers.com/services#services",
+        "@id": `${SITE_URL}/services#services`,
       },
     },
     {
       "@type": "ItemList",
-      "@id": "https://newdoormoversandpackers.com/services#services",
+      "@id": `${SITE_URL}/services#services`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Villa movers in Dubai",
-          url: "https://newdoormoversandpackers.com/villa-movers-in-dubai",
+          url: `${SITE_URL}/villa-movers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Apartment movers in Dubai",
-          url: "https://newdoormoversandpackers.com/apartment-movers-in-dubai",
+          url: `${SITE_URL}/apartment-movers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 3,
           name: "House movers and packers in Dubai",
-          url: "https://newdoormoversandpackers.com/house-movers-in-dubai",
+          url: `${SITE_URL}/house-movers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 4,
           name: "Local movers in Dubai",
-          url: "https://newdoormoversandpackers.com/local-movers-in-dubai",
+          url: `${SITE_URL}/local-movers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 5,
           name: "Cheap movers and packers in Dubai",
-          url: "https://newdoormoversandpackers.com/cheap-movers-and-packers-in-dubai",
+          url: `${SITE_URL}/cheap-movers-and-packers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 6,
           name: "Office movers in Dubai",
-          url: "https://newdoormoversandpackers.com/office-movers-in-dubai",
+          url: `${SITE_URL}/office-movers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 7,
           name: "Furniture movers in Dubai",
-          url: "https://newdoormoversandpackers.com/furniture-movers-in-dubai",
+          url: `${SITE_URL}/furniture-movers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 8,
           name: "Piano movers in Dubai",
-          url: "https://newdoormoversandpackers.com/piano-movers-in-dubai",
+          url: `${SITE_URL}/piano-movers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 9,
           name: "Safe movers in Dubai",
-          url: "https://newdoormoversandpackers.com/safe-movers-in-dubai",
+          url: `${SITE_URL}/safe-movers-in-dubai`,
         },
         {
           "@type": "ListItem",
           position: 10,
           name: "Furniture storage in Dubai",
-          url: "https://newdoormoversandpackers.com/furniture-storage-in-dubai",
+          url: `${SITE_URL}/furniture-storage-in-dubai`,
         },
       ],
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://newdoormoversandpackers.com/services#breadcrumb",
+      "@id": `${SITE_URL}/services#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Our Services",
-          item: "https://newdoormoversandpackers.com/services",
+          item: `${SITE_URL}/services`,
         },
       ],
     },

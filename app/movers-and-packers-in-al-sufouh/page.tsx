@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Al Sufouh | Villas & Apartments",
   description:
     "Movers and packers in Al Sufouh 1 and 2 for villas, compounds and flats. Help with urgent moves, tram-side roads and building rules. Free quotes.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh",
+    `${SITE_URL}/movers-and-packers-in-al-sufouh`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/al-sufouh-compound-villa-movers.webp",
+    `${SITE_URL}/images/al-sufouh-compound-villa-movers.webp`,
   ogImageAlt:
     "Movers load a wrapped console table outside a compound villa shaded by palms in Al Sufouh, Dubai",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh",
+        `${SITE_URL}/movers-and-packers-in-al-sufouh#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-al-sufouh`,
       name: "Movers and Packers in Al Sufouh | Villas & Apartments",
       description:
         "Movers and packers in Al Sufouh 1 and 2 for villas, compounds and flats. Help with urgent moves, tram-side roads and building rules. Free quotes.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/al-sufouh-compound-villa-movers.webp",
+        url: `${SITE_URL}/images/al-sufouh-compound-villa-movers.webp`,
         caption:
           "Movers load a wrapped console table outside a compound villa shaded by palms in Al Sufouh, Dubai",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-al-sufouh#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh#service",
+          `${SITE_URL}/movers-and-packers-in-al-sufouh#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh#service",
+        `${SITE_URL}/movers-and-packers-in-al-sufouh#service`,
       name: "Movers and Packers in Al Sufouh",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh",
+      url: `${SITE_URL}/movers-and-packers-in-al-sufouh`,
       description:
         "Movers and packers in Al Sufouh 1 and 2 for villas, compounds and flats. Help with urgent moves, tram-side roads and building rules. Free quotes.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/al-sufouh-compound-villa-movers.webp",
+        `${SITE_URL}/images/al-sufouh-compound-villa-movers.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-al-sufouh#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Al Sufouh",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh",
+          item: `${SITE_URL}/movers-and-packers-in-al-sufouh`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh#faq",
+        `${SITE_URL}/movers-and-packers-in-al-sufouh#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-sufouh#webpage",
+          `${SITE_URL}/movers-and-packers-in-al-sufouh#webpage`,
       },
       mainEntity: [
         {

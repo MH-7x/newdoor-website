@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Dubailand | Homes in Every Area",
   description:
     "Movers and packers in Dubailand for flats, townhouses and villas. Find your community, see who gives the permit, and get a free moving quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand",
+    `${SITE_URL}/movers-and-packers-in-dubailand`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/dubailand-movers-truck-community-road.webp",
+    `${SITE_URL}/images/dubailand-movers-truck-community-road.webp`,
   ogImageAlt:
     "A white moving truck waits by a landscaped community road in Dubailand while movers check the load",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand",
+        `${SITE_URL}/movers-and-packers-in-dubailand#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-dubailand`,
       name: "Movers and Packers in Dubailand | Homes in Every Area",
       description:
         "Movers and packers in Dubailand for flats, townhouses and villas. Find your community, see who gives the permit, and get a free moving quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/dubailand-movers-truck-community-road.webp",
+        url: `${SITE_URL}/images/dubailand-movers-truck-community-road.webp`,
         caption:
           "A white moving truck waits by a landscaped community road in Dubailand while movers check the load",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-dubailand#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand#service",
+          `${SITE_URL}/movers-and-packers-in-dubailand#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand#service",
+        `${SITE_URL}/movers-and-packers-in-dubailand#service`,
       name: "Movers and Packers in Dubailand",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand",
+      url: `${SITE_URL}/movers-and-packers-in-dubailand`,
       description:
         "Movers and packers in Dubailand for flats, townhouses and villas. Find your community, see who gives the permit, and get a free moving quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/dubailand-movers-truck-community-road.webp",
+        `${SITE_URL}/images/dubailand-movers-truck-community-road.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-dubailand#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Dubailand",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand",
+          item: `${SITE_URL}/movers-and-packers-in-dubailand`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand#faq",
+        `${SITE_URL}/movers-and-packers-in-dubailand#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubailand#webpage",
+          `${SITE_URL}/movers-and-packers-in-dubailand#webpage`,
       },
       mainEntity: [
         {

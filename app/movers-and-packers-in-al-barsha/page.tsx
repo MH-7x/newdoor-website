@@ -9,15 +9,15 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Al Barsha | Flats & Villas",
   description:
     "Movers and packers in Al Barsha 1, 2, 3 and South. See how flats and villas need different plans, what affects the cost and how to book a free quote.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha",
+  canonical: `${SITE_URL}/movers-and-packers-in-al-barsha`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/al-barsha-movers-villa-street.webp",
+    `${SITE_URL}/images/al-barsha-movers-villa-street.webp`,
   ogImageAlt:
     "Movers load a covered dining chair set outside a walled villa on a quiet Al Barsha street",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha",
+        `${SITE_URL}/movers-and-packers-in-al-barsha#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-al-barsha`,
       name: "Movers and Packers in Al Barsha | Flats & Villas",
       description:
         "Movers and packers in Al Barsha 1, 2, 3 and South. See how flats and villas need different plans, what affects the cost and how to book a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/al-barsha-movers-villa-street.webp",
+        url: `${SITE_URL}/images/al-barsha-movers-villa-street.webp`,
         caption:
           "Movers load a covered dining chair set outside a walled villa on a quiet Al Barsha street",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-al-barsha#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha#service",
+          `${SITE_URL}/movers-and-packers-in-al-barsha#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha#service",
+        `${SITE_URL}/movers-and-packers-in-al-barsha#service`,
       name: "Movers and Packers in Al Barsha",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha",
+      url: `${SITE_URL}/movers-and-packers-in-al-barsha`,
       description:
         "Movers and packers in Al Barsha 1, 2, 3 and South. See how flats and villas need different plans, what affects the cost and how to book a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/al-barsha-movers-villa-street.webp",
+        `${SITE_URL}/images/al-barsha-movers-villa-street.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-al-barsha#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Al Barsha",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha",
+          item: `${SITE_URL}/movers-and-packers-in-al-barsha`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha#faq",
+        `${SITE_URL}/movers-and-packers-in-al-barsha#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-barsha#webpage",
+          `${SITE_URL}/movers-and-packers-in-al-barsha#webpage`,
       },
       mainEntity: [
         {

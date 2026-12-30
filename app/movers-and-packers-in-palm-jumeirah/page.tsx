@@ -10,16 +10,16 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Palm Jumeirah | Villas & Apartments",
   description:
     "Movers and packers in Palm Jumeirah for frond villas and trunk apartments. See permit steps, moving hours and access tips, then get a free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah",
+    `${SITE_URL}/movers-and-packers-in-palm-jumeirah`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/palm-jumeirah-villa-movers-frond.webp",
+    `${SITE_URL}/images/palm-jumeirah-villa-movers-frond.webp`,
   ogImageAlt:
     "Movers bring a wrapped armchair out of a beachfront villa on a Palm Jumeirah frond, with calm water behind",
 });
@@ -30,44 +30,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah",
+        `${SITE_URL}/movers-and-packers-in-palm-jumeirah#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-palm-jumeirah`,
       name: "Movers and Packers in Palm Jumeirah | Villas & Apartments",
       description:
         "Movers and packers in Palm Jumeirah for frond villas and trunk apartments. See permit steps, moving hours and access tips, then get a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/palm-jumeirah-villa-movers-frond.webp",
+        url: `${SITE_URL}/images/palm-jumeirah-villa-movers-frond.webp`,
         caption:
           "Movers bring a wrapped armchair out of a beachfront villa on a Palm Jumeirah frond, with calm water behind",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-palm-jumeirah#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah#service",
+          `${SITE_URL}/movers-and-packers-in-palm-jumeirah#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah#service",
+        `${SITE_URL}/movers-and-packers-in-palm-jumeirah#service`,
       name: "Movers and Packers in Palm Jumeirah",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah",
+      url: `${SITE_URL}/movers-and-packers-in-palm-jumeirah`,
       description:
         "Movers and packers in Palm Jumeirah for frond villas and trunk apartments. See permit steps, moving hours and access tips, then get a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -78,34 +78,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/palm-jumeirah-villa-movers-frond.webp",
+        `${SITE_URL}/images/palm-jumeirah-villa-movers-frond.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-palm-jumeirah#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Palm Jumeirah",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah",
+          item: `${SITE_URL}/movers-and-packers-in-palm-jumeirah`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah#faq",
+        `${SITE_URL}/movers-and-packers-in-palm-jumeirah#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-palm-jumeirah#webpage",
+          `${SITE_URL}/movers-and-packers-in-palm-jumeirah#webpage`,
       },
       mainEntity: [
         {

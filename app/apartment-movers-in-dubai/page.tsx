@@ -10,16 +10,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 import { CheckIcon } from "@/components/Icons";
 
 export const metadata = buildPageMetadata({
   title: "Apartment Movers in Dubai | Lift, Permit & Packing Help",
   description:
     "Apartment movers in Dubai for studios to 3-bedroom flats, from AED 683. Learn how lifts, loading bays and permits shape your move, then get a free quote.",
-  canonical: "https://newdoormoversandpackers.com/apartment-movers-in-dubai",
+  canonical: `${SITE_URL}/apartment-movers-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/apartment-movers-dubai-service-lift.webp",
+    `${SITE_URL}/images/apartment-movers-dubai-service-lift.webp`,
   ogImageAlt:
     "Two movers guide a wrapped mattress into the padded service lift of a Dubai apartment tower",
 });
@@ -30,78 +30,78 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/apartment-movers-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/apartment-movers-in-dubai",
+        `${SITE_URL}/apartment-movers-in-dubai#webpage`,
+      url: `${SITE_URL}/apartment-movers-in-dubai`,
       name: "Apartment Movers in Dubai | Lift, Permit & Packing Help",
       description:
         "Apartment movers in Dubai for studios to 3-bedroom flats, from AED 683. Learn how lifts, loading bays and permits shape your move, then get a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/apartment-movers-dubai-service-lift.webp",
+        url: `${SITE_URL}/images/apartment-movers-dubai-service-lift.webp`,
         caption:
           "Two movers guide a wrapped mattress into the padded service lift of a Dubai apartment tower",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/apartment-movers-in-dubai#breadcrumb",
+          `${SITE_URL}/apartment-movers-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/apartment-movers-in-dubai#service",
+          `${SITE_URL}/apartment-movers-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/apartment-movers-in-dubai#service",
+        `${SITE_URL}/apartment-movers-in-dubai#service`,
       name: "Apartment Movers in Dubai",
       serviceType: "Apartment Moving",
-      url: "https://newdoormoversandpackers.com/apartment-movers-in-dubai",
+      url: `${SITE_URL}/apartment-movers-in-dubai`,
       description:
         "Apartment movers in Dubai for studios to 3-bedroom flats, from AED 683. Learn how lifts, loading bays and permits shape your move, then get a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/apartment-movers-dubai-service-lift.webp",
+        `${SITE_URL}/images/apartment-movers-dubai-service-lift.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/apartment-movers-in-dubai#breadcrumb",
+        `${SITE_URL}/apartment-movers-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Apartment Movers in Dubai",
-          item: "https://newdoormoversandpackers.com/apartment-movers-in-dubai",
+          item: `${SITE_URL}/apartment-movers-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/apartment-movers-in-dubai#faq",
+        `${SITE_URL}/apartment-movers-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/apartment-movers-in-dubai#webpage",
+          `${SITE_URL}/apartment-movers-in-dubai#webpage`,
       },
       mainEntity: [
         {

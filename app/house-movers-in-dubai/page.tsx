@@ -10,16 +10,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 import { CheckIcon } from "@/components/Icons";
 
 export const metadata = buildPageMetadata({
   title: "House Movers and Packers in Dubai | Full Home Moves",
   description:
     "House movers and packers in Dubai for whole-family moves. Get a room-by-room packing plan, clear prices from AED 998 and one team from door to door.",
-  canonical: "https://newdoormoversandpackers.com/house-movers-in-dubai",
+  canonical: `${SITE_URL}/house-movers-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/house-movers-dubai-family-living-room.webp",
+    `${SITE_URL}/images/house-movers-dubai-family-living-room.webp`,
   ogImageAlt:
     "Movers fill labelled boxes in a family living room in Dubai while a wrapped bookcase waits by the door",
 });
@@ -29,76 +29,76 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://newdoormoversandpackers.com/house-movers-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/house-movers-in-dubai",
+      "@id": `${SITE_URL}/house-movers-in-dubai#webpage`,
+      url: `${SITE_URL}/house-movers-in-dubai`,
       name: "House Movers and Packers in Dubai | Full Home Moves",
       description:
         "House movers and packers in Dubai for whole-family moves. Get a room-by-room packing plan, clear prices from AED 998 and one team from door to door.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/house-movers-dubai-family-living-room.webp",
+        url: `${SITE_URL}/images/house-movers-dubai-family-living-room.webp`,
         caption:
           "Movers fill labelled boxes in a family living room in Dubai while a wrapped bookcase waits by the door",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/house-movers-in-dubai#breadcrumb",
+          `${SITE_URL}/house-movers-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/house-movers-in-dubai#service",
+          `${SITE_URL}/house-movers-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
-      "@id": "https://newdoormoversandpackers.com/house-movers-in-dubai#service",
+      "@id": `${SITE_URL}/house-movers-in-dubai#service`,
       name: "House Movers and Packers in Dubai",
       serviceType: "House Moving",
-      url: "https://newdoormoversandpackers.com/house-movers-in-dubai",
+      url: `${SITE_URL}/house-movers-in-dubai`,
       description:
         "House movers and packers in Dubai for whole-family moves. Get a room-by-room packing plan, clear prices from AED 998 and one team from door to door.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/house-movers-dubai-family-living-room.webp",
+        `${SITE_URL}/images/house-movers-dubai-family-living-room.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/house-movers-in-dubai#breadcrumb",
+        `${SITE_URL}/house-movers-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "House Movers and Packers in Dubai",
-          item: "https://newdoormoversandpackers.com/house-movers-in-dubai",
+          item: `${SITE_URL}/house-movers-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
-      "@id": "https://newdoormoversandpackers.com/house-movers-in-dubai#faq",
+      "@id": `${SITE_URL}/house-movers-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/house-movers-in-dubai#webpage",
+          `${SITE_URL}/house-movers-in-dubai#webpage`,
       },
       mainEntity: [
         {

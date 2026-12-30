@@ -9,15 +9,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Safe Movers in Dubai | Steel Safe & Locker Moving",
   description:
     "Safe movers in Dubai for steel safes, vaults and heavy lockers at home or work. Weight checks, stairs, winches and cranes planned before moving day.",
-  canonical: "https://newdoormoversandpackers.com/safe-movers-in-dubai",
+  canonical: `${SITE_URL}/safe-movers-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/safe-movers-dubai-steel-safe-trolley.webp",
+    `${SITE_URL}/images/safe-movers-dubai-steel-safe-trolley.webp`,
   ogImageAlt:
     "Two movers tilt a grey steel safe onto a heavy-duty trolley over floor boards in a Dubai home",
 });
@@ -27,76 +27,76 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://newdoormoversandpackers.com/safe-movers-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/safe-movers-in-dubai",
+      "@id": `${SITE_URL}/safe-movers-in-dubai#webpage`,
+      url: `${SITE_URL}/safe-movers-in-dubai`,
       name: "Safe Movers in Dubai | Steel Safe & Locker Moving",
       description:
         "Safe movers in Dubai for steel safes, vaults and heavy lockers at home or work. Weight checks, stairs, winches and cranes planned before moving day.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/safe-movers-dubai-steel-safe-trolley.webp",
+        url: `${SITE_URL}/images/safe-movers-dubai-steel-safe-trolley.webp`,
         caption:
           "Two movers tilt a grey steel safe onto a heavy-duty trolley over floor boards in a Dubai home",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/safe-movers-in-dubai#breadcrumb",
+          `${SITE_URL}/safe-movers-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/safe-movers-in-dubai#service",
+          `${SITE_URL}/safe-movers-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
-      "@id": "https://newdoormoversandpackers.com/safe-movers-in-dubai#service",
+      "@id": `${SITE_URL}/safe-movers-in-dubai#service`,
       name: "Safe Movers in Dubai",
       serviceType: "Safe and Locker Moving",
-      url: "https://newdoormoversandpackers.com/safe-movers-in-dubai",
+      url: `${SITE_URL}/safe-movers-in-dubai`,
       description:
         "Safe movers in Dubai for steel safes, vaults and heavy lockers at home or work. Weight checks, stairs, winches and cranes planned before moving day.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/safe-movers-dubai-steel-safe-trolley.webp",
+        `${SITE_URL}/images/safe-movers-dubai-steel-safe-trolley.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/safe-movers-in-dubai#breadcrumb",
+        `${SITE_URL}/safe-movers-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Safe Movers in Dubai",
-          item: "https://newdoormoversandpackers.com/safe-movers-in-dubai",
+          item: `${SITE_URL}/safe-movers-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
-      "@id": "https://newdoormoversandpackers.com/safe-movers-in-dubai#faq",
+      "@id": `${SITE_URL}/safe-movers-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/safe-movers-in-dubai#webpage",
+          `${SITE_URL}/safe-movers-in-dubai#webpage`,
       },
       mainEntity: [
         {

@@ -2,6 +2,7 @@
 
 import { cookies, headers } from "next/headers";
 import { Resend } from "resend";
+import { SITE_URL } from "@/lib/site";
 
 const QUOTE_STATUS_COOKIE = "nd_quote_status";
 
@@ -255,6 +256,7 @@ export async function submitQuote(formData: FormData): Promise<void> {
   const safeSubmittedAt = escapeHtml(submittedAt);
   const safeTelHref = escapeHtml(telHref);
   const safeWaHref = escapeHtml(waHref);
+  const safeSiteHost = escapeHtml(SITE_URL.replace(/^https?:\/\//, ""));
   const safeMessageHtml = message
     ? escapeHtml(message).replaceAll("\n", "<br />")
     : "";
@@ -434,7 +436,7 @@ export async function submitQuote(formData: FormData): Promise<void> {
             <!-- Quiet Footer -->
             <tr>
               <td style="background-color:#F8F9FA;border-top:1px solid #E5E7EB;padding:14px 22px;font-size:12px;line-height:1.5;color:#5F6367;">
-                Sent automatically from <strong>newdoormoversandpackers.com</strong>. Tap Call or WhatsApp above to reply directly to the customer.
+                Sent automatically from <strong>${safeSiteHost}</strong>. Tap Call or WhatsApp above to reply directly to the customer.
               </td>
             </tr>
           </table>

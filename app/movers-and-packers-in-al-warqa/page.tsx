@@ -10,16 +10,16 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Al Warqa | Flats & Villas",
   description:
     "Movers and packers in Al Warqa for Warqa 1 apartments and family villas in Warqa 2, 3 and 4. See prices, timings and tips, then get a free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa",
+    `${SITE_URL}/movers-and-packers-in-al-warqa`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/al-warqa-movers-low-rise-street.webp",
+    `${SITE_URL}/images/al-warqa-movers-low-rise-street.webp`,
   ogImageAlt:
     "Movers bring a wrapped washing machine out of a mid-rise apartment building in Al Warqa",
 });
@@ -30,44 +30,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa",
+        `${SITE_URL}/movers-and-packers-in-al-warqa#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-al-warqa`,
       name: "Movers and Packers in Al Warqa | Flats & Villas",
       description:
         "Movers and packers in Al Warqa for Warqa 1 apartments and family villas in Warqa 2, 3 and 4. See prices, timings and tips, then get a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/al-warqa-movers-low-rise-street.webp",
+        url: `${SITE_URL}/images/al-warqa-movers-low-rise-street.webp`,
         caption:
           "Movers bring a wrapped washing machine out of a mid-rise apartment building in Al Warqa",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-al-warqa#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa#service",
+          `${SITE_URL}/movers-and-packers-in-al-warqa#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa#service",
+        `${SITE_URL}/movers-and-packers-in-al-warqa#service`,
       name: "Movers and Packers in Al Warqa",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa",
+      url: `${SITE_URL}/movers-and-packers-in-al-warqa`,
       description:
         "Movers and packers in Al Warqa for Warqa 1 apartments and family villas in Warqa 2, 3 and 4. See prices, timings and tips, then get a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -78,34 +78,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/al-warqa-movers-low-rise-street.webp",
+        `${SITE_URL}/images/al-warqa-movers-low-rise-street.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-al-warqa#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Al Warqa",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa",
+          item: `${SITE_URL}/movers-and-packers-in-al-warqa`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa#faq",
+        `${SITE_URL}/movers-and-packers-in-al-warqa#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-warqa#webpage",
+          `${SITE_URL}/movers-and-packers-in-al-warqa#webpage`,
       },
       mainEntity: [
         {

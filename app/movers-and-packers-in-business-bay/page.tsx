@@ -8,16 +8,16 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Business Bay | Homes & Offices",
   description:
     "Movers and packers in Business Bay for studios, apartments and offices. Tips on loading bays, busy lifts and truck hours, plus a free moving quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay",
+    `${SITE_URL}/movers-and-packers-in-business-bay`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/business-bay-movers-canal-tower.webp",
+    `${SITE_URL}/images/business-bay-movers-canal-tower.webp`,
   ogImageAlt:
     "Movers push a trolley of office crates into a glass tower beside the canal in Business Bay",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay",
+        `${SITE_URL}/movers-and-packers-in-business-bay#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-business-bay`,
       name: "Movers and Packers in Business Bay | Homes & Offices",
       description:
         "Movers and packers in Business Bay for studios, apartments and offices. Tips on loading bays, busy lifts and truck hours, plus a free moving quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/business-bay-movers-canal-tower.webp",
+        url: `${SITE_URL}/images/business-bay-movers-canal-tower.webp`,
         caption:
           "Movers push a trolley of office crates into a glass tower beside the canal in Business Bay",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-business-bay#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay#service",
+          `${SITE_URL}/movers-and-packers-in-business-bay#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay#service",
+        `${SITE_URL}/movers-and-packers-in-business-bay#service`,
       name: "Movers and Packers in Business Bay",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay",
+      url: `${SITE_URL}/movers-and-packers-in-business-bay`,
       description:
         "Movers and packers in Business Bay for studios, apartments and offices. Tips on loading bays, busy lifts and truck hours, plus a free moving quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/business-bay-movers-canal-tower.webp",
+        `${SITE_URL}/images/business-bay-movers-canal-tower.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-business-bay#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Business Bay",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay",
+          item: `${SITE_URL}/movers-and-packers-in-business-bay`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay#faq",
+        `${SITE_URL}/movers-and-packers-in-business-bay#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-business-bay#webpage",
+          `${SITE_URL}/movers-and-packers-in-business-bay#webpage`,
       },
       mainEntity: [
         {

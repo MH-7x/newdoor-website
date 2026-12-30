@@ -8,15 +8,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Piano Movers in Dubai | Upright, Baby Grand & Grand",
   description:
     "Piano movers in Dubai for uprights, baby grands and full concert models. Skid boards, padded wrapping and cooled transport. Get a quote for your piano.",
-  canonical: "https://newdoormoversandpackers.com/piano-movers-in-dubai",
+  canonical: `${SITE_URL}/piano-movers-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/piano-movers-dubai-grand-piano-skid-board.webp",
+    `${SITE_URL}/images/piano-movers-dubai-grand-piano-skid-board.webp`,
   ogImageAlt:
     "Movers strap a padded grand piano on its side to a skid board in a bright Dubai living room",
 });
@@ -26,76 +26,76 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://newdoormoversandpackers.com/piano-movers-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/piano-movers-in-dubai",
+      "@id": `${SITE_URL}/piano-movers-in-dubai#webpage`,
+      url: `${SITE_URL}/piano-movers-in-dubai`,
       name: "Piano Movers in Dubai | Upright, Baby Grand & Grand",
       description:
         "Piano movers in Dubai for uprights, baby grands and full concert models. Skid boards, padded wrapping and cooled transport. Get a quote for your piano.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/piano-movers-dubai-grand-piano-skid-board.webp",
+        url: `${SITE_URL}/images/piano-movers-dubai-grand-piano-skid-board.webp`,
         caption:
           "Movers strap a padded grand piano on its side to a skid board in a bright Dubai living room",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/piano-movers-in-dubai#breadcrumb",
+          `${SITE_URL}/piano-movers-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/piano-movers-in-dubai#service",
+          `${SITE_URL}/piano-movers-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
-      "@id": "https://newdoormoversandpackers.com/piano-movers-in-dubai#service",
+      "@id": `${SITE_URL}/piano-movers-in-dubai#service`,
       name: "Piano Movers in Dubai",
       serviceType: "Piano Moving",
-      url: "https://newdoormoversandpackers.com/piano-movers-in-dubai",
+      url: `${SITE_URL}/piano-movers-in-dubai`,
       description:
         "Piano movers in Dubai for uprights, baby grands and full concert models. Skid boards, padded wrapping and cooled transport. Get a quote for your piano.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/piano-movers-dubai-grand-piano-skid-board.webp",
+        `${SITE_URL}/images/piano-movers-dubai-grand-piano-skid-board.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/piano-movers-in-dubai#breadcrumb",
+        `${SITE_URL}/piano-movers-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Piano Movers in Dubai",
-          item: "https://newdoormoversandpackers.com/piano-movers-in-dubai",
+          item: `${SITE_URL}/piano-movers-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
-      "@id": "https://newdoormoversandpackers.com/piano-movers-in-dubai#faq",
+      "@id": `${SITE_URL}/piano-movers-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/piano-movers-in-dubai#webpage",
+          `${SITE_URL}/piano-movers-in-dubai#webpage`,
       },
       mainEntity: [
         {

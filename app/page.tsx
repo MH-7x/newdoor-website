@@ -24,6 +24,7 @@ import {
   BrandCrateIcon,
 } from "@/components/Icons";
 import {
+  SITE_URL,
   buildPageMetadata,
   PHONE_DISPLAY,
   PHONE_HREF,
@@ -34,9 +35,9 @@ export const metadata = buildPageMetadata({
   title: "Movers and Packers in Dubai | Prices From AED 683",
   description:
     "Movers and packers in Dubai for homes, villas and offices. See starting prices from AED 683, how a move works, and book a free site visit with NewDoor.",
-  canonical: "https://newdoormoversandpackers.com/",
+  canonical: `${SITE_URL}/`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/movers-packers-dubai-apartment-loading.webp",
+    `${SITE_URL}/images/movers-packers-dubai-apartment-loading.webp`,
   ogImageAlt:
     "Two movers in orange shirts load a blanket-wrapped sofa into a truck outside a Dubai apartment building",
 });
@@ -46,30 +47,30 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://newdoormoversandpackers.com/#webpage",
-      url: "https://newdoormoversandpackers.com/",
+      "@id": `${SITE_URL}/#webpage`,
+      url: `${SITE_URL}/`,
       name: "Movers and Packers in Dubai | Prices From AED 683",
       description:
         "Movers and packers in Dubai for homes, villas and offices. See starting prices from AED 683, how a move works, and book a free site visit with NewDoor.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/movers-packers-dubai-apartment-loading.webp",
+        url: `${SITE_URL}/images/movers-packers-dubai-apartment-loading.webp`,
         caption:
           "Two movers in orange shirts load a blanket-wrapped sofa into a truck outside a Dubai apartment building",
       },
     },
     {
       "@type": "FAQPage",
-      "@id": "https://newdoormoversandpackers.com/#faq",
+      "@id": `${SITE_URL}/#faq`,
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#webpage",
+        "@id": `${SITE_URL}/#webpage`,
       },
       mainEntity: [
         {

@@ -8,16 +8,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Burj Khalifa | High-Rise Moves",
   description:
     "Movers and packers in Burj Khalifa and Downtown Dubai. Plan tower access, lift time and delicate packing for a high floor, and request a free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa",
+    `${SITE_URL}/movers-and-packers-in-burj-khalifa`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/burj-khalifa-downtown-movers-apartment.webp",
+    `${SITE_URL}/images/burj-khalifa-downtown-movers-apartment.webp`,
   ogImageAlt:
     "Movers wrap a glass table in a high-floor apartment with Downtown Dubai towers beyond the window",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa",
+        `${SITE_URL}/movers-and-packers-in-burj-khalifa#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-burj-khalifa`,
       name: "Movers and Packers in Burj Khalifa | High-Rise Moves",
       description:
         "Movers and packers in Burj Khalifa and Downtown Dubai. Plan tower access, lift time and delicate packing for a high floor, and request a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/burj-khalifa-downtown-movers-apartment.webp",
+        url: `${SITE_URL}/images/burj-khalifa-downtown-movers-apartment.webp`,
         caption:
           "Movers wrap a glass table in a high-floor apartment with Downtown Dubai towers beyond the window",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-burj-khalifa#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa#service",
+          `${SITE_URL}/movers-and-packers-in-burj-khalifa#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa#service",
+        `${SITE_URL}/movers-and-packers-in-burj-khalifa#service`,
       name: "Movers and Packers in Burj Khalifa",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa",
+      url: `${SITE_URL}/movers-and-packers-in-burj-khalifa`,
       description:
         "Movers and packers in Burj Khalifa and Downtown Dubai. Plan tower access, lift time and delicate packing for a high floor, and request a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/burj-khalifa-downtown-movers-apartment.webp",
+        `${SITE_URL}/images/burj-khalifa-downtown-movers-apartment.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-burj-khalifa#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Burj Khalifa",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa",
+          item: `${SITE_URL}/movers-and-packers-in-burj-khalifa`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa#faq",
+        `${SITE_URL}/movers-and-packers-in-burj-khalifa#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-burj-khalifa#webpage",
+          `${SITE_URL}/movers-and-packers-in-burj-khalifa#webpage`,
       },
       mainEntity: [
         {

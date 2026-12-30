@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Al Barari | Villas, Pianos, Gardens",
   description:
     "Movers and packers in Al Barari for large villas and garden apartments. Planning for art, pianos and outdoor furniture. Book a free site visit.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari",
+    `${SITE_URL}/movers-and-packers-in-al-barari`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/al-barari-villa-movers-green-garden.webp",
+    `${SITE_URL}/images/al-barari-villa-movers-green-garden.webp`,
   ogImageAlt:
     "Movers carry a wrapped garden bench along a stone path through dense greenery at a villa in Al Barari",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari",
+        `${SITE_URL}/movers-and-packers-in-al-barari#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-al-barari`,
       name: "Movers and Packers in Al Barari | Villas, Pianos, Gardens",
       description:
         "Movers and packers in Al Barari for large villas and garden apartments. Planning for art, pianos and outdoor furniture. Book a free site visit.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/al-barari-villa-movers-green-garden.webp",
+        url: `${SITE_URL}/images/al-barari-villa-movers-green-garden.webp`,
         caption:
           "Movers carry a wrapped garden bench along a stone path through dense greenery at a villa in Al Barari",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-al-barari#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari#service",
+          `${SITE_URL}/movers-and-packers-in-al-barari#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari#service",
+        `${SITE_URL}/movers-and-packers-in-al-barari#service`,
       name: "Movers and Packers in Al Barari",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari",
+      url: `${SITE_URL}/movers-and-packers-in-al-barari`,
       description:
         "Movers and packers in Al Barari for large villas and garden apartments. Planning for art, pianos and outdoor furniture. Book a free site visit.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/al-barari-villa-movers-green-garden.webp",
+        `${SITE_URL}/images/al-barari-villa-movers-green-garden.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-al-barari#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Al Barari",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari",
+          item: `${SITE_URL}/movers-and-packers-in-al-barari`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari#faq",
+        `${SITE_URL}/movers-and-packers-in-al-barari#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-barari#webpage",
+          `${SITE_URL}/movers-and-packers-in-al-barari#webpage`,
       },
       mainEntity: [
         {

@@ -9,15 +9,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Al Ain | Villa & Home Moves",
   description:
     "Movers and packers in Al Ain for villas and flats, with long-distance moves to and from Dubai. Plan loading, heat and timing, then get a free quote.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain",
+  canonical: `${SITE_URL}/movers-and-packers-in-al-ain`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/movers-packers-al-ain-villa-courtyard.webp",
+    `${SITE_URL}/images/movers-packers-al-ain-villa-courtyard.webp`,
   ogImageAlt:
     "Movers carry a covered majlis sofa across a walled villa courtyard with date palms in Al Ain",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain",
+        `${SITE_URL}/movers-and-packers-in-al-ain#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-al-ain`,
       name: "Movers and Packers in Al Ain | Villa & Home Moves",
       description:
         "Movers and packers in Al Ain for villas and flats, with long-distance moves to and from Dubai. Plan loading, heat and timing, then get a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/movers-packers-al-ain-villa-courtyard.webp",
+        url: `${SITE_URL}/images/movers-packers-al-ain-villa-courtyard.webp`,
         caption:
           "Movers carry a covered majlis sofa across a walled villa courtyard with date palms in Al Ain",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-al-ain#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain#service",
+          `${SITE_URL}/movers-and-packers-in-al-ain#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain#service",
+        `${SITE_URL}/movers-and-packers-in-al-ain#service`,
       name: "Movers and Packers in Al Ain",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain",
+      url: `${SITE_URL}/movers-and-packers-in-al-ain`,
       description:
         "Movers and packers in Al Ain for villas and flats, with long-distance moves to and from Dubai. Plan loading, heat and timing, then get a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/movers-packers-al-ain-villa-courtyard.webp",
+        `${SITE_URL}/images/movers-packers-al-ain-villa-courtyard.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-al-ain#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Al Ain",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain",
+          item: `${SITE_URL}/movers-and-packers-in-al-ain`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain#faq",
+        `${SITE_URL}/movers-and-packers-in-al-ain#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-ain#webpage",
+          `${SITE_URL}/movers-and-packers-in-al-ain#webpage`,
       },
       mainEntity: [
         {

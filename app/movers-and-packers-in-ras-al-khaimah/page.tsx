@@ -8,16 +8,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Ras Al Khaimah | RAK Home Moves",
   description:
     "Movers and packers in Ras Al Khaimah with plans to suit flats, villas and beach homes. Compare three service levels and get a free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah",
+    `${SITE_URL}/movers-and-packers-in-ras-al-khaimah`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/movers-packers-ras-al-khaimah-coast-villa.webp",
+    `${SITE_URL}/images/movers-packers-ras-al-khaimah-coast-villa.webp`,
   ogImageAlt:
     "Movers bring boxes to a white waterfront townhouse in Ras Al Khaimah with mountains in the distance",
 });
@@ -28,78 +28,78 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah",
+        `${SITE_URL}/movers-and-packers-in-ras-al-khaimah#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-ras-al-khaimah`,
       name: "Movers and Packers in Ras Al Khaimah | RAK Home Moves",
       description:
         "Movers and packers in Ras Al Khaimah with plans to suit flats, villas and beach homes. Compare three service levels and get a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/movers-packers-ras-al-khaimah-coast-villa.webp",
+        url: `${SITE_URL}/images/movers-packers-ras-al-khaimah-coast-villa.webp`,
         caption:
           "Movers bring boxes to a white waterfront townhouse in Ras Al Khaimah with mountains in the distance",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-ras-al-khaimah#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah#service",
+          `${SITE_URL}/movers-and-packers-in-ras-al-khaimah#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah#service",
+        `${SITE_URL}/movers-and-packers-in-ras-al-khaimah#service`,
       name: "Movers and Packers in Ras Al Khaimah",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah",
+      url: `${SITE_URL}/movers-and-packers-in-ras-al-khaimah`,
       description:
         "Movers and packers in Ras Al Khaimah with plans to suit flats, villas and beach homes. Compare three service levels and get a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "AdministrativeArea",
         name: "Ras Al Khaimah",
       },
       image:
-        "https://newdoormoversandpackers.com/images/movers-packers-ras-al-khaimah-coast-villa.webp",
+        `${SITE_URL}/images/movers-packers-ras-al-khaimah-coast-villa.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-ras-al-khaimah#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Ras Al Khaimah",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah",
+          item: `${SITE_URL}/movers-and-packers-in-ras-al-khaimah`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah#faq",
+        `${SITE_URL}/movers-and-packers-in-ras-al-khaimah#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-ras-al-khaimah#webpage",
+          `${SITE_URL}/movers-and-packers-in-ras-al-khaimah#webpage`,
       },
       mainEntity: [
         {

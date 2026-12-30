@@ -8,16 +8,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Emirates Hills | Large Villas",
   description:
     "Movers and packers in Emirates Hills for large private villas. Multi-day packing, artwork and piano care, discreet crews and a free survey at home.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills",
+    `${SITE_URL}/movers-and-packers-in-emirates-hills`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/emirates-hills-movers-villa-artwork.webp",
+    `${SITE_URL}/images/emirates-hills-movers-villa-artwork.webp`,
   ogImageAlt:
     "Two movers carry a large wrapped painting through the tall entrance hall of a private villa",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills",
+        `${SITE_URL}/movers-and-packers-in-emirates-hills#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-emirates-hills`,
       name: "Movers and Packers in Emirates Hills | Large Villas",
       description:
         "Movers and packers in Emirates Hills for large private villas. Multi-day packing, artwork and piano care, discreet crews and a free survey at home.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/emirates-hills-movers-villa-artwork.webp",
+        url: `${SITE_URL}/images/emirates-hills-movers-villa-artwork.webp`,
         caption:
           "Two movers carry a large wrapped painting through the tall entrance hall of a private villa",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-emirates-hills#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills#service",
+          `${SITE_URL}/movers-and-packers-in-emirates-hills#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills#service",
+        `${SITE_URL}/movers-and-packers-in-emirates-hills#service`,
       name: "Movers and Packers in Emirates Hills",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills",
+      url: `${SITE_URL}/movers-and-packers-in-emirates-hills`,
       description:
         "Movers and packers in Emirates Hills for large private villas. Multi-day packing, artwork and piano care, discreet crews and a free survey at home.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/emirates-hills-movers-villa-artwork.webp",
+        `${SITE_URL}/images/emirates-hills-movers-villa-artwork.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-emirates-hills#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Emirates Hills",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills",
+          item: `${SITE_URL}/movers-and-packers-in-emirates-hills`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills#faq",
+        `${SITE_URL}/movers-and-packers-in-emirates-hills#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-emirates-hills#webpage",
+          `${SITE_URL}/movers-and-packers-in-emirates-hills#webpage`,
       },
       mainEntity: [
         {

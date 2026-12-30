@@ -10,16 +10,16 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Al Furjan | Same-Day & Villa Moves",
   description:
     "Movers and packers in Al Furjan for villas, townhouses and flats. What is possible at short notice, how permits work, and how to get a free quote.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan",
+    `${SITE_URL}/movers-and-packers-in-al-furjan`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/al-furjan-villa-movers-driveway.webp",
+    `${SITE_URL}/images/al-furjan-villa-movers-driveway.webp`,
   ogImageAlt:
     "Movers load a covered armchair from a sand-coloured villa with a wooden garage door in Al Furjan",
 });
@@ -30,44 +30,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan",
+        `${SITE_URL}/movers-and-packers-in-al-furjan#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-al-furjan`,
       name: "Movers and Packers in Al Furjan | Same-Day & Villa Moves",
       description:
         "Movers and packers in Al Furjan for villas, townhouses and flats. What is possible at short notice, how permits work, and how to get a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/al-furjan-villa-movers-driveway.webp",
+        url: `${SITE_URL}/images/al-furjan-villa-movers-driveway.webp`,
         caption:
           "Movers load a covered armchair from a sand-coloured villa with a wooden garage door in Al Furjan",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-al-furjan#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan#service",
+          `${SITE_URL}/movers-and-packers-in-al-furjan#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan#service",
+        `${SITE_URL}/movers-and-packers-in-al-furjan#service`,
       name: "Movers and Packers in Al Furjan",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan",
+      url: `${SITE_URL}/movers-and-packers-in-al-furjan`,
       description:
         "Movers and packers in Al Furjan for villas, townhouses and flats. What is possible at short notice, how permits work, and how to get a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -78,34 +78,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/al-furjan-villa-movers-driveway.webp",
+        `${SITE_URL}/images/al-furjan-villa-movers-driveway.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-al-furjan#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Al Furjan",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan",
+          item: `${SITE_URL}/movers-and-packers-in-al-furjan`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan#faq",
+        `${SITE_URL}/movers-and-packers-in-al-furjan#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-furjan#webpage",
+          `${SITE_URL}/movers-and-packers-in-al-furjan#webpage`,
       },
       mainEntity: [
         {

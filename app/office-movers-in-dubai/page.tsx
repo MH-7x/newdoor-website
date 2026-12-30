@@ -9,15 +9,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Office Movers in Dubai | Evening, Night & Weekend Moves",
   description:
     "Office movers in Dubai for desks, files, servers and meeting rooms. Plan a move outside working hours, keep staff productive and book a free site visit.",
-  canonical: "https://newdoormoversandpackers.com/office-movers-in-dubai",
+  canonical: `${SITE_URL}/office-movers-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/office-movers-dubai-workstation-packing.webp",
+    `${SITE_URL}/images/office-movers-dubai-workstation-packing.webp`,
   ogImageAlt:
     "Two movers pack monitors into padded crates beside numbered desks in a Dubai office at dusk",
 });
@@ -28,77 +28,77 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/office-movers-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/office-movers-in-dubai",
+        `${SITE_URL}/office-movers-in-dubai#webpage`,
+      url: `${SITE_URL}/office-movers-in-dubai`,
       name: "Office Movers in Dubai | Evening, Night & Weekend Moves",
       description:
         "Office movers in Dubai for desks, files, servers and meeting rooms. Plan a move outside working hours, keep staff productive and book a free site visit.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/office-movers-dubai-workstation-packing.webp",
+        url: `${SITE_URL}/images/office-movers-dubai-workstation-packing.webp`,
         caption:
           "Two movers pack monitors into padded crates beside numbered desks in a Dubai office at dusk",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/office-movers-in-dubai#breadcrumb",
+          `${SITE_URL}/office-movers-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/office-movers-in-dubai#service",
+          `${SITE_URL}/office-movers-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/office-movers-in-dubai#service",
+        `${SITE_URL}/office-movers-in-dubai#service`,
       name: "Office Movers in Dubai",
       serviceType: "Office Moving",
-      url: "https://newdoormoversandpackers.com/office-movers-in-dubai",
+      url: `${SITE_URL}/office-movers-in-dubai`,
       description:
         "Office movers in Dubai for desks, files, servers and meeting rooms. Plan a move outside working hours, keep staff productive and book a free site visit.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/office-movers-dubai-workstation-packing.webp",
+        `${SITE_URL}/images/office-movers-dubai-workstation-packing.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/office-movers-in-dubai#breadcrumb",
+        `${SITE_URL}/office-movers-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Office Movers in Dubai",
-          item: "https://newdoormoversandpackers.com/office-movers-in-dubai",
+          item: `${SITE_URL}/office-movers-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
-      "@id": "https://newdoormoversandpackers.com/office-movers-in-dubai#faq",
+      "@id": `${SITE_URL}/office-movers-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/office-movers-in-dubai#webpage",
+          `${SITE_URL}/office-movers-in-dubai#webpage`,
       },
       mainEntity: [
         {

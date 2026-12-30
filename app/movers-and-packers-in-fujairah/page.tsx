@@ -9,15 +9,15 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Fujairah | East Coast Home Moves",
   description:
     "Movers and packers in Fujairah and Dibba for flats, villas and offices. Learn how we load for mountain roads, what affects the cost and how to prepare.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah",
+  canonical: `${SITE_URL}/movers-and-packers-in-fujairah`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/movers-packers-fujairah-mountain-road.webp",
+    `${SITE_URL}/images/movers-packers-fujairah-mountain-road.webp`,
   ogImageAlt:
     "A white moving truck drives on a wide road through the dry brown Hajar mountains near Fujairah",
 });
@@ -28,78 +28,78 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah",
+        `${SITE_URL}/movers-and-packers-in-fujairah#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-fujairah`,
       name: "Movers and Packers in Fujairah | East Coast Home Moves",
       description:
         "Movers and packers in Fujairah and Dibba for flats, villas and offices. Learn how we load for mountain roads, what affects the cost and how to prepare.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/movers-packers-fujairah-mountain-road.webp",
+        url: `${SITE_URL}/images/movers-packers-fujairah-mountain-road.webp`,
         caption:
           "A white moving truck drives on a wide road through the dry brown Hajar mountains near Fujairah",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-fujairah#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah#service",
+          `${SITE_URL}/movers-and-packers-in-fujairah#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah#service",
+        `${SITE_URL}/movers-and-packers-in-fujairah#service`,
       name: "Movers and Packers in Fujairah",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah",
+      url: `${SITE_URL}/movers-and-packers-in-fujairah`,
       description:
         "Movers and packers in Fujairah and Dibba for flats, villas and offices. Learn how we load for mountain roads, what affects the cost and how to prepare.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "AdministrativeArea",
         name: "Fujairah",
       },
       image:
-        "https://newdoormoversandpackers.com/images/movers-packers-fujairah-mountain-road.webp",
+        `${SITE_URL}/images/movers-packers-fujairah-mountain-road.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-fujairah#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Fujairah",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah",
+          item: `${SITE_URL}/movers-and-packers-in-fujairah`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah#faq",
+        `${SITE_URL}/movers-and-packers-in-fujairah#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-fujairah#webpage",
+          `${SITE_URL}/movers-and-packers-in-fujairah#webpage`,
       },
       mainEntity: [
         {

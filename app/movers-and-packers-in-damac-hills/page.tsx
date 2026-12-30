@@ -10,16 +10,16 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Damac Hills | Villas & Flats",
   description:
     "Movers and packers in Damac Hills for golf villas, townhouses and flats. See how to label boxes, plan the gate and get a free quote for your home.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills",
+    `${SITE_URL}/movers-and-packers-in-damac-hills`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/damac-hills-movers-golf-townhouse.webp",
+    `${SITE_URL}/images/damac-hills-movers-golf-townhouse.webp`,
   ogImageAlt:
     "Movers unload labelled boxes at a modern townhouse in Damac Hills, with a green golf course behind",
 });
@@ -30,44 +30,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills",
+        `${SITE_URL}/movers-and-packers-in-damac-hills#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-damac-hills`,
       name: "Movers and Packers in Damac Hills | Villas & Flats",
       description:
         "Movers and packers in Damac Hills for golf villas, townhouses and flats. See how to label boxes, plan the gate and get a free quote for your home.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/damac-hills-movers-golf-townhouse.webp",
+        url: `${SITE_URL}/images/damac-hills-movers-golf-townhouse.webp`,
         caption:
           "Movers unload labelled boxes at a modern townhouse in Damac Hills, with a green golf course behind",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-damac-hills#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills#service",
+          `${SITE_URL}/movers-and-packers-in-damac-hills#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills#service",
+        `${SITE_URL}/movers-and-packers-in-damac-hills#service`,
       name: "Movers and Packers in Damac Hills",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills",
+      url: `${SITE_URL}/movers-and-packers-in-damac-hills`,
       description:
         "Movers and packers in Damac Hills for golf villas, townhouses and flats. See how to label boxes, plan the gate and get a free quote for your home.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -78,34 +78,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/damac-hills-movers-golf-townhouse.webp",
+        `${SITE_URL}/images/damac-hills-movers-golf-townhouse.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-damac-hills#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Damac Hills",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills",
+          item: `${SITE_URL}/movers-and-packers-in-damac-hills`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills#faq",
+        `${SITE_URL}/movers-and-packers-in-damac-hills#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-damac-hills#webpage",
+          `${SITE_URL}/movers-and-packers-in-damac-hills#webpage`,
       },
       mainEntity: [
         {

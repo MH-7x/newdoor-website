@@ -9,15 +9,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in La Mer Dubai | Beach Villas & Flats",
   description:
     "Movers and packers in La Mer for beach villas, Sur La Mer townhouses and nearby flats. Permit days, sand and sea-air tips, plus a free quote.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer",
+  canonical: `${SITE_URL}/movers-and-packers-in-la-mer`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/la-mer-dubai-townhouse-movers-coast.webp",
+    `${SITE_URL}/images/la-mer-dubai-townhouse-movers-coast.webp`,
   ogImageAlt:
     "Movers bring wrapped dining chairs out of a white coastal townhouse in La Mer, Dubai, on a clear morning",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer",
+        `${SITE_URL}/movers-and-packers-in-la-mer#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-la-mer`,
       name: "Movers and Packers in La Mer Dubai | Beach Villas & Flats",
       description:
         "Movers and packers in La Mer for beach villas, Sur La Mer townhouses and nearby flats. Permit days, sand and sea-air tips, plus a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/la-mer-dubai-townhouse-movers-coast.webp",
+        url: `${SITE_URL}/images/la-mer-dubai-townhouse-movers-coast.webp`,
         caption:
           "Movers bring wrapped dining chairs out of a white coastal townhouse in La Mer, Dubai, on a clear morning",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-la-mer#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer#service",
+          `${SITE_URL}/movers-and-packers-in-la-mer#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer#service",
+        `${SITE_URL}/movers-and-packers-in-la-mer#service`,
       name: "Movers and Packers in La Mer",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer",
+      url: `${SITE_URL}/movers-and-packers-in-la-mer`,
       description:
         "Movers and packers in La Mer for beach villas, Sur La Mer townhouses and nearby flats. Permit days, sand and sea-air tips, plus a free quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/la-mer-dubai-townhouse-movers-coast.webp",
+        `${SITE_URL}/images/la-mer-dubai-townhouse-movers-coast.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-la-mer#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in La Mer",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer",
+          item: `${SITE_URL}/movers-and-packers-in-la-mer`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer#faq",
+        `${SITE_URL}/movers-and-packers-in-la-mer#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-la-mer#webpage",
+          `${SITE_URL}/movers-and-packers-in-la-mer#webpage`,
       },
       mainEntity: [
         {

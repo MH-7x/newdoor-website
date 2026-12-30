@@ -10,15 +10,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Furniture Movers in Dubai | Single Items to Full Homes",
   description:
     "Furniture movers in Dubai for sofas, beds, wardrobes and office desks. Dismantling, wrapping, transport and rebuilding by one crew. Ask for a quote.",
-  canonical: "https://newdoormoversandpackers.com/furniture-movers-in-dubai",
+  canonical: `${SITE_URL}/furniture-movers-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/furniture-movers-dubai-wrapped-dining-table.webp",
+    `${SITE_URL}/images/furniture-movers-dubai-wrapped-dining-table.webp`,
   ogImageAlt:
     "Two movers carry a padded dining table top on its side through a wide apartment doorway in Dubai",
 });
@@ -29,78 +29,78 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/furniture-movers-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/furniture-movers-in-dubai",
+        `${SITE_URL}/furniture-movers-in-dubai#webpage`,
+      url: `${SITE_URL}/furniture-movers-in-dubai`,
       name: "Furniture Movers in Dubai | Single Items to Full Homes",
       description:
         "Furniture movers in Dubai for sofas, beds, wardrobes and office desks. Dismantling, wrapping, transport and rebuilding by one crew. Ask for a quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/furniture-movers-dubai-wrapped-dining-table.webp",
+        url: `${SITE_URL}/images/furniture-movers-dubai-wrapped-dining-table.webp`,
         caption:
           "Two movers carry a padded dining table top on its side through a wide apartment doorway in Dubai",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/furniture-movers-in-dubai#breadcrumb",
+          `${SITE_URL}/furniture-movers-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/furniture-movers-in-dubai#service",
+          `${SITE_URL}/furniture-movers-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/furniture-movers-in-dubai#service",
+        `${SITE_URL}/furniture-movers-in-dubai#service`,
       name: "Furniture Movers in Dubai",
       serviceType: "Furniture Moving",
-      url: "https://newdoormoversandpackers.com/furniture-movers-in-dubai",
+      url: `${SITE_URL}/furniture-movers-in-dubai`,
       description:
         "Furniture movers in Dubai for sofas, beds, wardrobes and office desks. Dismantling, wrapping, transport and rebuilding by one crew. Ask for a quote.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/furniture-movers-dubai-wrapped-dining-table.webp",
+        `${SITE_URL}/images/furniture-movers-dubai-wrapped-dining-table.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/furniture-movers-in-dubai#breadcrumb",
+        `${SITE_URL}/furniture-movers-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Furniture Movers in Dubai",
-          item: "https://newdoormoversandpackers.com/furniture-movers-in-dubai",
+          item: `${SITE_URL}/furniture-movers-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/furniture-movers-in-dubai#faq",
+        `${SITE_URL}/furniture-movers-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/furniture-movers-in-dubai#webpage",
+          `${SITE_URL}/furniture-movers-in-dubai#webpage`,
       },
       mainEntity: [
         {

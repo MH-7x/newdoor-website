@@ -9,15 +9,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Sharjah | Homes & Offices",
   description:
     "Movers and packers in Sharjah for flats, villas and offices, with moves to and from Dubai. Plan the municipality papers, the route and the best hour.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah",
+  canonical: `${SITE_URL}/movers-and-packers-in-sharjah`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/movers-packers-sharjah-apartment-street.webp",
+    `${SITE_URL}/images/movers-packers-sharjah-apartment-street.webp`,
   ogImageAlt:
     "Movers load wrapped furniture into a white truck outside a mid-rise apartment building in Sharjah",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah",
+        `${SITE_URL}/movers-and-packers-in-sharjah#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-sharjah`,
       name: "Movers and Packers in Sharjah | Homes & Offices",
       description:
         "Movers and packers in Sharjah for flats, villas and offices, with moves to and from Dubai. Plan the municipality papers, the route and the best hour.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/movers-packers-sharjah-apartment-street.webp",
+        url: `${SITE_URL}/images/movers-packers-sharjah-apartment-street.webp`,
         caption:
           "Movers load wrapped furniture into a white truck outside a mid-rise apartment building in Sharjah",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-sharjah#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah#service",
+          `${SITE_URL}/movers-and-packers-in-sharjah#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah#service",
+        `${SITE_URL}/movers-and-packers-in-sharjah#service`,
       name: "Movers and Packers in Sharjah",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah",
+      url: `${SITE_URL}/movers-and-packers-in-sharjah`,
       description:
         "Movers and packers in Sharjah for flats, villas and offices, with moves to and from Dubai. Plan the municipality papers, the route and the best hour.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/movers-packers-sharjah-apartment-street.webp",
+        `${SITE_URL}/images/movers-packers-sharjah-apartment-street.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-sharjah#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Sharjah",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah",
+          item: `${SITE_URL}/movers-and-packers-in-sharjah`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah#faq",
+        `${SITE_URL}/movers-and-packers-in-sharjah#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-sharjah#webpage",
+          `${SITE_URL}/movers-and-packers-in-sharjah#webpage`,
       },
       mainEntity: [
         {

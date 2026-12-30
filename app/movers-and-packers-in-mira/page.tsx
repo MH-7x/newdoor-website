@@ -10,15 +10,15 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Mira, Reem | Townhouse Moves",
   description:
     "Movers and packers in Mira for three and four-bedroom townhouses. How to use the garage, plan the stairs and get your Emaar move-in permit on time.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-mira",
+  canonical: `${SITE_URL}/movers-and-packers-in-mira`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/mira-reem-townhouse-movers-garage.webp",
+    `${SITE_URL}/images/mira-reem-townhouse-movers-garage.webp`,
   ogImageAlt:
     "Movers stack labelled boxes in the open garage of a sand-coloured townhouse in Mira, Reem",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-mira#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-mira",
+        `${SITE_URL}/movers-and-packers-in-mira#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-mira`,
       name: "Movers and Packers in Mira, Reem | Townhouse Moves",
       description:
         "Movers and packers in Mira for three and four-bedroom townhouses. How to use the garage, plan the stairs and get your Emaar move-in permit on time.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/mira-reem-townhouse-movers-garage.webp",
+        url: `${SITE_URL}/images/mira-reem-townhouse-movers-garage.webp`,
         caption:
           "Movers stack labelled boxes in the open garage of a sand-coloured townhouse in Mira, Reem",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-mira#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-mira#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-mira#service",
+          `${SITE_URL}/movers-and-packers-in-mira#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-mira#service",
+        `${SITE_URL}/movers-and-packers-in-mira#service`,
       name: "Movers and Packers in Mira",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-mira",
+      url: `${SITE_URL}/movers-and-packers-in-mira`,
       description:
         "Movers and packers in Mira for three and four-bedroom townhouses. How to use the garage, plan the stairs and get your Emaar move-in permit on time.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/mira-reem-townhouse-movers-garage.webp",
+        `${SITE_URL}/images/mira-reem-townhouse-movers-garage.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-mira#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-mira#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Mira",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-mira",
+          item: `${SITE_URL}/movers-and-packers-in-mira`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-mira#faq",
+        `${SITE_URL}/movers-and-packers-in-mira#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-mira#webpage",
+          `${SITE_URL}/movers-and-packers-in-mira#webpage`,
       },
       mainEntity: [
         {

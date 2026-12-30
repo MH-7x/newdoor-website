@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Dubai Production City (IMPZ)",
   description:
     "Movers and packers in Dubai Production City for flats, offices and studios. Permits, printing equipment, lifts and same-day options explained.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city",
+    `${SITE_URL}/movers-and-packers-in-dubai-production-city`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/dubai-production-city-office-movers-crates.webp",
+    `${SITE_URL}/images/dubai-production-city-office-movers-crates.webp`,
   ogImageAlt:
     "Movers wheel labelled crates and a wrapped printer out of a low office building in Dubai Production City",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city",
+        `${SITE_URL}/movers-and-packers-in-dubai-production-city#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-dubai-production-city`,
       name: "Movers and Packers in Dubai Production City (IMPZ)",
       description:
         "Movers and packers in Dubai Production City for flats, offices and studios. Permits, printing equipment, lifts and same-day options explained.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/dubai-production-city-office-movers-crates.webp",
+        url: `${SITE_URL}/images/dubai-production-city-office-movers-crates.webp`,
         caption:
           "Movers wheel labelled crates and a wrapped printer out of a low office building in Dubai Production City",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-dubai-production-city#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city#service",
+          `${SITE_URL}/movers-and-packers-in-dubai-production-city#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city#service",
+        `${SITE_URL}/movers-and-packers-in-dubai-production-city#service`,
       name: "Movers and Packers in Dubai Production City",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city",
+      url: `${SITE_URL}/movers-and-packers-in-dubai-production-city`,
       description:
         "Movers and packers in Dubai Production City for flats, offices and studios. Permits, printing equipment, lifts and same-day options explained.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/dubai-production-city-office-movers-crates.webp",
+        `${SITE_URL}/images/dubai-production-city-office-movers-crates.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-dubai-production-city#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Dubai Production City",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city",
+          item: `${SITE_URL}/movers-and-packers-in-dubai-production-city`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city#faq",
+        `${SITE_URL}/movers-and-packers-in-dubai-production-city#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-dubai-production-city#webpage",
+          `${SITE_URL}/movers-and-packers-in-dubai-production-city#webpage`,
       },
       mainEntity: [
         {

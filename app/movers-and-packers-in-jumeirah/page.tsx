@@ -8,16 +8,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Jumeirah 1, 2 & 3 | Villa Moves",
   description:
     "Movers and packers in Jumeirah 1, 2 and 3 for old and new villas near the beach. Truck parking, sea air, pianos and prices, with a free site visit.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah",
+    `${SITE_URL}/movers-and-packers-in-jumeirah`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/jumeirah-villa-movers-white-wall-gate.webp",
+    `${SITE_URL}/images/jumeirah-villa-movers-white-wall-gate.webp`,
   ogImageAlt:
     "Movers carry a padded cabinet through the garden gate of a white villa on a quiet street in Jumeirah",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah",
+        `${SITE_URL}/movers-and-packers-in-jumeirah#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-jumeirah`,
       name: "Movers and Packers in Jumeirah 1, 2 & 3 | Villa Moves",
       description:
         "Movers and packers in Jumeirah 1, 2 and 3 for old and new villas near the beach. Truck parking, sea air, pianos and prices, with a free site visit.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/jumeirah-villa-movers-white-wall-gate.webp",
+        url: `${SITE_URL}/images/jumeirah-villa-movers-white-wall-gate.webp`,
         caption:
           "Movers carry a padded cabinet through the garden gate of a white villa on a quiet street in Jumeirah",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-jumeirah#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah#service",
+          `${SITE_URL}/movers-and-packers-in-jumeirah#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah#service",
+        `${SITE_URL}/movers-and-packers-in-jumeirah#service`,
       name: "Movers and Packers in Jumeirah",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah",
+      url: `${SITE_URL}/movers-and-packers-in-jumeirah`,
       description:
         "Movers and packers in Jumeirah 1, 2 and 3 for old and new villas near the beach. Truck parking, sea air, pianos and prices, with a free site visit.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/jumeirah-villa-movers-white-wall-gate.webp",
+        `${SITE_URL}/images/jumeirah-villa-movers-white-wall-gate.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-jumeirah#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Jumeirah",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah",
+          item: `${SITE_URL}/movers-and-packers-in-jumeirah`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah#faq",
+        `${SITE_URL}/movers-and-packers-in-jumeirah#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah#webpage",
+          `${SITE_URL}/movers-and-packers-in-jumeirah#webpage`,
       },
       mainEntity: [
         {

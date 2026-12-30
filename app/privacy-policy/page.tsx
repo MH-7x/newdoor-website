@@ -2,15 +2,15 @@ import Link from "next/link";
 import { PageBanner } from "@/components/PageHero";
 import { DataTable } from "@/components/DataTable";
 import { JsonLd } from "@/components/JsonLd";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Privacy Policy | NewDoor Movers and Packers",
   description:
     "Read how NewDoor Movers and Packers collects, uses, shares and protects your details when you use our website, ask for a quote or book a move.",
-  canonical: "https://newdoormoversandpackers.com/privacy-policy",
+  canonical: `${SITE_URL}/privacy-policy`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/newdoor-social-share.webp",
+    `${SITE_URL}/images/newdoor-social-share.webp`,
   ogImageAlt:
     "Orange and charcoal graphic with the NewDoor Movers and Packers logo",
 });
@@ -20,38 +20,38 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://newdoormoversandpackers.com/privacy-policy#webpage",
-      url: "https://newdoormoversandpackers.com/privacy-policy",
+      "@id": `${SITE_URL}/privacy-policy#webpage`,
+      url: `${SITE_URL}/privacy-policy`,
       name: "Privacy Policy | NewDoor Movers and Packers",
       description:
         "Read how NewDoor Movers and Packers collects, uses, shares and protects your details when you use our website, ask for a quote or book a move.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       dateModified: "2026-12-29",
       breadcrumb: {
-        "@id": "https://newdoormoversandpackers.com/privacy-policy#breadcrumb",
+        "@id": `${SITE_URL}/privacy-policy#breadcrumb`,
       },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://newdoormoversandpackers.com/privacy-policy#breadcrumb",
+      "@id": `${SITE_URL}/privacy-policy#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Privacy Policy",
-          item: "https://newdoormoversandpackers.com/privacy-policy",
+          item: `${SITE_URL}/privacy-policy`,
         },
       ],
     },

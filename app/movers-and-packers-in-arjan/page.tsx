@@ -9,15 +9,15 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Arjan Dubai | Flats From AED 683",
   description:
     "Movers and packers in Arjan for studios to three-bedroom flats and single items. Lift booking, parking and permit help, from AED 683.",
-  canonical: "https://newdoormoversandpackers.com/movers-and-packers-in-arjan",
+  canonical: `${SITE_URL}/movers-and-packers-in-arjan`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/arjan-dubai-apartment-movers-entrance.webp",
+    `${SITE_URL}/images/arjan-dubai-apartment-movers-entrance.webp`,
   ogImageAlt:
     "Movers push a mattress and boxes into the side entrance of a new mid-rise apartment block in Arjan, Dubai",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-arjan#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-arjan",
+        `${SITE_URL}/movers-and-packers-in-arjan#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-arjan`,
       name: "Movers and Packers in Arjan Dubai | Flats From AED 683",
       description:
         "Movers and packers in Arjan for studios to three-bedroom flats and single items. Lift booking, parking and permit help, from AED 683.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/arjan-dubai-apartment-movers-entrance.webp",
+        url: `${SITE_URL}/images/arjan-dubai-apartment-movers-entrance.webp`,
         caption:
           "Movers push a mattress and boxes into the side entrance of a new mid-rise apartment block in Arjan, Dubai",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-arjan#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-arjan#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-arjan#service",
+          `${SITE_URL}/movers-and-packers-in-arjan#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-arjan#service",
+        `${SITE_URL}/movers-and-packers-in-arjan#service`,
       name: "Movers and Packers in Arjan",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-arjan",
+      url: `${SITE_URL}/movers-and-packers-in-arjan`,
       description:
         "Movers and packers in Arjan for studios to three-bedroom flats and single items. Lift booking, parking and permit help, from AED 683.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/arjan-dubai-apartment-movers-entrance.webp",
+        `${SITE_URL}/images/arjan-dubai-apartment-movers-entrance.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-arjan#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-arjan#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Arjan",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-arjan",
+          item: `${SITE_URL}/movers-and-packers-in-arjan`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-arjan#faq",
+        `${SITE_URL}/movers-and-packers-in-arjan#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-arjan#webpage",
+          `${SITE_URL}/movers-and-packers-in-arjan#webpage`,
       },
       mainEntity: [
         {

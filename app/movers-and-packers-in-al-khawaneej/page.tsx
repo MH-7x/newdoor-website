@@ -8,16 +8,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Al Khawaneej | Family Villas",
   description:
     "Movers and packers in Al Khawaneej for large family villas with majlis rooms, outdoor kitchens and gardens. Book a free survey and get a clear plan.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej",
+    `${SITE_URL}/movers-and-packers-in-al-khawaneej`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/al-khawaneej-movers-majlis-villa.webp",
+    `${SITE_URL}/images/al-khawaneej-movers-majlis-villa.webp`,
   ogImageAlt:
     "Movers carry long majlis cushions from the side entrance of a traditional walled villa in Al Khawaneej",
 });
@@ -28,44 +28,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej",
+        `${SITE_URL}/movers-and-packers-in-al-khawaneej#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-al-khawaneej`,
       name: "Movers and Packers in Al Khawaneej | Family Villas",
       description:
         "Movers and packers in Al Khawaneej for large family villas with majlis rooms, outdoor kitchens and gardens. Book a free survey and get a clear plan.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/al-khawaneej-movers-majlis-villa.webp",
+        url: `${SITE_URL}/images/al-khawaneej-movers-majlis-villa.webp`,
         caption:
           "Movers carry long majlis cushions from the side entrance of a traditional walled villa in Al Khawaneej",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-al-khawaneej#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej#service",
+          `${SITE_URL}/movers-and-packers-in-al-khawaneej#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej#service",
+        `${SITE_URL}/movers-and-packers-in-al-khawaneej#service`,
       name: "Movers and Packers in Al Khawaneej",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej",
+      url: `${SITE_URL}/movers-and-packers-in-al-khawaneej`,
       description:
         "Movers and packers in Al Khawaneej for large family villas with majlis rooms, outdoor kitchens and gardens. Book a free survey and get a clear plan.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -76,34 +76,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/al-khawaneej-movers-majlis-villa.webp",
+        `${SITE_URL}/images/al-khawaneej-movers-majlis-villa.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-al-khawaneej#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Al Khawaneej",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej",
+          item: `${SITE_URL}/movers-and-packers-in-al-khawaneej`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej#faq",
+        `${SITE_URL}/movers-and-packers-in-al-khawaneej#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-al-khawaneej#webpage",
+          `${SITE_URL}/movers-and-packers-in-al-khawaneej#webpage`,
       },
       mainEntity: [
         {

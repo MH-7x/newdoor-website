@@ -9,16 +9,16 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Arabian Ranches | Villa Moves",
   description:
     "Movers and packers in Arabian Ranches for villas and townhouses. How the Emaar move-in permit works, what to pack first and how to get a free visit.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches",
+    `${SITE_URL}/movers-and-packers-in-arabian-ranches`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/arabian-ranches-movers-spanish-villa.webp",
+    `${SITE_URL}/images/arabian-ranches-movers-spanish-villa.webp`,
   ogImageAlt:
     "Movers carry a wrapped sideboard down the path of a terracotta-roofed villa in Arabian Ranches",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches",
+        `${SITE_URL}/movers-and-packers-in-arabian-ranches#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-arabian-ranches`,
       name: "Movers and Packers in Arabian Ranches | Villa Moves",
       description:
         "Movers and packers in Arabian Ranches for villas and townhouses. How the Emaar move-in permit works, what to pack first and how to get a free visit.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/arabian-ranches-movers-spanish-villa.webp",
+        url: `${SITE_URL}/images/arabian-ranches-movers-spanish-villa.webp`,
         caption:
           "Movers carry a wrapped sideboard down the path of a terracotta-roofed villa in Arabian Ranches",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-arabian-ranches#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches#service",
+          `${SITE_URL}/movers-and-packers-in-arabian-ranches#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches#service",
+        `${SITE_URL}/movers-and-packers-in-arabian-ranches#service`,
       name: "Movers and Packers in Arabian Ranches",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches",
+      url: `${SITE_URL}/movers-and-packers-in-arabian-ranches`,
       description:
         "Movers and packers in Arabian Ranches for villas and townhouses. How the Emaar move-in permit works, what to pack first and how to get a free visit.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/arabian-ranches-movers-spanish-villa.webp",
+        `${SITE_URL}/images/arabian-ranches-movers-spanish-villa.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-arabian-ranches#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Arabian Ranches",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches",
+          item: `${SITE_URL}/movers-and-packers-in-arabian-ranches`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches#faq",
+        `${SITE_URL}/movers-and-packers-in-arabian-ranches#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-arabian-ranches#webpage",
+          `${SITE_URL}/movers-and-packers-in-arabian-ranches#webpage`,
       },
       mainEntity: [
         {

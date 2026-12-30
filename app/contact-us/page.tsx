@@ -13,6 +13,7 @@ import {
   WhatsAppIcon,
 } from "@/components/Icons";
 import {
+  SITE_URL,
   buildPageMetadata,
   EMAIL_HREF,
   PHONE_DISPLAY,
@@ -24,9 +25,9 @@ export const metadata = buildPageMetadata({
   title: "Contact NewDoor Movers and Packers | Free Quote",
   description:
     "Contact NewDoor Movers and Packers in Al Quoz, Dubai. Call or WhatsApp 054 707 0472 at any hour, or send your moving details for a free quote.",
-  canonical: "https://newdoormoversandpackers.com/contact-us",
+  canonical: `${SITE_URL}/contact-us`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/contact-newdoor-phone-moving-list.webp",
+    `${SITE_URL}/images/contact-newdoor-phone-moving-list.webp`,
   ogImageAlt:
     "A person at a table with moving boxes holds a phone and writes a list of furniture",
 });
@@ -36,46 +37,46 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "ContactPage",
-      "@id": "https://newdoormoversandpackers.com/contact-us#webpage",
-      url: "https://newdoormoversandpackers.com/contact-us",
+      "@id": `${SITE_URL}/contact-us#webpage`,
+      url: `${SITE_URL}/contact-us`,
       name: "Contact NewDoor Movers and Packers | Free Quote",
       description:
         "Contact NewDoor Movers and Packers in Al Quoz, Dubai. Call or WhatsApp 054 707 0472 at any hour, or send your moving details for a free quote.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/contact-newdoor-phone-moving-list.webp",
+        url: `${SITE_URL}/images/contact-newdoor-phone-moving-list.webp`,
         caption:
           "A person at a table with moving boxes holds a phone and writes a list of furniture",
       },
       mainEntity: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       breadcrumb: {
-        "@id": "https://newdoormoversandpackers.com/contact-us#breadcrumb",
+        "@id": `${SITE_URL}/contact-us#breadcrumb`,
       },
     },
     {
       "@type": "BreadcrumbList",
-      "@id": "https://newdoormoversandpackers.com/contact-us#breadcrumb",
+      "@id": `${SITE_URL}/contact-us#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Contact Us",
-          item: "https://newdoormoversandpackers.com/contact-us",
+          item: `${SITE_URL}/contact-us`,
         },
       ],
     },

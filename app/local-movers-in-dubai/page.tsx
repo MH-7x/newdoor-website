@@ -17,15 +17,15 @@ import {
   PianoIcon,
   StorageIcon,
 } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Local Movers in Dubai | Same-Day Moves From AED 683",
   description:
     "Local movers in Dubai for short moves between districts, buildings or floors. Same-day slots when a crew is free, prices from AED 683 and free quotes.",
-  canonical: "https://newdoormoversandpackers.com/local-movers-in-dubai",
+  canonical: `${SITE_URL}/local-movers-in-dubai`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/local-movers-dubai-street-truck-boxes.webp",
+    `${SITE_URL}/images/local-movers-dubai-street-truck-boxes.webp`,
   ogImageAlt:
     "Two movers wheel a trolley of boxes from a small truck to a low-rise building on a Dubai street",
 });
@@ -35,76 +35,76 @@ const PAGE_JSON_LD = {
   "@graph": [
     {
       "@type": "WebPage",
-      "@id": "https://newdoormoversandpackers.com/local-movers-in-dubai#webpage",
-      url: "https://newdoormoversandpackers.com/local-movers-in-dubai",
+      "@id": `${SITE_URL}/local-movers-in-dubai#webpage`,
+      url: `${SITE_URL}/local-movers-in-dubai`,
       name: "Local Movers in Dubai | Same-Day Moves From AED 683",
       description:
         "Local movers in Dubai for short moves between districts, buildings or floors. Same-day slots when a crew is free, prices from AED 683 and free quotes.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/local-movers-dubai-street-truck-boxes.webp",
+        url: `${SITE_URL}/images/local-movers-dubai-street-truck-boxes.webp`,
         caption:
           "Two movers wheel a trolley of boxes from a small truck to a low-rise building on a Dubai street",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/local-movers-in-dubai#breadcrumb",
+          `${SITE_URL}/local-movers-in-dubai#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/local-movers-in-dubai#service",
+          `${SITE_URL}/local-movers-in-dubai#service`,
       },
     },
     {
       "@type": "Service",
-      "@id": "https://newdoormoversandpackers.com/local-movers-in-dubai#service",
+      "@id": `${SITE_URL}/local-movers-in-dubai#service`,
       name: "Local Movers in Dubai",
       serviceType: "Local Moving",
-      url: "https://newdoormoversandpackers.com/local-movers-in-dubai",
+      url: `${SITE_URL}/local-movers-in-dubai`,
       description:
         "Local movers in Dubai for short moves between districts, buildings or floors. Same-day slots when a crew is free, prices from AED 683 and free quotes.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "City",
         name: "Dubai",
       },
       image:
-        "https://newdoormoversandpackers.com/images/local-movers-dubai-street-truck-boxes.webp",
+        `${SITE_URL}/images/local-movers-dubai-street-truck-boxes.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/local-movers-in-dubai#breadcrumb",
+        `${SITE_URL}/local-movers-in-dubai#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Local Movers in Dubai",
-          item: "https://newdoormoversandpackers.com/local-movers-in-dubai",
+          item: `${SITE_URL}/local-movers-in-dubai`,
         },
       ],
     },
     {
       "@type": "FAQPage",
-      "@id": "https://newdoormoversandpackers.com/local-movers-in-dubai#faq",
+      "@id": `${SITE_URL}/local-movers-in-dubai#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/local-movers-in-dubai#webpage",
+          `${SITE_URL}/local-movers-in-dubai#webpage`,
       },
       mainEntity: [
         {

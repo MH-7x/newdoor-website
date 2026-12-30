@@ -9,16 +9,16 @@ import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
-import { buildPageMetadata } from "@/lib/site";
+import { SITE_URL, buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
   title: "Movers and Packers in Jumeirah Golf Estates | Golf Villas",
   description:
     "Movers and packers in Jumeirah Golf Estates for golf villas, townhouses and flats. Entry permits, the four-hour rule and free home visits.",
   canonical:
-    "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates",
+    `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates`,
   ogImage:
-    "https://newdoormoversandpackers.com/images/jumeirah-golf-estates-villa-movers-fairway.webp",
+    `${SITE_URL}/images/jumeirah-golf-estates-villa-movers-fairway.webp`,
   ogImageAlt:
     "Movers carry a covered armchair along a villa terrace that looks over a green fairway in Jumeirah Golf Estates",
 });
@@ -29,44 +29,44 @@ const PAGE_JSON_LD = {
     {
       "@type": "WebPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates#webpage",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates",
+        `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates#webpage`,
+      url: `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates`,
       name: "Movers and Packers in Jumeirah Golf Estates | Golf Villas",
       description:
         "Movers and packers in Jumeirah Golf Estates for golf villas, townhouses and flats. Entry permits, the four-hour rule and free home visits.",
       isPartOf: {
-        "@id": "https://newdoormoversandpackers.com/#website",
+        "@id": `${SITE_URL}/#website`,
       },
       about: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       inLanguage: "en-AE",
       primaryImageOfPage: {
         "@type": "ImageObject",
-        url: "https://newdoormoversandpackers.com/images/jumeirah-golf-estates-villa-movers-fairway.webp",
+        url: `${SITE_URL}/images/jumeirah-golf-estates-villa-movers-fairway.webp`,
         caption:
           "Movers carry a covered armchair along a villa terrace that looks over a green fairway in Jumeirah Golf Estates",
       },
       breadcrumb: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates#breadcrumb",
+          `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates#breadcrumb`,
       },
       mainEntity: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates#service",
+          `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates#service`,
       },
     },
     {
       "@type": "Service",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates#service",
+        `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates#service`,
       name: "Movers and Packers in Jumeirah Golf Estates",
       serviceType: "Moving and Packing",
-      url: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates",
+      url: `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates`,
       description:
         "Movers and packers in Jumeirah Golf Estates for golf villas, townhouses and flats. Entry permits, the four-hour rule and free home visits.",
       provider: {
-        "@id": "https://newdoormoversandpackers.com/#business",
+        "@id": `${SITE_URL}/#business`,
       },
       areaServed: {
         "@type": "Place",
@@ -77,34 +77,34 @@ const PAGE_JSON_LD = {
         },
       },
       image:
-        "https://newdoormoversandpackers.com/images/jumeirah-golf-estates-villa-movers-fairway.webp",
+        `${SITE_URL}/images/jumeirah-golf-estates-villa-movers-fairway.webp`,
     },
     {
       "@type": "BreadcrumbList",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates#breadcrumb",
+        `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates#breadcrumb`,
       itemListElement: [
         {
           "@type": "ListItem",
           position: 1,
           name: "Home",
-          item: "https://newdoormoversandpackers.com/",
+          item: `${SITE_URL}/`,
         },
         {
           "@type": "ListItem",
           position: 2,
           name: "Movers and Packers in Jumeirah Golf Estates",
-          item: "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates",
+          item: `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates`,
         },
       ],
     },
     {
       "@type": "FAQPage",
       "@id":
-        "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates#faq",
+        `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates#faq`,
       isPartOf: {
         "@id":
-          "https://newdoormoversandpackers.com/movers-and-packers-in-jumeirah-golf-estates#webpage",
+          `${SITE_URL}/movers-and-packers-in-jumeirah-golf-estates#webpage`,
       },
       mainEntity: [
         {
