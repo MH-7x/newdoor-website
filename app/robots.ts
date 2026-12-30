@@ -5,7 +5,7 @@ export default function robots(): MetadataRoute.Robots {
     rules: {
       userAgent: "*",
       allow: "/",
-      disallow: ["/quote-sent", "/quote-error"],
+      disallow: ["/quote-sent", "/quote-error", "/cta-variants"],
     },
     sitemap: "https://newdoormoversandpackers.com/sitemap.xml",
   };

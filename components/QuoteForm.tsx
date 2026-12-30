@@ -3,17 +3,16 @@ import { submitQuote } from "@/lib/quote-action";
 interface QuoteFormProps {
   idPrefix?: string;
   submitLabel?: string;
+  className?: string;
 }
 
 export function QuoteForm({
   idPrefix = "quote",
   submitLabel = "Get a free quote",
+  className = "bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 shadow-[0_8px_24px_rgba(25,25,25,0.08)]",
 }: QuoteFormProps) {
   return (
-    <form
-      action={submitQuote}
-      className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 shadow-[0_8px_24px_rgba(25,25,25,0.08)]"
-    >
+    <form action={submitQuote} className={className}>
       {/* Hidden honeypot against spam bots */}
       <div
         aria-hidden="true"

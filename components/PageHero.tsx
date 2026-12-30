@@ -133,7 +133,7 @@ export function PageHero({
       <section className="bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 lg:py-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
-            <div className="lg:col-span-6 space-y-4 sm:space-y-5 border-l-4 border-[#FFAD2B] pl-5 sm:pl-6">
+            <div className="lg:col-span-6 space-y-4 sm:space-y-5">
               <Breadcrumb current={breadcrumb} tone="light" />
               <h1 className="text-[30px] sm:text-4xl lg:text-[42px] font-bold leading-[1.12] text-[#191919]">
                 {h1}

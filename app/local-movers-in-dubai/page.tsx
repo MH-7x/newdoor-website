@@ -163,7 +163,7 @@ export default function LocalMoversPage() {
       <JsonLd data={PAGE_JSON_LD} />
 
       <PageHero
-        variant="framed-split"
+        variant="dark-split"
         breadcrumb="Local Movers in Dubai"
         h1="Local Movers in Dubai for Short and Simple Moves"
         image={heroImg}
@@ -175,7 +175,7 @@ export default function LocalMoversPage() {
           flat two streets away, a different floor in the same tower, or a full
           home going from Deira to Al Barsha.
         </p>
-        <p className="font-semibold text-[#191919]">
+        <p className="font-semibold text-white">
           Studio moves start from AED 683. If a crew and a truck are free, we
           can move you the same day. Call 054 707 0472 to check.
         </p>

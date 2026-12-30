@@ -158,7 +158,7 @@ export default function SafeMoversPage() {
       <JsonLd data={PAGE_JSON_LD} />
 
       <PageHero
-        variant="framed-split"
+        variant="slanted-light"
         breadcrumb="Safe Movers in Dubai"
         h1="Safe Movers in Dubai for Steel Safes and Heavy Lockers"
         image={heroImg}

@@ -16,15 +16,23 @@ import {
   PhoneIcon,
   WhatsAppIcon,
   CheckIcon,
-  TruckIcon,
-  BoxIcon,
-  TagIcon,
-  CalendarIcon,
-  WrenchIcon,
-  StorageIcon,
-  CompassIcon,
-  ClipboardIcon,
-  ShieldIcon,
+  BrandTruckIcon,
+  BrandBoxIcon,
+  BrandVillaIcon,
+  BrandApartmentIcon,
+  BrandOfficeIcon,
+  BrandSofaIcon,
+  BrandPianoIcon,
+  BrandSafeIcon,
+  BrandStorageIcon,
+  BrandTagIcon,
+  BrandCalendarIcon,
+  BrandToolsIcon,
+  BrandCompassIcon,
+  BrandClipboardIcon,
+  BrandShieldIcon,
+  BrandKeyIcon,
+  BrandCrateIcon,
 } from "@/components/Icons";
 import {
   buildPageMetadata,
@@ -292,9 +300,9 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TruckIcon className="w-5 h-5" />
+              <div className="flex items-center gap-3.5">
+                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <BrandTruckIcon className="w-7 h-7" />
                 </span>
                 <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
                   A Dubai moving company working since 2012
@@ -337,7 +345,10 @@ export default function HomePage() {
       {/* Section: Moving services we offer */}
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl flex items-center gap-3.5">
+            <span className="w-12 h-12 bg-white border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+              <BrandBoxIcon className="w-7 h-7" />
+            </span>
             <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
               Moving services we offer
             </h2>
@@ -359,7 +370,10 @@ export default function HomePage() {
                 <tbody className="divide-y divide-[#DFE1E4] nd-prose">
                   <tr>
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      Villa moving
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandVillaIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>Villa moving</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       You have several floors, garden furniture or a gated
@@ -369,7 +383,10 @@ export default function HomePage() {
                   </tr>
                   <tr className="bg-[#FAFAFA]">
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      Apartment moving
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandApartmentIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>Apartment moving</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       Your move depends on a service lift, a loading bay and
@@ -381,7 +398,10 @@ export default function HomePage() {
                   </tr>
                   <tr>
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      House moving
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandKeyIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>House moving</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       You want one team to plan and move a full family
@@ -391,7 +411,10 @@ export default function HomePage() {
                   </tr>
                   <tr className="bg-[#FAFAFA]">
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      Local moving
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandTruckIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>Local moving</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       Both addresses are in Dubai and you want the job done
@@ -401,7 +424,10 @@ export default function HomePage() {
                   </tr>
                   <tr>
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      Office moving
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandOfficeIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>Office moving</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       You need desks, files and IT equipment moved with little
@@ -413,7 +439,10 @@ export default function HomePage() {
                   </tr>
                   <tr className="bg-[#FAFAFA]">
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      Furniture moving
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandSofaIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>Furniture moving</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       You are moving a few large pieces, not a whole home.{" "}
@@ -424,7 +453,10 @@ export default function HomePage() {
                   </tr>
                   <tr>
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      Piano moving
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandPianoIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>Piano moving</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       You own an upright, baby grand or grand piano.{" "}
@@ -433,7 +465,10 @@ export default function HomePage() {
                   </tr>
                   <tr className="bg-[#FAFAFA]">
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      Safe and locker moving
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandSafeIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>Safe and locker moving</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       You have a steel safe that normal lifting cannot handle.{" "}
@@ -444,7 +479,10 @@ export default function HomePage() {
                   </tr>
                   <tr>
                     <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      Furniture storage
+                      <span className="inline-flex items-center gap-2.5">
+                        <BrandStorageIcon className="w-6 h-6 text-[#191919] shrink-0" />
+                        <span>Furniture storage</span>
+                      </span>
                     </td>
                     <td className="px-4 py-3.5">
                       Your new home is not ready yet, or you need space for a
@@ -488,9 +526,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7 space-y-5">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BoxIcon className="w-5 h-5" />
+              <div className="flex items-center gap-3.5">
+                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <BrandBoxIcon className="w-7 h-7" />
                 </span>
                 <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
                   What is included in a move
@@ -599,9 +637,14 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-tight">
-                How a move works
-              </h2>
+              <div className="flex items-center gap-3.5">
+                <span className="w-12 h-12 bg-[#242424] border border-[#333333] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
+                  <BrandClipboardIcon className="w-7 h-7" />
+                </span>
+                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-tight">
+                  How a move works
+                </h2>
+              </div>
               <ol className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                 <li className="bg-[#242424] border border-[#333333] p-5 space-y-2">
                   <span className="inline-flex items-center justify-center w-9 h-9 bg-[#FFAD2B] text-[#191919] font-bold text-sm tabular-nums">
@@ -690,9 +733,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-7 space-y-5 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
+              <div className="flex items-center gap-3.5">
+                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <BrandTagIcon className="w-7 h-7" />
                 </span>
                 <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
                   How much do movers and packers cost in Dubai?
@@ -881,9 +924,9 @@ export default function HomePage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <span className="w-12 h-12 bg-[#191919] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
+                <BrandCalendarIcon className="w-7 h-7" />
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 Moving hours and truck rules in Dubai
@@ -914,9 +957,9 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-7 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <WrenchIcon className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <span className="w-12 h-12 bg-white border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <BrandToolsIcon className="w-7 h-7" />
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 Furniture that needs extra planning
@@ -927,39 +970,57 @@ export default function HomePage() {
               them early saves time.
             </p>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <li className="bg-white border border-[#DFE1E4] p-5">
-                <strong className="text-[#191919]">Large wardrobes</strong>{" "}
-                often need to come apart. We keep the screws and hinges in a
-                labelled bag so the wardrobe goes back together in the right
-                order.
+              <li className="bg-white border border-[#DFE1E4] p-5 flex items-start gap-3">
+                <BrandToolsIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-[#191919]">Large wardrobes</strong>{" "}
+                  often need to come apart. We keep the screws and hinges in a
+                  labelled bag so the wardrobe goes back together in the right
+                  order.
+                </span>
               </li>
-              <li className="bg-white border border-[#DFE1E4] p-5">
-                <strong className="text-[#191919]">Glass tabletops</strong> chip
-                at the edges. They need corner guards and should travel upright,
-                never flat under other items.
+              <li className="bg-white border border-[#DFE1E4] p-5 flex items-start gap-3">
+                <BrandCrateIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-[#191919]">Glass tabletops</strong>{" "}
+                  chip at the edges. They need corner guards and should travel
+                  upright, never flat under other items.
+                </span>
               </li>
-              <li className="bg-white border border-[#DFE1E4] p-5">
-                <strong className="text-[#191919]">L-shaped sofas</strong> may
-                fit the room but not the lift. Measure the longest section
-                before the day.
+              <li className="bg-white border border-[#DFE1E4] p-5 flex items-start gap-3">
+                <BrandSofaIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-[#191919]">L-shaped sofas</strong> may
+                  fit the room but not the lift. Measure the longest section
+                  before the day.
+                </span>
               </li>
-              <li className="bg-white border border-[#DFE1E4] p-5">
-                <strong className="text-[#191919]">
-                  Fridges and washing machines
-                </strong>{" "}
-                must be emptied, drained and dry before we wrap them.
+              <li className="bg-white border border-[#DFE1E4] p-5 flex items-start gap-3">
+                <BrandBoxIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-[#191919]">
+                    Fridges and washing machines
+                  </strong>{" "}
+                  must be emptied, drained and dry before we wrap them.
+                </span>
               </li>
-              <li className="bg-white border border-[#DFE1E4] p-5">
-                <strong className="text-[#191919]">Marble tables</strong> are
-                heavier than they look. The top travels on its edge, separate
-                from the base.
+              <li className="bg-white border border-[#DFE1E4] p-5 flex items-start gap-3">
+                <BrandCrateIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-[#191919]">Marble tables</strong> are
+                  heavier than they look. The top travels on its edge, separate
+                  from the base.
+                </span>
               </li>
-              <li className="bg-white border border-[#DFE1E4] p-5">
-                <strong className="text-[#191919]">
-                  Flat-pack beds and desks
-                </strong>{" "}
-                weaken each time they are rebuilt. Tell us their age, and we
-                will say if moving them whole is safer.
+              <li className="bg-white border border-[#DFE1E4] p-5 flex items-start gap-3">
+                <BrandKeyIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
+                <span>
+                  <strong className="text-[#191919]">
+                    Flat-pack beds and desks
+                  </strong>{" "}
+                  weaken each time they are rebuilt. Tell us their age, and we
+                  will say if moving them whole is safer.
+                </span>
               </li>
             </ul>
             <p>
@@ -975,9 +1036,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
+              <div className="flex items-center gap-3.5">
+                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <BrandStorageIcon className="w-7 h-7" />
                 </span>
                 <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
                   Need storage between two homes?
@@ -1007,9 +1068,9 @@ export default function HomePage() {
       {/* Section: Areas we cover — Dark Directory Band */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 nd-prose-dark">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CompassIcon className="w-5 h-5" />
+          <div className="flex items-center gap-3.5">
+            <span className="w-12 h-12 bg-[#242424] border border-[#333333] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
+              <BrandCompassIcon className="w-7 h-7" />
             </span>
             <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-tight">
               Areas we cover
@@ -1123,9 +1184,9 @@ export default function HomePage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <span className="w-12 h-12 bg-[#191919] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
+                <BrandShieldIcon className="w-7 h-7" />
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 How to choose movers and packers in Dubai
@@ -1165,9 +1226,9 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <span className="w-12 h-12 bg-white border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <BrandClipboardIcon className="w-7 h-7" />
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 A simple plan for the last two weeks

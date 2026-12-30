@@ -180,7 +180,7 @@ export default function FurnitureStoragePage() {
       <JsonLd data={PAGE_JSON_LD} />
 
       <PageHero
-        variant="slanted-light"
+        variant="dark-split"
         breadcrumb="Furniture Storage in Dubai"
         h1="Furniture Storage in Dubai With Collection and Return"
         image={heroImg}
@@ -193,7 +193,7 @@ export default function FurnitureStoragePage() {
           your furniture, wrap it for storage, take it to a partner facility and
           bring it back when you are ready.
         </p>
-        <p className="font-semibold text-[#191919]">
+        <p className="font-semibold text-white">
           Call or WhatsApp 054 707 0472 with a rough list and the dates.
         </p>
       </PageHero>

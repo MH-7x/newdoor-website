@@ -192,7 +192,7 @@ export default function OfficeMoversPage() {
       <JsonLd data={PAGE_JSON_LD} />
 
       <PageHero
-        variant="framed-split"
+        variant="slanted-light"
         breadcrumb="Office Movers in Dubai"
         h1="Office Movers in Dubai Who Work Around Your Business Hours"
         image={heroImg}

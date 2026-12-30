@@ -6,16 +6,18 @@ import { ContentImage } from "@/components/ContentImage";
 import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
 import {
-  VillaIcon,
-  ApartmentIcon,
-  OfficeIcon,
-  SofaIcon,
-  PianoIcon,
-  SafeIcon,
-  StorageIcon,
-  BoxIcon,
-  CompassIcon,
-  ShieldIcon,
+  BrandVillaIcon,
+  BrandApartmentIcon,
+  BrandOfficeIcon,
+  BrandSofaIcon,
+  BrandPianoIcon,
+  BrandSafeIcon,
+  BrandStorageIcon,
+  BrandBoxIcon,
+  BrandCompassIcon,
+  BrandShieldIcon,
+  BrandKeyIcon,
+  BrandTagIcon,
   ArrowRightIcon,
 } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
@@ -173,9 +175,9 @@ export default function ServicesPage() {
       {/* Dark Rows: Moving a home (inspired by design 4.png) */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <VillaIcon className="w-5 h-5" />
+          <div className="flex items-center gap-3.5">
+            <span className="w-12 h-12 bg-[#242424] border border-[#333333] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
+              <BrandVillaIcon className="w-7 h-7" />
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
               Moving a home
@@ -184,9 +186,9 @@ export default function ServicesPage() {
 
           <ul className="divide-y divide-[#2E2E2E] border-y border-[#2E2E2E]">
             <li className="py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-              <div className="flex items-start gap-3">
-                <span className="w-9 h-9 bg-[#242424] border border-[#333333] text-[#FFAD2B] flex items-center justify-center shrink-0 mt-0.5">
-                  <VillaIcon className="w-4 h-4" />
+              <div className="flex items-start gap-3.5">
+                <span className="w-11 h-11 bg-[#242424] border border-[#333333] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <BrandVillaIcon className="w-7 h-7" />
                 </span>
                 <p>
                   <strong className="text-white">Villa:</strong> several floors,
@@ -203,9 +205,9 @@ export default function ServicesPage() {
             </li>
 
             <li className="py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-              <div className="flex items-start gap-3">
-                <span className="w-9 h-9 bg-[#242424] border border-[#333333] text-[#FFAD2B] flex items-center justify-center shrink-0 mt-0.5">
-                  <ApartmentIcon className="w-4 h-4" />
+              <div className="flex items-start gap-3.5">
+                <span className="w-11 h-11 bg-[#242424] border border-[#333333] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <BrandApartmentIcon className="w-7 h-7" />
                 </span>
                 <p>
                   <strong className="text-white">Apartment:</strong> lifts,
@@ -222,9 +224,9 @@ export default function ServicesPage() {
             </li>
 
             <li className="py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-              <div className="flex items-start gap-3">
-                <span className="w-9 h-9 bg-[#242424] border border-[#333333] text-[#FFAD2B] flex items-center justify-center shrink-0 mt-0.5">
-                  <VillaIcon className="w-4 h-4" />
+              <div className="flex items-start gap-3.5">
+                <span className="w-11 h-11 bg-[#242424] border border-[#333333] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <BrandKeyIcon className="w-7 h-7" />
                 </span>
                 <p>
                   <strong className="text-white">Whole household:</strong> a
@@ -241,9 +243,9 @@ export default function ServicesPage() {
             </li>
 
             <li className="py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-              <div className="flex items-start gap-3">
-                <span className="w-9 h-9 bg-[#242424] border border-[#333333] text-[#FFAD2B] flex items-center justify-center shrink-0 mt-0.5">
-                  <CompassIcon className="w-4 h-4" />
+              <div className="flex items-start gap-3.5">
+                <span className="w-11 h-11 bg-[#242424] border border-[#333333] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <BrandCompassIcon className="w-7 h-7" />
                 </span>
                 <p>
                   <strong className="text-white">Short distance:</strong> a new
@@ -260,9 +262,9 @@ export default function ServicesPage() {
             </li>
 
             <li className="py-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-              <div className="flex items-start gap-3">
-                <span className="w-9 h-9 bg-[#242424] border border-[#333333] text-[#FFAD2B] flex items-center justify-center shrink-0 mt-0.5">
-                  <BoxIcon className="w-4 h-4" />
+              <div className="flex items-start gap-3.5">
+                <span className="w-11 h-11 bg-[#242424] border border-[#333333] text-white flex items-center justify-center shrink-0 mt-0.5">
+                  <BrandTagIcon className="w-7 h-7" />
                 </span>
                 <p>
                   <strong className="text-white">Tight budget:</strong> what to
@@ -285,9 +287,9 @@ export default function ServicesPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-5 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <span className="w-12 h-12 bg-[#191919] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
+                <BrandOfficeIcon className="w-7 h-7" />
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving a business
@@ -303,9 +305,9 @@ export default function ServicesPage() {
           </div>
 
           <div className="lg:col-span-7 bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-5 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <BrandSofaIcon className="w-7 h-7" />
               </span>
               <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving special items
@@ -313,7 +315,7 @@ export default function ServicesPage() {
             </div>
             <ul className="divide-y divide-[#DFE1E4]">
               <li className="py-3.5 flex items-start gap-3">
-                <SofaIcon className="w-5 h-5 text-[#191919] shrink-0 mt-0.5" />
+                <BrandSofaIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
                 <span>
                   <strong className="text-[#191919]">Furniture:</strong> one
                   piece or many, taken apart and rebuilt.{" "}
@@ -323,7 +325,7 @@ export default function ServicesPage() {
                 </span>
               </li>
               <li className="py-3.5 flex items-start gap-3">
-                <PianoIcon className="w-5 h-5 text-[#191919] shrink-0 mt-0.5" />
+                <BrandPianoIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
                 <span>
                   <strong className="text-[#191919]">Piano:</strong> uprights
                   and grands, on boards made for them.{" "}
@@ -331,7 +333,7 @@ export default function ServicesPage() {
                 </span>
               </li>
               <li className="py-3.5 flex items-start gap-3">
-                <SafeIcon className="w-5 h-5 text-[#191919] shrink-0 mt-0.5" />
+                <BrandSafeIcon className="w-7 h-7 text-[#191919] shrink-0 mt-0.5" />
                 <span>
                   <strong className="text-[#191919]">
                     Steel safe or lockers:
@@ -350,9 +352,9 @@ export default function ServicesPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="bg-white border border-[#DFE1E4] grid grid-cols-1 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6 p-6 sm:p-10 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
+              <div className="flex items-center gap-3.5">
+                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                  <BrandStorageIcon className="w-7 h-7" />
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Storing furniture
@@ -380,9 +382,9 @@ export default function ServicesPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-3 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <span className="w-12 h-12 bg-[#191919] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
+                <BrandBoxIcon className="w-7 h-7" />
               </span>
               <h2 className="text-2xl font-bold text-[#191919]">
                 Packing services you can add
@@ -404,9 +406,9 @@ export default function ServicesPage() {
         className="py-12 md:py-16 lg:py-20 bg-white scroll-mt-20"
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 nd-prose">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CompassIcon className="w-5 h-5" />
+          <div className="flex items-center gap-3.5">
+            <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+              <BrandCompassIcon className="w-7 h-7" />
             </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Areas we serve
@@ -530,9 +532,9 @@ export default function ServicesPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-t border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border-l-4 border-[#191919] p-6 sm:p-8 space-y-3 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
+            <div className="flex items-center gap-3.5">
+              <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
+                <BrandShieldIcon className="w-7 h-7" />
               </span>
               <h2 className="text-2xl font-bold text-[#191919]">
                 What every service includes
