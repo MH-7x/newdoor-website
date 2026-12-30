@@ -334,7 +334,7 @@ export default function HomePage() {
             </h2>
           </div>
 
-          <HomeServicesGrid variant="icons" />
+          <HomeServicesGrid />
         </div>
       </section>
 
