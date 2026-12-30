@@ -5,14 +5,6 @@ import { PageBanner } from "@/components/PageHero";
 import { ContentImage } from "@/components/ContentImage";
 import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
-import {
-  BrandTruckIcon,
-  BrandClipboardIcon,
-  BrandVillaIcon,
-  BrandShieldIcon,
-  BrandClockIcon,
-  MapPinIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -116,14 +108,9 @@ export default function AboutUsPage() {
             </div>
 
             <div className="lg:col-span-5 space-y-4">
-              <div className="flex items-center gap-3.5">
-                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BrandTruckIcon className="w-7 h-7" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Our team and trucks
                 </h2>
-              </div>
               <p>
                 We have more than ten workers and more than five trucks,
                 including 3-ton moving trucks. That is enough for most homes.
@@ -150,14 +137,9 @@ export default function AboutUsPage() {
       {/* Dark Band: How we work */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="flex items-center gap-3.5">
-            <span className="w-12 h-12 bg-[#242424] border border-[#333333] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
-              <BrandClipboardIcon className="w-7 h-7" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
               How we work
             </h2>
-          </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
             <div className="bg-[#242424] border border-[#333333] border-t-2 border-t-[#FFAD2B] p-6">
@@ -210,14 +192,9 @@ export default function AboutUsPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
-            <div className="flex items-center gap-3.5">
-              <span className="w-12 h-12 bg-white border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BrandShieldIcon className="w-7 h-7" />
-              </span>
-              <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                 Who we work for
               </h2>
-            </div>
             <p>
               Families, couples, students, landlords and small companies all
               move for different reasons. A landlord wants an empty flat by
@@ -228,12 +205,7 @@ export default function AboutUsPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-3 nd-prose">
-            <div className="flex items-center gap-3.5">
-              <span className="w-12 h-12 bg-[#191919] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
-                <BrandVillaIcon className="w-7 h-7" />
-              </span>
-              <h2 className="text-2xl font-bold text-[#191919]">What we do</h2>
-            </div>
+            <h2 className="text-2xl font-bold text-[#191919]">What we do</h2>
             <p>
               Our main work is{" "}
               <Link href="/villa-movers-in-dubai">villa</Link>,{" "}
@@ -248,14 +220,9 @@ export default function AboutUsPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
-            <div className="flex items-center gap-3.5">
-              <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BrandClockIcon className="w-7 h-7" />
-              </span>
-              <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                 When we work
               </h2>
-            </div>
             <p>
               You can reach us 24 hours a day. We move on weekdays, at weekends
               and at night, as long as your building or community allows it. If
@@ -264,14 +231,9 @@ export default function AboutUsPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <MapPinIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                 Where to find us
               </h2>
-            </div>
             <p className="font-medium text-[#191919]">
               15 17A St - Al Qouz Ind.second - Al Quoz - Dubai - United Arab
               Emirates

@@ -7,16 +7,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  ClipboardIcon,
-  CompassIcon,
-  SofaIcon,
-  BoxIcon,
-  VillaIcon,
-  TagIcon,
-  ShieldIcon,
-  CalendarIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -188,14 +178,9 @@ export default function AlKhawaneejMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What we look at during the free survey
               </h2>
-            </div>
             <ul className="space-y-3 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>
                 <strong className="text-[#191919]">The entrances.</strong> Many
@@ -234,14 +219,9 @@ export default function AlKhawaneejMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4 self-start">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Al Khawaneej 1 and Al Khawaneej 2
               </h2>
-            </div>
             <p>
               <strong className="text-[#191919]">Al Khawaneej 1</strong> is
               mainly residential, with villas on wide streets. A 3-ton truck can
@@ -274,14 +254,9 @@ export default function AlKhawaneejMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving a majlis
               </h2>
-            </div>
             <p>
               The majlis is the room guests see, so it deserves its own plan.
             </p>
@@ -366,14 +341,9 @@ export default function AlKhawaneejMoversPage() {
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="space-y-3 max-w-3xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Two kitchens, one plan
               </h2>
-            </div>
             <p>
               A family kitchen and an outside kitchen should not be packed
               together.
@@ -437,14 +407,9 @@ export default function AlKhawaneejMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving a large household comfortably
               </h2>
-            </div>
             <p>
               When grandparents, children and staff all move on the same day,
               timing matters more than speed.
@@ -477,14 +442,9 @@ export default function AlKhawaneejMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What it costs
               </h2>
-            </div>
             <p>
               Our villa prices begin at AED 2,468 (three bedrooms) and AED 3,308
               (five bedrooms). Prices include 5% VAT. Homes in Al Khawaneej are
@@ -516,14 +476,9 @@ export default function AlKhawaneejMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How to recognise the best movers in Al Khawaneej
               </h2>
-            </div>
             <p>
               The best movers in Al Khawaneej for your family will ask to see
               the house. They will notice the second kitchen, ask about the
@@ -550,14 +505,9 @@ export default function AlKhawaneejMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4 self-start">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 A two-day example for a five-bedroom villa
               </h2>
-            </div>
             <ul className="space-y-3 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>
                 <strong className="text-[#191919]">Day one, morning:</strong>{" "}

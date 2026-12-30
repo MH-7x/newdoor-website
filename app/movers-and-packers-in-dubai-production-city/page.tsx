@@ -8,18 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  OfficeIcon,
-  ClipboardIcon,
-  ApartmentIcon,
-  CalendarIcon,
-  TruckIcon,
-  WrenchIcon,
-  TagIcon,
-  StorageIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -199,14 +187,9 @@ export default function DubaiProductionCityMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 lg:p-10 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 IMPZ, Production City, same place
               </h2>
-            </div>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 pt-1 leading-relaxed">
               <p>
                 The area opened as the International Media Production Zone, and
@@ -230,14 +213,9 @@ export default function DubaiProductionCityMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4 text-[#5F6367]">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <OfficeIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Office movers in Dubai Production City
                 </h2>
-              </div>
               <p>
                 A media company has things that ordinary offices do not: large
                 printers, plotters, paper stock, camera cases, sound panels,
@@ -337,14 +315,9 @@ export default function DubaiProductionCityMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-3 text-[#5F6367] max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-9 h-9 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h3 className="text-xl sm:text-2xl font-bold text-[#191919]">
+            <h3 className="text-xl sm:text-2xl font-bold text-[#191919]">
                 Papers for a business move
               </h3>
-            </div>
             <p>
               Your company may need approval from the building, from the
               community manager and, if the licence address changes, from the
@@ -369,14 +342,9 @@ export default function DubaiProductionCityMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 text-[#5F6367] nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Apartment movers in IMPZ
               </h2>
-            </div>
             <p>
               Homes here are mostly studios, one-bedroom and two-bedroom flats
               of roughly 450 to 1,300 square feet. Apartment movers in IMPZ deal
@@ -409,14 +377,9 @@ export default function DubaiProductionCityMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The rules for moving in or out
               </h2>
-            </div>
             <p>
               Dubai Production City is listed by Dubai Holding Community
               Management. According to its rules, residents need a permit before
@@ -436,14 +399,9 @@ export default function DubaiProductionCityMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Same day movers in IMPZ
               </h2>
-            </div>
             <p>
               Same day movers in IMPZ are useful for a few cases: a desk that
               must reach a client event, a fridge sold online, or boxes that
@@ -464,14 +422,9 @@ export default function DubaiProductionCityMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <WrenchIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 House shifting in IMPZ: a plan for people who work from home
               </h2>
-            </div>
             <p>
               Many residents are freelancers. They cannot lose two days of work,
               so we pack the workspace last and rebuild it first.
@@ -510,14 +463,9 @@ export default function DubaiProductionCityMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367]">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Starting prices
                 </h2>
-              </div>
               <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
                 <li>Studio: from AED 683</li>
                 <li>One bedroom: from AED 998</li>
@@ -536,14 +484,9 @@ export default function DubaiProductionCityMoversPage() {
             </div>
 
             <div className="lg:col-span-7 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose flex flex-col justify-center">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Storage for stock, sets and furniture
                 </h2>
-              </div>
               <p>
                 Production companies collect things: exhibition stands, props,
                 spare chairs, old monitors. Families have cots and suitcases.
@@ -557,14 +500,9 @@ export default function DubaiProductionCityMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Working with NewDoor
               </h2>
-            </div>
             <p>
               NewDoor has served homes and companies in Dubai since 2012. We
               have our own trucks, a crew of more than ten people, a trade

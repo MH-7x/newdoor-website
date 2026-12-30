@@ -8,17 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CheckIcon,
-  CompassIcon,
-  TruckIcon,
-  VillaIcon,
-  CalendarIcon,
-  StorageIcon,
-  BoxIcon,
-  TagIcon,
-  ClipboardIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -198,14 +188,9 @@ export default function DamacHills2MoversPage() {
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 First, check which Damac community you mean
               </h2>
-            </div>
             <p>
               This community was first sold as Akoya Oxygen, and some maps and
               tenancy papers still use that name. It is not the same place as{" "}
@@ -230,14 +215,9 @@ export default function DamacHills2MoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The drive, the route and the truck
               </h2>
-            </div>
             <p>
               The community lies between Jebel Ali-Lehbab Road and the Al Ain
               road, with Al Qudra Road leading to it from the city. Emirates
@@ -297,14 +277,9 @@ export default function DamacHills2MoversPage() {
           </div>
 
           <div className="lg:col-span-7 order-1 lg:order-2 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Townhouse movers in Damac Hills 2: compact homes, careful turns
               </h2>
-            </div>
             <p>
               Most homes here are townhouses. A typical three-bedroom unit has
               about 1,670 to 1,700 square feet on a small plot, so the hallway,
@@ -346,14 +321,9 @@ export default function DamacHills2MoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa movers in Damac Hills 2: more rooms and an outdoor life
               </h2>
-            </div>
             <p>
               Detached villas in Vardon, Pacifica, Claret and Park Greens can
               pass 3,000 square feet, and some homes have five or six bedrooms.
@@ -375,14 +345,9 @@ export default function DamacHills2MoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Permits and gate access
               </h2>
-            </div>
             <p>
               We could not find a public DAMAC rule book for moving days in this
               community. Please get the current rules from community management
@@ -405,14 +370,9 @@ export default function DamacHills2MoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 bg-[#232323] border-t-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <StorageIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 New homes at handover
               </h2>
-            </div>
             <p>
               Many people arrive here as the first resident of a new unit. A new
               home has its own problems. The painter may still be finishing, the
@@ -431,14 +391,9 @@ export default function DamacHills2MoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 House shifting in Damac Hills 2: what the service covers
               </h2>
-            </div>
             <p>Pick the parts you need:</p>
             <ul className="divide-y divide-[#2E2E2E] border-y border-[#2E2E2E]">
               <li className="py-3 flex items-start gap-3">
@@ -512,14 +467,9 @@ export default function DamacHills2MoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Prices for a move here
               </h2>
-            </div>
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
                 <tr className="bg-[#191919] text-white">
@@ -587,14 +537,9 @@ export default function DamacHills2MoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Before the truck arrives
               </h2>
-            </div>
             <p>
               There are shops inside the community, but specialist stores are a
               long drive away. Buy light bulbs, a shower hose and an extension

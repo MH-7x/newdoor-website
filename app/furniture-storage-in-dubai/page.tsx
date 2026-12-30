@@ -9,17 +9,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  StorageIcon,
-  ShieldIcon,
-  CalendarIcon,
-  BoxIcon,
-  SofaIcon,
-  ClipboardIcon,
-  TruckIcon,
-  TagIcon,
-  CompassIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -201,14 +190,9 @@ export default function FurnitureStoragePage() {
       {/* Who stores furniture, and why */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <StorageIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Who stores furniture, and why
             </h2>
-          </div>
 
           <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             <li className="bg-[#F2F2F2] border border-[#DFE1E4] p-5">
@@ -251,14 +235,9 @@ export default function FurnitureStoragePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   What the storage facility provides
                 </h2>
-              </div>
               <p>
                 The space belongs to a storage partner, not to NewDoor. We tell
                 you this openly because it matters who holds your belongings.
@@ -307,14 +286,9 @@ export default function FurnitureStoragePage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Short-term and long-term storage
               </h2>
-            </div>
 
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
@@ -390,14 +364,9 @@ export default function FurnitureStoragePage() {
           </div>
 
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How much space do you need?
               </h2>
-            </div>
             <p>
               Space is priced by size and time, so a good estimate saves money.
               The storage unit you need depends on how well the furniture
@@ -428,14 +397,9 @@ export default function FurnitureStoragePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <SofaIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Preparing furniture for storage
                 </h2>
-              </div>
               <p>
                 Preparation decides the condition in which your furniture comes
                 back.
@@ -500,14 +464,9 @@ export default function FurnitureStoragePage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ClipboardIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   An inventory for every item
                 </h2>
-              </div>
               <p>
                 Every box and every piece gets a number. The list shows the
                 number, what it is, and any marks that were already there. You
@@ -534,14 +493,9 @@ export default function FurnitureStoragePage() {
       {/* From collection to return — Dark Band */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <TruckIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
               From collection to return
             </h2>
-          </div>
 
           <ol className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 list-decimal list-inside marker:font-bold marker:text-[#FFAD2B]">
             <li className="bg-[#242424] border border-[#333333] border-t-2 border-t-[#FFAD2B] p-6">
@@ -584,14 +538,9 @@ export default function FurnitureStoragePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-6 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   What furniture storage costs
                 </h2>
-              </div>
               <p>
                 We quote each case, because the price depends on volume, time,
                 wrapping and transport. Four questions help you compare storage
@@ -615,14 +564,9 @@ export default function FurnitureStoragePage() {
 
             <div className="lg:col-span-6 space-y-6">
               <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-                <div className="flex items-center gap-3">
-                  <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                    <CompassIcon className="w-5 h-5" />
-                  </span>
-                  <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                     Storage for homes and offices across Dubai
                   </h2>
-                </div>
                 <p>
                   We collect from all parts of the city. Common starting points
                   are a <Link href="/villa-movers-in-dubai">villa move</Link>{" "}

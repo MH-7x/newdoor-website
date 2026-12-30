@@ -7,16 +7,6 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  ClipboardIcon,
-  ShieldIcon,
-  VillaIcon,
-  StorageIcon,
-  CalendarIcon,
-  TagIcon,
-  ClockIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -188,14 +178,9 @@ export default function TilalAlGhafMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-6 bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The neighbourhoods and what they mean for a move
               </h2>
-            </div>
             <p>
               Tilal Al Ghaf is Majid Al Futtaim&apos;s lagoon community off
               Hessa Street. The homes run from three-bedroom townhouses to very
@@ -237,14 +222,9 @@ export default function TilalAlGhafMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Before you choose a date: handover and snagging
               </h2>
-            </div>
             <p>
               A handover date is a plan, and plans move. We suggest that you do
               not give notice on your old home until you have the keys. Then
@@ -278,14 +258,9 @@ export default function TilalAlGhafMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Protecting a home that is still perfect
               </h2>
-            </div>
             <p>
               New plaster marks more easily than old plaster. Our crew brings
               floor runners, corner pads and door-frame covers, and we lay them
@@ -320,14 +295,9 @@ export default function TilalAlGhafMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-7 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa movers in Tilal Al Ghaf for large and luxury homes
               </h2>
-            </div>
             <p>
               Villa movers in Tilal Al Ghaf are often asked to handle items that
               cannot be replaced from a shop: a stone dining table, a
@@ -354,15 +324,10 @@ export default function TilalAlGhafMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Townhouse movers in Tilal Al Ghaf: tight timing, close
                 neighbours
               </h2>
-            </div>
             <p>
               In Elan, rows of townhouses are often occupied within a few months
               of each other. Two trucks on one short street are common at the
@@ -393,14 +358,9 @@ export default function TilalAlGhafMoversPage() {
           </div>
 
           <div className="lg:col-span-7 order-1 lg:order-2 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <StorageIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 If the keys are late
               </h2>
-            </div>
             <p>Delays are normal in new projects. Your options are simple:</p>
             <ul className="space-y-3 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>
@@ -432,14 +392,9 @@ export default function TilalAlGhafMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Rules at the gate
               </h2>
-            </div>
             <p>
               We found no public page with the community&apos;s moving hours or
               permit steps. Please ask community management for the current
@@ -457,14 +412,9 @@ export default function TilalAlGhafMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House shifting in Tilal Al Ghaf: prices
               </h2>
-            </div>
             <p>
               House shifting in Tilal Al Ghaf is quoted after a visit, because
               two villas with the same number of bedrooms can hold very
@@ -490,14 +440,9 @@ export default function TilalAlGhafMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClockIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 A calmer first week
               </h2>
-            </div>
             <p>
               Do not try to unpack a large new house in one evening. Start with
               the bedrooms and one bathroom. Then set up the kitchen for
@@ -513,14 +458,9 @@ export default function TilalAlGhafMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why NewDoor
               </h2>
-            </div>
             <p>
               NewDoor has worked in Dubai since 2012 and has more than ten
               workers, its own trucks, a trade licence and insurance. We will

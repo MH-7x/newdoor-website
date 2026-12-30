@@ -9,15 +9,6 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { buildPageMetadata } from "@/lib/site";
-import {
-  OfficeIcon,
-  ShieldIcon,
-  BoxIcon,
-  CalendarIcon,
-  TagIcon,
-  CompassIcon,
-  ClipboardIcon,
-} from "@/components/Icons";
 
 export const metadata = buildPageMetadata({
   title: "Office Movers in Dubai | Evening, Night & Weekend Moves",
@@ -223,14 +214,9 @@ export default function OfficeMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Which businesses use this service
               </h2>
-            </div>
             <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>Small offices with five to twenty desks</li>
               <li>Larger companies moving floor by floor</li>
@@ -444,14 +430,9 @@ export default function OfficeMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <OfficeIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Moving IT equipment and servers
                 </h2>
-              </div>
               <p>
                 Most lost time after an office move comes from cables, not
                 furniture. A few rules prevent it.
@@ -514,14 +495,9 @@ export default function OfficeMoversPage() {
 
           {/* Files and confidential documents */}
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-3 max-w-4xl nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Files and confidential documents
               </h2>
-            </div>
             <p>
               Paper is heavy and private. Use small boxes for files, seal them
               with your own tape, and write only a code on the outside. Keep the
@@ -548,14 +524,9 @@ export default function OfficeMoversPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BoxIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   What we move
                 </h2>
-              </div>
               <ul className="space-y-2 pl-5 list-disc marker:text-[#FFAD2B]">
                 <li>
                   Desks, workstations, partitions that are free-standing, and
@@ -615,14 +586,9 @@ export default function OfficeMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-5 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Reduce lost working time
               </h2>
-            </div>
             <p>
               There are three common ways to schedule a move. The right one
               depends on your team, not on us.
@@ -694,14 +660,9 @@ export default function OfficeMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             <div className="lg:col-span-6 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   How much does an office move cost in Dubai?
                 </h2>
-              </div>
               <p>
                 We quote office moves after a survey, because two offices with
                 ten desks can be very different jobs. The price depends on:
@@ -732,14 +693,9 @@ export default function OfficeMoversPage() {
             </div>
 
             <div className="lg:col-span-6 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <CompassIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Where we move offices
                 </h2>
-              </div>
               <p>
                 We cover the whole city.{" "}
                 <Link href="/movers-and-packers-in-business-bay">
@@ -796,14 +752,9 @@ export default function OfficeMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start pt-8 border-t border-[#DFE1E4]">
             <div className="lg:col-span-6 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Why companies choose NewDoor
                 </h2>
-              </div>
               <p>
                 We are a small, direct team. What you agree at the survey goes
                 to the crew leader in writing, so you do not have to explain
@@ -827,14 +778,9 @@ export default function OfficeMoversPage() {
             </div>
 
             <div className="lg:col-span-6 bg-[#191919] text-[#D0D3D6] p-6 sm:p-8 border-t-4 border-[#FFAD2B] space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ClipboardIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                   Office moving checklist
                 </h2>
-              </div>
               <ul className="space-y-3 pl-5 list-disc marker:text-[#FFAD2B]">
                 <li>
                   <strong className="text-white">Six weeks before:</strong> read

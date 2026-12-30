@@ -7,17 +7,6 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  TruckIcon,
-  ApartmentIcon,
-  VillaIcon,
-  ClipboardIcon,
-  OfficeIcon,
-  CalendarIcon,
-  SofaIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -196,14 +185,9 @@ export default function MotorCityMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Uptown or Green Community?
               </h2>
-            </div>
             <p>
               Most people who write to us say only &quot;Motor City&quot;. The
               next question is always which part.
@@ -248,14 +232,9 @@ export default function MotorCityMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Movers in Uptown Motor City: small streets, big flats
               </h2>
-            </div>
             <p>
               Movers in Uptown Motor City face an unusual mix. The flats are
               generous, so there is a lot of furniture, but the streets are
@@ -305,14 +284,9 @@ export default function MotorCityMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Apartment movers in Motor City: what to prepare
               </h2>
-            </div>
             <p>
               Apartment movers in Motor City often find two things in a family
               flat: a large balcony with furniture, and a storage room full of
@@ -343,14 +317,9 @@ export default function MotorCityMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa movers in Motor City: the Green Community
               </h2>
-            </div>
             <p>
               The villas have three to five bedrooms, a garden, a terrace and a
               covered garage. Listings range from about 2,580 to almost 10,000
@@ -386,10 +355,7 @@ export default function MotorCityMoversPage() {
       {/* Dark band: Do I need permission? */}
       <section className="py-12 md:py-16 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div className="lg:col-span-4 flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <ClipboardIcon className="w-5 h-5" />
-            </span>
+          <div className="lg:col-span-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
               Do I need permission?
             </h2>
@@ -423,14 +389,9 @@ export default function MotorCityMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Office movers in Motor City
               </h2>
-            </div>
             <p>
               Showrooms, design offices, clinics and small trading companies
               work here. Office movers in Motor City can come after closing
@@ -473,14 +434,9 @@ export default function MotorCityMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House shifting with school-age children
               </h2>
-            </div>
             <p>
               Many families choose this area for the schools and parks nearby.
               House shifting in term time works better with a small plan:
@@ -532,14 +488,9 @@ export default function MotorCityMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Furniture, storage and the rest
               </h2>
-            </div>
             <p>
               You may not need a whole move. Our{" "}
               <Link href="/furniture-movers-in-dubai">furniture movers</Link>{" "}
@@ -557,14 +508,9 @@ export default function MotorCityMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Getting here with a truck
               </h2>
-            </div>
             <p>
               Motor City is beside Sheikh Mohammed bin Zayed Road, with Hessa
               Street close to the Green Community. Both have heavy traffic at
@@ -583,14 +529,9 @@ export default function MotorCityMoversPage() {
       <section className="py-12 md:py-16 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl border-l-4 border-[#FFAD2B] pl-5 sm:pl-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Why NewDoor
               </h2>
-            </div>
             <p>
               Movers in Motor City are easy to find. A crew that asks about the
               corner, the tree and the school run is less common. NewDoor is

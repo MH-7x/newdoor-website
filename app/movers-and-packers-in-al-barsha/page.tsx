@@ -7,14 +7,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CheckIcon,
-  CompassIcon,
-  ApartmentIcon,
-  VillaIcon,
-  ShieldIcon,
-  CalendarIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -177,14 +170,9 @@ export default function AlBarshaMoversPage() {
       {/* Which part of Al Barsha are you in? */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CompassIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Which part of Al Barsha are you in?
             </h2>
-          </div>
 
           <DataTable className="border-t-4 border-t-[#FFAD2B]">
             <thead>
@@ -250,14 +238,9 @@ export default function AlBarshaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving a flat in Al Barsha
               </h2>
-            </div>
             <p>
               Many buildings in Al Barsha 1 are older, with one or two lifts and
               no real loading bay. The truck may have to stop on the street.
@@ -294,14 +277,9 @@ export default function AlBarshaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving a villa in Al Barsha 2 or 3
               </h2>
-            </div>
             <p>
               These villas have often been lived in for years, and the storeroom
               proves it. We recommend a free site visit, because a phone list
@@ -400,14 +378,9 @@ export default function AlBarshaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How to choose between moving companies in Al Barsha
               </h2>
-            </div>
             <p>
               Two quotes for the same flat can be far apart. Before you pick the
               lower one, ask:
@@ -437,14 +410,9 @@ export default function AlBarshaMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 A plan for a smooth Al Barsha relocation
               </h2>
-            </div>
             <p>
               <strong className="text-[#191919]">One week before,</strong>{" "}
               confirm the lift or the gate, and tell your neighbours about the

@@ -7,19 +7,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  ApartmentIcon,
-  BoxIcon,
-  CalendarIcon,
-  ClipboardIcon,
-  CompassIcon,
-  OfficeIcon,
-  ShieldIcon,
-  SofaIcon,
-  StorageIcon,
-  TagIcon,
-  TruckIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -193,14 +180,9 @@ export default function TheGreensMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-7 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The parking question
               </h2>
-            </div>
             <p>
               Each flat normally has one allocated space, and street parking is
               hard to find in the evening. That affects your start time more
@@ -243,14 +225,9 @@ export default function TheGreensMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-white border-t-4 border-t-[#191919] border-x border-b border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Permits for The Greens
               </h2>
-            </div>
             <p>
               The Greens is an Emaar development. Emaar&apos;s community
               management asks people to fill in an online Move In Permit before
@@ -276,14 +253,9 @@ export default function TheGreensMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The lift and corridors
               </h2>
-            </div>
             <p>
               Low-rise does not mean small furniture is safe. Lifts here are
               shared by the whole building, and corridors turn at right angles.
@@ -331,14 +303,9 @@ export default function TheGreensMoversPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             <div className="bg-white border border-[#DFE1E4] p-6 space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-9 h-9 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ApartmentIcon className="w-4 h-4" />
-                </span>
-                <h3 className="text-xl font-semibold text-[#191919]">
+            <h3 className="text-xl font-semibold text-[#191919]">
                   Studios and one-bedroom flats
                 </h3>
-              </div>
               <p>
                 These are often a one-day job. If you pack the boxes yourself,
                 we can concentrate on furniture and transport. Studios start
@@ -347,14 +314,9 @@ export default function TheGreensMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-9 h-9 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ApartmentIcon className="w-4 h-4" />
-                </span>
-                <h3 className="text-xl font-semibold text-[#191919]">
+            <h3 className="text-xl font-semibold text-[#191919]">
                   Two to four-bedroom flats and duplexes
                 </h3>
-              </div>
               <p>
                 Family flats need a packing plan. The kitchen and the storage
                 room take the longest. Two bedrooms start from AED 1,418 and
@@ -364,14 +326,9 @@ export default function TheGreensMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 space-y-3 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-9 h-9 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <SofaIcon className="w-4 h-4" />
-                </span>
-                <h3 className="text-xl font-semibold text-[#191919]">
+            <h3 className="text-xl font-semibold text-[#191919]">
                   Single items
                 </h3>
-              </div>
               <p>
                 If you are selling a sofa to someone in The Views or collecting
                 a desk from Barsha Heights, book our{" "}
@@ -381,14 +338,9 @@ export default function TheGreensMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-9 h-9 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <OfficeIcon className="w-4 h-4" />
-                </span>
-                <h3 className="text-xl font-semibold text-[#191919]">
+            <h3 className="text-xl font-semibold text-[#191919]">
                   Home offices
                 </h3>
-              </div>
               <p>
                 A lot of people work from home in The Greens. We pack screens,
                 printers and chairs with their cables, and set the desk up first
@@ -397,14 +349,9 @@ export default function TheGreensMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 space-y-3 nd-prose md:col-span-2">
-              <div className="flex items-center gap-3">
-                <span className="w-9 h-9 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-4 h-4" />
-                </span>
-                <h3 className="text-xl font-semibold text-[#191919]">
+            <h3 className="text-xl font-semibold text-[#191919]">
                   Storage
                 </h3>
-              </div>
               <p>
                 If you are going away for a few months, you may not want to pay
                 rent for an empty flat. We can place your things with a storage
@@ -423,14 +370,9 @@ export default function TheGreensMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Packing a flat with plants, books and bicycles
               </h2>
-            </div>
             <p>
               Every area has its typical extra items. Here they are often these.
             </p>
@@ -486,14 +428,9 @@ export default function TheGreensMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="max-w-4xl space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How to get a low price without a bad move
               </h2>
-            </div>
             <p>
               People often search for cheap movers in The Greens because they
               are moving between two small flats and do not want to spend much.
@@ -530,14 +467,9 @@ export default function TheGreensMoversPage() {
           </div>
 
           <div className="space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Choosing a shifting company in The Greens
               </h2>
-            </div>
             <p className="max-w-3xl">
               You will see many names for the same service: movers, packers,
               shifting company, removals. The name does not matter. These points
@@ -617,14 +549,9 @@ export default function TheGreensMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-7 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Where people go from The Greens
               </h2>
-            </div>
             <p>Moves from here usually go one of three ways.</p>
             <p>
               <strong className="text-[#191919]">To a tower.</strong> If you are
@@ -653,14 +580,9 @@ export default function TheGreensMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-white border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                 The last hour in your old flat
               </h2>
-            </div>
             <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>
                 Look in the storage cupboard, on top of the wardrobes and inside

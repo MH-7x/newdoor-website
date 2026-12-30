@@ -8,18 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  BoxIcon,
-  CalendarIcon,
-  CheckIcon,
-  ClipboardIcon,
-  CompassIcon,
-  ShieldIcon,
-  TagIcon,
-  TruckIcon,
-  VillaIcon,
-  WrenchIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -199,14 +188,9 @@ export default function MiraMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Mira 1 to 5 and Mira Oasis
               </h2>
-            </div>
             <p>
               Mira is Emaar&apos;s townhouse community in Reem, off Al Qudra
               Road. It was built in five phases, and Mira Oasis is a separate
@@ -223,14 +207,9 @@ export default function MiraMoversPage() {
           </div>
 
           <div className="lg:col-span-7 bg-white border-t-4 border-t-[#191919] border-x border-b border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Your Emaar permits
               </h2>
-            </div>
             <p>
               You must complete Emaar&apos;s online Move In Permit before you
               move into one of its communities. Emaar&apos;s community
@@ -270,14 +249,9 @@ export default function MiraMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Use the garage well
               </h2>
-            </div>
             <p>
               The covered garage is the most useful space on moving day. Here is
               how we suggest using it.
@@ -321,14 +295,9 @@ export default function MiraMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <WrenchIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Stairs and bedrooms
               </h2>
-            </div>
             <p>
               Townhouse stairs are narrower than villa stairs, usually with a
               turn halfway. We plan each large piece before moving it.
@@ -421,14 +390,9 @@ export default function MiraMoversPage() {
             />
           </div>
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The truck, the street and your neighbours
               </h2>
-            </div>
             <p>
               Every home has space in front, but the street is shared. We ask
               you to move your own cars and to tell the neighbours on both
@@ -524,14 +488,9 @@ export default function MiraMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#232323] border-t-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 How our packers in Mira prepare a family home
               </h2>
-            </div>
             <p>
               The packers begin with rooms nobody will miss for a few days, and
               they work towards the kitchen.
@@ -571,14 +530,9 @@ export default function MiraMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-6 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Costs for a move in Mira
                 </h2>
-              </div>
               <p>
                 For comparison, our villa price list begins at AED 2,468 for
                 three bedrooms. Prices include 5% VAT. Townhouses are quoted
@@ -607,14 +561,9 @@ export default function MiraMoversPage() {
             </div>
 
             <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-5">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ClipboardIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   A checklist for Mira residents
                 </h2>
-              </div>
 
               <div className="space-y-4">
                 <div>
@@ -671,14 +620,9 @@ export default function MiraMoversPage() {
 
           {/* Why use NewDoor */}
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 max-w-4xl nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why use NewDoor&apos;s villa movers in Mira?
               </h2>
-            </div>
             <p>
               Many movers in Mira know the way to the gate. The harder question
               is how they handle a wardrobe on a narrow stair at four in the

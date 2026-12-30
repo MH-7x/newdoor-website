@@ -8,18 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  TruckIcon,
-  ClipboardIcon,
-  CompassIcon,
-  ApartmentIcon,
-  BoxIcon,
-  SofaIcon,
-  OfficeIcon,
-  TagIcon,
-  ShieldIcon,
-  CalendarIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -231,14 +219,9 @@ export default function SharjahMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moves our Sharjah movers handle
               </h2>
-            </div>
             <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>A flat in Al Nahda to a bigger flat in Al Majaz</li>
               <li>A family home in Muwaileh to a villa in the suburbs</li>
@@ -258,14 +241,9 @@ export default function SharjahMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Sort out the paperwork early
               </h2>
-            </div>
             <p>
               You need to deal with this yourself, because it is tied to your
               name and your contract.
@@ -314,14 +292,9 @@ export default function SharjahMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="space-y-3 max-w-3xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
                 Moving between Dubai and Sharjah
               </h2>
-            </div>
             <p>
               The distance is short, but the road is busy. Morning traffic runs
               towards Dubai and evening traffic runs back, so a truck in the
@@ -371,14 +344,9 @@ export default function SharjahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="space-y-4 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919]">
                 House shifting in Sharjah
               </h2>
-            </div>
             <p>
               House shifting here is mostly about apartments, and many blocks
               are older than the towers in new Dubai districts. That has some
@@ -493,14 +461,9 @@ export default function SharjahMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BoxIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Moving and packing services in Sharjah
                 </h2>
-              </div>
               <p>You can book everything or only part of it.</p>
               <DataTable>
                 <thead>
@@ -600,14 +563,9 @@ export default function SharjahMoversPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <SofaIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Furniture movers in Sharjah
                 </h2>
-              </div>
               <p>
                 Sometimes a full move is not needed. You may have bought a
                 bedroom set, or you want to send a dining table to your parents.
@@ -626,14 +584,9 @@ export default function SharjahMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Office moving services in Sharjah
               </h2>
-            </div>
             <p>
               Businesses in Sharjah range from small trading offices to clinics,
               workshops and schools. We help with desks, shelves, files, screens
@@ -669,14 +622,9 @@ export default function SharjahMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-7 space-y-5 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   How much do movers in Sharjah cost?
                 </h2>
-              </div>
               <p>
                 Our starting prices are for a normal amount of furniture and
                 good access:
@@ -827,14 +775,9 @@ export default function SharjahMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-4 border-t border-[#DFE1E4]">
             <div className="bg-[#191919] text-[#D0D3D6] border-t-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-white">
+            <h2 className="text-2xl font-bold text-white">
                   Why use NewDoor in Sharjah?
                 </h2>
-              </div>
               <p>
                 We are a relocation company from Al Quoz in Dubai, and we have
                 been working since 2012. We do not claim to have a branch in
@@ -859,14 +802,9 @@ export default function SharjahMoversPage() {
             </div>
 
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <CalendarIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                   Preparing for moving day
                 </h2>
-              </div>
               <ul className="space-y-3 pl-5 list-disc marker:text-[#FFAD2B]">
                 <li>
                   <strong className="text-[#191919]">Seven days before:</strong>{" "}

@@ -6,16 +6,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  ClipboardIcon,
-  ApartmentIcon,
-  OfficeIcon,
-  SofaIcon,
-  VillaIcon,
-  TagIcon,
-  ShieldIcon,
-  CheckIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -187,14 +178,9 @@ export default function BusinessBayMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Before you book: loading bay, lift and hours
               </h2>
-            </div>
             <p>
               Every tower has its own management and its own rules. Get these
               four answers in writing:
@@ -246,14 +232,9 @@ export default function BusinessBayMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Studio movers in Business Bay
               </h2>
-            </div>
             <p>
               Studios are the quickest jobs here. A well-packed studio can be
               loaded in one lift slot. The usual surprise is furniture that was
@@ -267,14 +248,9 @@ export default function BusinessBayMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Apartment relocation
               </h2>
-            </div>
             <p>
               One to three-bedroom flats need two things: a dismantling plan and
               a count of the lift loads. We take beds and wardrobes apart before
@@ -304,14 +280,9 @@ export default function BusinessBayMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Office movers in Business Bay
               </h2>
-            </div>
             <p>
               For a company, the cost of a move is mostly lost working time. We
               suggest three habits:
@@ -337,14 +308,9 @@ export default function BusinessBayMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-7 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Furniture shifting for one or two items
               </h2>
-            </div>
             <p>
               You may only need a sofa taken to a friend&apos;s tower or a desk
               brought from a shop. Furniture shifting is booked by the item.
@@ -362,14 +328,9 @@ export default function BusinessBayMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving from Business Bay to a villa
               </h2>
-            </div>
             <p>
               People often leave a tower here for a townhouse or a villa. The
               furniture looks small in the new rooms, and there is suddenly a
@@ -385,14 +346,9 @@ export default function BusinessBayMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-6 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Affordable moves without the usual shortcuts
               </h2>
-            </div>
             <p>
               Cheap movers in a tower district can become expensive if they miss
               the lift slot. A few ways to keep the price down honestly:
@@ -417,14 +373,9 @@ export default function BusinessBayMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#242424] border border-[#333333] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Why call NewDoor?
               </h2>
-            </div>
             <p>
               A moving company in Business Bay should not need a long speech. It
               needs the right truck height, the correct papers and enough hands

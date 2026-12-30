@@ -8,17 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  ClipboardIcon,
-  VillaIcon,
-  BoxIcon,
-  TruckIcon,
-  CalendarIcon,
-  PianoIcon,
-  SofaIcon,
-  TagIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -206,14 +195,9 @@ export default function ArabianRanchesMoversPage() {
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The Emaar move-in permit
               </h2>
-            </div>
             <p>
               Arabian Ranches is an Emaar community, and Emaar&apos;s community
               management asks every new resident to complete an online Move In
@@ -260,14 +244,9 @@ export default function ArabianRanchesMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Removals in Arabian Ranches: how homes differ
               </h2>
-            </div>
             <p>
               The community has around fifteen neighbourhoods, and the homes in
               them vary widely.
@@ -348,14 +327,9 @@ export default function ArabianRanchesMoversPage() {
       {/* Shifting services in Arabian Ranches */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <BoxIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Shifting services in Arabian Ranches: what you can ask for
             </h2>
-          </div>
 
           <DataTable className="border-t-4 border-t-[#191919]">
             <thead>
@@ -445,14 +419,9 @@ export default function ArabianRanchesMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The garage, the garden and the storeroom
               </h2>
-            </div>
             <p>These three places decide how many trucks you need.</p>
             <p>
               <strong className="text-[#191919]">The garage.</strong> Hang tools
@@ -480,14 +449,9 @@ export default function ArabianRanchesMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Packing a family villa without losing your week
               </h2>
-            </div>
             <p>Here is an order that works well for a home with children.</p>
             <ol className="space-y-3 pl-5 list-decimal marker:font-bold marker:text-[#191919]">
               <li>
@@ -546,14 +510,9 @@ export default function ArabianRanchesMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10">
           <div className="border-t-4 border-[#FFAD2B] bg-[#242424] p-6 sm:p-8 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <PianoIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Special items: pianos, antiques and fitness equipment
               </h2>
-            </div>
             <p>
               A piano is common in family homes here. It needs a skid board or a
               special dolly and people who know how to use them. Our{" "}
@@ -573,14 +532,9 @@ export default function ArabianRanchesMoversPage() {
           </div>
 
           <div className="border-t-4 border-[#D0D3D6] bg-[#242424] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-white text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Moving from the Ranches to a smaller home
               </h2>
-            </div>
             <p>
               When children leave for university, many couples choose an
               apartment or a townhouse. The hard part is not the transport. It
@@ -601,14 +555,9 @@ export default function ArabianRanchesMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What it costs to move in Arabian Ranches
               </h2>
-            </div>
             <p>
               A villa move starts from AED 2,468 for three bedrooms and AED
               3,308 for five. Prices include 5% VAT. The final figure depends
@@ -633,14 +582,9 @@ export default function ArabianRanchesMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 If you are moving in, not out
               </h2>
-            </div>
             <p>
               An empty villa is easier to prepare than a full one. Before our
               truck arrives:
@@ -675,14 +619,9 @@ export default function ArabianRanchesMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why families here choose a planned move
               </h2>
-            </div>
             <p>
               A moving company in Arabian Ranches should be judged by its
               questions. Did it ask about the garage? Did it ask who has the

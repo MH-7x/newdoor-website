@@ -7,18 +7,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  ClipboardIcon,
-  ClockIcon,
-  VillaIcon,
-  BoxIcon,
-  ShieldIcon,
-  ApartmentIcon,
-  StorageIcon,
-  TagIcon,
-  CompassIcon,
-  CheckIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -197,14 +186,9 @@ export default function JumeirahGolfEstatesMoversPage() {
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The rules that matter on moving day
               </h2>
-            </div>
             <p>
               Jumeirah Golf Estates, often shortened to JGE, has published its
               community rules. They do not include a chapter on removals, but
@@ -260,14 +244,9 @@ export default function JumeirahGolfEstatesMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClockIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 How we work within four hours
               </h2>
-            </div>
             <p>
               A big villa cannot be packed and loaded in four hours by one team.
               It does not need to be.
@@ -304,14 +283,9 @@ export default function JumeirahGolfEstatesMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa movers in Jumeirah Golf Estates
               </h2>
-            </div>
             <p>
               There are sixteen communities around the Earth and Fire courses.
               Villas have three to six bedrooms and private gardens. Villa
@@ -340,14 +314,9 @@ export default function JumeirahGolfEstatesMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Golf villa movers in Dubai: packing for people who play
               </h2>
-            </div>
             <p>
               Some things appear in almost every home beside a course. Golf
               villa movers in Dubai should pack them properly.
@@ -388,14 +357,9 @@ export default function JumeirahGolfEstatesMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Luxury villa movers in JGE
               </h2>
-            </div>
             <p>
               Homes with a gallery wall, a wine room or a grand piano deserve
               more time. Luxury villa movers in JGE prepare a separate sheet for
@@ -431,14 +395,9 @@ export default function JumeirahGolfEstatesMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Apartment movers in Jumeirah Golf Estates
               </h2>
-            </div>
             <p>
               Al Andalus is the best-known apartment area here, and newer
               projects such as Redwood Park have added homes. Flats have one to
@@ -462,14 +421,9 @@ export default function JumeirahGolfEstatesMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <StorageIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Townhouses beside the course
               </h2>
-            </div>
             <p>
               Two to four-bedroom townhouses have less storage and closer
               neighbours. If you are leaving a larger house, decide early what
@@ -498,14 +452,9 @@ export default function JumeirahGolfEstatesMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa prices and the free visit
               </h2>
-            </div>
             <p>
               A move from a three-bedroom villa starts at AED 2,468, and from a
               five-bedroom villa at AED 3,308. Prices include 5% VAT.
@@ -527,14 +476,9 @@ export default function JumeirahGolfEstatesMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Reaching the community
               </h2>
-            </div>
             <p>
               Sheikh Mohammed bin Zayed Road runs along the estate, and a metro
               station at Jumeirah Golf Estates makes the area easy to find.
@@ -607,14 +551,9 @@ export default function JumeirahGolfEstatesMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The company
               </h2>
-            </div>
             <p>
               NewDoor has been a Dubai mover since 2012. The company is licensed
               and insured, and the crew and trucks are its own. When you talk to

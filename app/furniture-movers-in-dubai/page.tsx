@@ -10,16 +10,6 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { buildPageMetadata } from "@/lib/site";
-import {
-  SofaIcon,
-  ShieldIcon,
-  WrenchIcon,
-  BoxIcon,
-  TagIcon,
-  ClipboardIcon,
-  CalendarIcon,
-  CompassIcon,
-} from "@/components/Icons";
 
 export const metadata = buildPageMetadata({
   title: "Furniture Movers in Dubai | Single Items to Full Homes",
@@ -217,14 +207,9 @@ export default function FurnitureMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 When you need furniture movers, not a full moving service
               </h2>
-            </div>
             <p>Choose this service when the furniture is the job:</p>
             <ul className="space-y-2 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>You bought a second-hand sofa and need it collected.</li>
@@ -330,14 +315,9 @@ export default function FurnitureMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="space-y-2 max-w-3xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How we protect each material
               </h2>
-            </div>
             <p>
               Different materials break in different ways. Wrapping everything
               in the same film is not protection.
@@ -460,14 +440,9 @@ export default function FurnitureMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <WrenchIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Dismantling and reassembly
                 </h2>
-              </div>
               <p>
                 A piece that comes apart well goes back together well. Our order
                 is always the same.
@@ -562,14 +537,9 @@ export default function FurnitureMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-6 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Types of furniture we move
               </h2>
-            </div>
             <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>
                 <strong className="text-[#191919]">Living room:</strong> sofas,
@@ -611,14 +581,9 @@ export default function FurnitureMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What it costs to move furniture
               </h2>
-            </div>
             <p>
               There is no honest fixed price for &quot;a sofa&quot;, because the
               same sofa can take ten minutes or two hours. We quote from these
@@ -733,14 +698,9 @@ export default function FurnitureMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ClipboardIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Before the crew arrives
                 </h2>
-              </div>
               <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
                 <li>Empty wardrobes, drawers and cabinets.</li>
                 <li>Take photos of anything valuable or already marked.</li>
@@ -779,14 +739,9 @@ export default function FurnitureMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-6 border-t border-[#DFE1E4]">
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <CalendarIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                   Same-day and urgent furniture moves
                 </h2>
-              </div>
               <p>
                 We can often help the same day when a crew and vehicle are
                 available. It works best for a few items in buildings that do
@@ -801,14 +756,9 @@ export default function FurnitureMoversPage() {
             </div>
 
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-3 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <CompassIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                   Areas we cover
                 </h2>
-              </div>
               <p>
                 We move furniture throughout Dubai, from{" "}
                 <Link href="/movers-and-packers-in-al-barsha">Al Barsha</Link>{" "}
@@ -847,14 +797,9 @@ export default function FurnitureMoversPage() {
           </div>
 
           <div className="bg-[#191919] text-[#D0D3D6] p-6 sm:p-8 border-t-4 border-[#FFAD2B] space-y-4 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 What to look for in a furniture moving company
               </h2>
-            </div>
             <p>
               Ask how they will take your biggest piece apart. A good answer
               mentions the fittings, the order of the panels and how the piece

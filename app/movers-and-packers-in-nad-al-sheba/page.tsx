@@ -8,17 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  CalendarIcon,
-  VillaIcon,
-  StorageIcon,
-  SofaIcon,
-  BoxIcon,
-  TruckIcon,
-  TagIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -198,14 +187,9 @@ export default function NadAlShebaMoversPage() {
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Nad Al Sheba 1, 2, 3 and 4
               </h2>
-            </div>
             <p>The area lies along the Dubai-Al Ain Road and has four parts.</p>
             <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>
@@ -235,14 +219,9 @@ export default function NadAlShebaMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Do you need a permit?
               </h2>
-            </div>
             <p>It depends on your address.</p>
             <p>
               <strong className="text-[#191919]">On an open street</strong>{" "}
@@ -276,14 +255,9 @@ export default function NadAlShebaMoversPage() {
       {/* Villa movers in Nad Al Sheba: rooms that need their own plan */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <VillaIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Villa movers in Nad Al Sheba: rooms that need their own plan
             </h2>
-          </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-7 space-y-5">
@@ -344,14 +318,9 @@ export default function NadAlShebaMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <StorageIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Packing and storage in Nad Al Sheba
               </h2>
-            </div>
             <p>
               Many families here build, extend or renovate. The furniture has to
               go somewhere while the floor is replaced or the new house is
@@ -433,14 +402,9 @@ export default function NadAlShebaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Furniture movers in Nad Al Sheba for single pieces
               </h2>
-            </div>
             <p>
               You may want to send a bedroom set to a married son, collect a
               dining table from an auction, or move gym equipment from the
@@ -459,14 +423,9 @@ export default function NadAlShebaMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House shifting in Nad Al Sheba with three generations
               </h2>
-            </div>
             <p>
               Moving a home with grandparents and small children needs comfort
               as well as strength.
@@ -499,14 +458,9 @@ export default function NadAlShebaMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Roads and trucks
               </h2>
-            </div>
             <p>
               The Dubai-Al Ain Road and Al Khail Road are the main connections.
               Al Meydan Street is on Dubai&apos;s list of roads where trucks are
@@ -522,14 +476,9 @@ export default function NadAlShebaMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What the move costs
               </h2>
-            </div>
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
                 <tr className="bg-[#191919] text-white">
@@ -585,14 +534,9 @@ export default function NadAlShebaMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Working with a team you can check
               </h2>
-            </div>
             <p>
               NewDoor began in 2012 and works from Al Quoz, not far away. We
               have more than ten workers of our own, trucks, a trade licence and

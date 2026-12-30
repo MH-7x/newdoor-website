@@ -10,15 +10,12 @@ import {
 } from "@/components/Icons";
 import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "@/lib/site";
 
-export type QuoteSectionVariant = "orange-panel" | "split-card" | "dark-band";
-
 interface QuoteSectionProps {
   heading: string;
   children: ReactNode;
   id?: string;
   idPrefix?: string;
   submitLabel?: string;
-  variant?: QuoteSectionVariant;
 }
 
 export function QuoteSection({
@@ -27,147 +24,7 @@ export function QuoteSection({
   id = "get-a-quote",
   idPrefix = "quote",
   submitLabel = "Get a free quote",
-  variant = "split-card",
 }: QuoteSectionProps) {
-  /* VARIANT 1: Brand Orange Conversion Panel (bold #FFAD2B surface + sharp white form card) */
-  if (variant === "orange-panel") {
-    return (
-      <section
-        id={id}
-        className="relative bg-[#FFAD2B] py-14 md:py-20 border-t-4 border-[#191919] overflow-hidden"
-      >
-        <div
-          aria-hidden="true"
-          className="hidden lg:block pointer-events-none absolute top-0 right-0 bottom-0 w-[26%] bg-[#191919]/10 nd-hero-slant"
-        />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
-            <div className="lg:col-span-5 space-y-6 text-[#191919]">
-              <h2 className="text-3xl sm:text-4xl font-bold leading-tight text-[#191919]">
-                {heading}
-              </h2>
-              <div className="text-base sm:text-[17px] leading-relaxed text-[#191919]/90 space-y-4 [&_a]:font-bold [&_a]:text-[#191919] [&_a]:underline [&_a]:decoration-[#191919] [&_a]:underline-offset-4">
-                {children}
-              </div>
-
-              <div className="pt-1 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
-                <a
-                  href={PHONE_HREF}
-                  className="inline-flex items-center justify-center gap-2 bg-[#191919] text-white hover:bg-[#2E2E2E] transition-colors font-semibold text-base px-6 min-h-[52px] whitespace-nowrap"
-                >
-                  <PhoneIcon className="w-5 h-5 text-[#FFAD2B] shrink-0" />
-                  <span>Call {PHONE_DISPLAY}</span>
-                </a>
-                <a
-                  href={WHATSAPP_HREF}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-[#0F766B] text-white hover:bg-[#0B5C53] transition-colors font-semibold text-base px-6 min-h-[52px] whitespace-nowrap"
-                >
-                  <WhatsAppIcon className="w-5 h-5 shrink-0" />
-                  <span>WhatsApp Us</span>
-                </a>
-              </div>
-
-              <div className="pt-2 grid grid-cols-3 gap-2.5">
-                <div className="bg-white/95 border border-[#191919]/15 p-3.5 flex flex-col items-center text-center gap-1.5">
-                  <BrandClockIcon className="w-7 h-7 text-[#191919]" />
-                  <span className="text-xs font-bold text-[#191919]">
-                    Open 24 hours
-                  </span>
-                </div>
-                <div className="bg-white/95 border border-[#191919]/15 p-3.5 flex flex-col items-center text-center gap-1.5">
-                  <BrandTruckIcon className="w-7 h-7 text-[#191919]" />
-                  <span className="text-xs font-bold text-[#191919]">
-                    Since 2012
-                  </span>
-                </div>
-                <div className="bg-white/95 border border-[#191919]/15 p-3.5 flex flex-col items-center text-center gap-1.5">
-                  <BrandShieldIcon className="w-7 h-7 text-[#191919]" />
-                  <span className="text-xs font-bold text-[#191919]">
-                    5% VAT included
-                  </span>
-                </div>
-              </div>
-            </div>
-
-            <div className="lg:col-span-7">
-              <QuoteForm idPrefix={idPrefix} submitLabel={submitLabel} />
-            </div>
-          </div>
-        </div>
-      </section>
-    );
-  }
-
-  /* VARIANT 3: Full-Bleed Dark Charcoal & Slanted Roof Band */
-  if (variant === "dark-band") {
-    return (
-      <section
-        id={id}
-        className="relative bg-[#191919] text-white py-14 md:py-20 border-t-4 border-[#FFAD2B] border-b border-b-[#2E2E2E] overflow-hidden"
-      >
-        <div
-          aria-hidden="true"
-          className="hidden lg:block pointer-events-none absolute top-0 right-0 bottom-0 w-[28%] bg-[#FFAD2B]/12 nd-hero-slant"
-        />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-            <div className="lg:col-span-5 space-y-6">
-              <h2 className="text-3xl sm:text-4xl font-bold leading-tight text-white">
-                {heading}
-              </h2>
-              <div className="text-base sm:text-[17px] leading-relaxed text-[#D0D3D6] space-y-4 nd-prose-dark">
-                {children}
-              </div>
-
-              <div className="pt-1 flex flex-col sm:flex-row lg:flex-col xl:flex-row gap-3">
-                <a
-                  href={PHONE_HREF}
-                  className="inline-flex items-center justify-center gap-2 bg-[#FFAD2B] text-[#191919] hover:bg-[#E8991A] transition-colors font-semibold text-base px-6 min-h-[52px] whitespace-nowrap"
-                >
-                  <PhoneIcon className="w-5 h-5 shrink-0" />
-                  <span>Call {PHONE_DISPLAY}</span>
-                </a>
-                <a
-                  href={WHATSAPP_HREF}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center justify-center gap-2 bg-[#0F766B] text-white hover:bg-[#0B5C53] transition-colors font-semibold text-base px-6 min-h-[52px] whitespace-nowrap"
-                >
-                  <WhatsAppIcon className="w-5 h-5 shrink-0" />
-                  <span>WhatsApp Us</span>
-                </a>
-              </div>
-
-              <ul className="pt-3 border-t border-[#2E2E2E] space-y-3.5 text-sm text-[#D0D3D6]">
-                <li className="flex items-center gap-3">
-                  <BrandClockIcon className="w-7 h-7 text-white shrink-0" />
-                  <span>Open 24 hours · Call or message any time</span>
-                </li>
-                <li className="flex items-center gap-3">
-                  <BrandTruckIcon className="w-7 h-7 text-white shrink-0" />
-                  <span>Own crew and trucks in Al Quoz since 2012</span>
-                </li>
-                <li className="flex items-center gap-3">
-                  <BrandShieldIcon className="w-7 h-7 text-white shrink-0" />
-                  <span>Free quote &amp; site visit · 5% VAT included</span>
-                </li>
-              </ul>
-            </div>
-
-            <div className="lg:col-span-7">
-              <div className="border-t-4 border-[#FFAD2B]">
-                <QuoteForm idPrefix={idPrefix} submitLabel={submitLabel} />
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    );
-  }
-
-  /* VARIANT 2 (Default): Clean Architectural Split Card (flush charcoal + white desk on #F2F2F2) */
   return (
     <section
       id={id}

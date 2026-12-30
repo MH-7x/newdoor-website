@@ -7,15 +7,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  ApartmentIcon,
-  TagIcon,
-  OfficeIcon,
-  ClipboardIcon,
-  ShieldIcon,
-  CheckIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -178,14 +170,9 @@ export default function JltMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Getting the truck to the right door
               </h2>
-            </div>
 
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
@@ -262,14 +249,9 @@ export default function JltMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Inside the tower
               </h2>
-            </div>
             <p>
               JLT flats run from studios to four bedrooms, and many towers also
               contain offices. At eight in the morning, the lifts belong to
@@ -304,14 +286,9 @@ export default function JltMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House shifting in JLT: what it costs
               </h2>
-            </div>
 
             <DataTable className="border-t-4 border-t-[#191919]">
               <thead>
@@ -373,14 +350,9 @@ export default function JltMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#191919] text-[#D0D3D6] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Office relocation services in JLT
               </h2>
-            </div>
             <p>
               Hundreds of small companies work from JLT towers, often on a floor
               above or below homes. For these moves we:
@@ -433,14 +405,9 @@ export default function JltMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 A quick plan for residents
               </h2>
-            </div>
             <ol className="space-y-3 pl-5 list-decimal marker:font-bold marker:text-[#191919]">
               <li>
                 <strong className="text-[#191919]">Ten days before:</strong> ask
@@ -467,14 +434,9 @@ export default function JltMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why use NewDoor?
               </h2>
-            </div>
             <p>
               Movers in JLT need patience as much as strength, and a moving
               company in JLT should know that before it quotes. We check the

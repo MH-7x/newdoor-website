@@ -8,17 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CalendarIcon,
-  TruckIcon,
-  VillaIcon,
-  ApartmentIcon,
-  CompassIcon,
-  SofaIcon,
-  ShieldIcon,
-  StorageIcon,
-  CheckIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -199,14 +189,9 @@ export default function PalmJumeirahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Get the permit before you fix the date
               </h2>
-            </div>
             <p>
               You need a permit to move in or out of Nakheel&apos;s communities,
               and that includes Palm Jumeirah. Nakheel says residents and owners
@@ -310,14 +295,9 @@ export default function PalmJumeirahMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 What our Palm Jumeirah movers do for you
               </h2>
-            </div>
             <p>
               You can book a complete move or only the difficult parts. A
               complete move covers the packing materials, packing, dismantling,
@@ -380,14 +360,9 @@ export default function PalmJumeirahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving a villa on the fronds
               </h2>
-            </div>
             <p>
               Villa movers in Palm Jumeirah see many sizes of home. Frond homes
               range from three-bedroom Canal Cove villas to Signature Villas
@@ -441,14 +416,9 @@ export default function PalmJumeirahMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ApartmentIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Moving an apartment on the trunk
                 </h2>
-              </div>
               <p>
                 Trunk buildings, such as the Shoreline Apartments, put many
                 homes behind a few lifts. For apartment movers in Palm Jumeirah,
@@ -495,14 +465,9 @@ export default function PalmJumeirahMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 max-w-4xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                 Living on the crescent
               </h2>
-            </div>
             <p>
               The crescent is reached through the tunnel at the end of the
               trunk, and many of its homes are inside hotel-run or branded
@@ -528,14 +493,9 @@ export default function PalmJumeirahMoversPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <SofaIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Large and high-value furniture
                 </h2>
-              </div>
               <p>
                 Sea-view rooms tend to be furnished with big glass tables, long
                 sofas and large artwork. We wrap upholstery in clean film over a
@@ -558,14 +518,9 @@ export default function PalmJumeirahMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                   Boxes, rubbish and damage
                 </h2>
-              </div>
               <p>
                 The community rules make the resident responsible for moving
                 waste and for damage to shared areas, even when a moving company
@@ -584,14 +539,9 @@ export default function PalmJumeirahMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                   If your handover date moves
                 </h2>
-              </div>
               <p>
                 Many people arrive on the Palm after a purchase or a renovation,
                 and the finish date can change. We can hold your belongings in a

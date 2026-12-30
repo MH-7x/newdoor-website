@@ -7,19 +7,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  ApartmentIcon,
-  CalendarIcon,
-  CheckIcon,
-  ClipboardIcon,
-  CompassIcon,
-  PianoIcon,
-  ShieldIcon,
-  SofaIcon,
-  TagIcon,
-  TruckIcon,
-  VillaIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -198,14 +186,9 @@ export default function AlGhadeerMoversPage() {
       {/* One border, two sets of papers */}
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CalendarIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               One border, two sets of papers
             </h2>
-          </div>
 
           <DataTable className="border-t-4 border-t-[#FFAD2B]">
             <thead>
@@ -303,14 +286,9 @@ export default function AlGhadeerMoversPage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white border border-[#DFE1E4] p-6 space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-9 h-9 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ApartmentIcon className="w-4 h-4" />
-                </span>
-                <h3 className="text-xl font-semibold text-[#191919]">
+            <h3 className="text-xl font-semibold text-[#191919]">
                   Apartments
                 </h3>
-              </div>
               <p>
                 Buildings are low, and many people know each other. Ask
                 management about the lift, the closest stop for a truck and the
@@ -320,14 +298,9 @@ export default function AlGhadeerMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-9 h-9 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <VillaIcon className="w-4 h-4" />
-                </span>
-                <h3 className="text-xl font-semibold text-[#191919]">
+            <h3 className="text-xl font-semibold text-[#191919]">
                   Townhouses
                 </h3>
-              </div>
               <p>
                 Stairs are the point to check. Take the wardrobe doors and
                 drawers off the evening before if you are comfortable doing it.
@@ -337,12 +310,7 @@ export default function AlGhadeerMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 space-y-3 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-9 h-9 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <VillaIcon className="w-4 h-4" />
-                </span>
-                <h3 className="text-xl font-semibold text-[#191919]">Villas</h3>
-              </div>
+            <h3 className="text-xl font-semibold text-[#191919]">Villas</h3>
               <p>
                 A villa here can hold as much furniture as a larger house in
                 Dubai, because people come for space and stay for years. We
@@ -360,14 +328,9 @@ export default function AlGhadeerMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The route to and from Al Ghadeer
               </h2>
-            </div>
             <p>
               The community is between the two main highways, E11 and E311, near
               the southern edge of Dubai. For most Dubai addresses, plan 35 to
@@ -485,14 +448,9 @@ export default function AlGhadeerMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="space-y-6">
             <div className="max-w-3xl space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <SofaIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Bulky items and appliances
                 </h2>
-              </div>
               <p>
                 In smaller homes, one large item can block the whole operation.
                 We deal with those pieces first.
@@ -547,14 +505,9 @@ export default function AlGhadeerMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 max-w-4xl space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <PianoIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Pianos, artwork and antiques
               </h2>
-            </div>
             <p>
               These need more time and information. For pianos, give us the
               type, the size and the number of steps, and our{" "}
@@ -576,14 +529,9 @@ export default function AlGhadeerMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-6 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   What a move to Al Ghadeer costs
                 </h2>
-              </div>
               <p>
                 We price these moves from the volume and the distance. Within
                 Dubai, our prices start at AED 683 for a studio and AED 1,418
@@ -610,14 +558,9 @@ export default function AlGhadeerMoversPage() {
             </div>
 
             <div className="lg:col-span-6 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <CompassIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Tips for living between two cities
                 </h2>
-              </div>
               <p>
                 People often choose Al Ghadeer because one partner works in
                 Dubai and the other in Abu Dhabi. In that case, nobody has much
@@ -647,14 +590,9 @@ export default function AlGhadeerMoversPage() {
           </div>
 
           <div className="bg-white border-l-4 border-[#191919] p-6 sm:p-8 max-w-4xl space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why NewDoor for this kind of move?
               </h2>
-            </div>
             <p>
               A moving company in Al Ghadeer has to be comfortable on both sides
               of the border. NewDoor is based in Al Quoz, Dubai, and moves homes
@@ -673,14 +611,9 @@ export default function AlGhadeerMoversPage() {
       {/* FAQs */}
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-              <ClipboardIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Frequently asked questions about moving in Al Ghadeer
             </h2>
-          </div>
           <div className="space-y-3">
             <FaqItem
               question="Is Al Ghadeer in Dubai or Abu Dhabi?"

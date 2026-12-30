@@ -9,18 +9,12 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import {
-  TruckIcon,
   ApartmentIcon,
   VillaIcon,
   SofaIcon,
   OfficeIcon,
   PianoIcon,
   StorageIcon,
-  CalendarIcon,
-  TagIcon,
-  ShieldIcon,
-  ClipboardIcon,
-  ClockIcon,
 } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -184,14 +178,9 @@ export default function LocalMoversPage() {
       {/* What counts as a local move */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5 nd-prose">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <TruckIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               What counts as a local move?
             </h2>
-          </div>
           <p className="max-w-3xl">
             A local move starts and ends inside Dubai. That sounds obvious, but
             it changes how the job is planned:
@@ -397,14 +386,9 @@ export default function LocalMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <CalendarIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                   Routes, trucks and timing in the city
                 </h2>
-              </div>
               <p>
                 Since October 2026, lorries have been kept off Sheikh Zayed Road
                 during the day, and several other roads close to them at peak
@@ -426,14 +410,9 @@ export default function LocalMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How much do local movers cost?
               </h2>
-            </div>
 
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
@@ -496,14 +475,9 @@ export default function LocalMoversPage() {
           </div>
 
           <div className="lg:col-span-6 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why use local movers instead of doing it yourself?
               </h2>
-            </div>
             <p>
               You can move a studio with two friends and a borrowed van. Many
               people do. The trouble starts with the wardrobe that needs taking
@@ -528,14 +502,9 @@ export default function LocalMoversPage() {
       {/* Dark Band: Sample timetable + Checklist with packing photo */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <ClockIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
               A sample timetable for a one-bedroom flat
             </h2>
-          </div>
           <p className="max-w-3xl">
             This shows how a local day usually runs. Yours will follow the lift
             times you are given.
@@ -566,14 +535,9 @@ export default function LocalMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What to do before a short move
               </h2>
-            </div>
             <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>Ask both buildings about permits and lift times.</li>
               <li>Take photos of large items and send them to us.</li>

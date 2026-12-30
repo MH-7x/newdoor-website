@@ -8,18 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  ApartmentIcon,
-  BoxIcon,
-  CheckIcon,
-  ClipboardIcon,
-  CompassIcon,
-  ShieldIcon,
-  StorageIcon,
-  TagIcon,
-  TruckIcon,
-  VillaIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -207,14 +196,9 @@ export default function AlWarqaMoversPage() {
       {/* Al Warqa by number */}
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CompassIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Al Warqa by number
             </h2>
-          </div>
 
           <DataTable className="border-t-4 border-t-[#FFAD2B]">
             <thead>
@@ -296,14 +280,9 @@ export default function AlWarqaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 lg:p-10 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving a flat in Al Warqa 1
               </h2>
-            </div>
             <p>
               Apartment movers in Al Warqa work mainly here. Most blocks are
               mid-rise, with one or two lifts and basement parking for
@@ -340,14 +319,9 @@ export default function AlWarqaMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <VillaIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Villas in Al Warqa 2, 3 and 4
                 </h2>
-              </div>
               <p>
                 These villas are independent, so there is often no developer and
                 no community gate. You do not have to wait for a permit in most
@@ -385,14 +359,9 @@ export default function AlWarqaMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Loading and unloading: where time goes
               </h2>
-            </div>
             <p>
               People think a move is about driving. In Al Warqa the drive may
               take ten minutes, while loading and unloading take the rest of the
@@ -450,14 +419,9 @@ export default function AlWarqaMoversPage() {
             />
           </div>
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Our packing kit
               </h2>
-            </div>
             <p>
               A good packing company brings the right material for each item,
               not one roll of plastic for everything.
@@ -572,14 +536,9 @@ export default function AlWarqaMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-white border-t-4 border-t-[#191919] border-x border-b border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <StorageIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                 Storage for the weeks in between
               </h2>
-            </div>
             <p>
               A common situation in Al Warqa: the new villa is still being
               painted, and the old flat has to be empty by the end of the month.
@@ -601,14 +560,9 @@ export default function AlWarqaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Keeping the move affordable
               </h2>
-            </div>
             <p>
               An affordable move needs a little work from your side. The best
               ideas for this area are:
@@ -655,14 +609,9 @@ export default function AlWarqaMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#191919] text-[#D0D3D6] p-6 sm:p-8 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl font-bold text-white">
+            <h2 className="text-2xl font-bold text-white">
                 How a move in Al Warqa is booked
               </h2>
-            </div>
             <ol className="space-y-4 pl-5 list-decimal marker:font-bold marker:text-[#FFAD2B]">
               <li>
                 <strong className="text-white">Send details.</strong> Address,
@@ -697,14 +646,9 @@ export default function AlWarqaMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-t border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-7 bg-white border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why families choose NewDoor for shifting in Al Warqa
               </h2>
-            </div>
             <p>
               <strong className="text-[#191919]">
                 We tell you the length of the day.

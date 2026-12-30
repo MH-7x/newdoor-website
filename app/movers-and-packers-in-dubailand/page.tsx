@@ -8,18 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  VillaIcon,
-  ApartmentIcon,
-  CalendarIcon,
-  TruckIcon,
-  BoxIcon,
-  MapPinIcon,
-  TagIcon,
-  WrenchIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -190,14 +178,9 @@ export default function DubailandMoversPage() {
       {/* Find your part of Dubailand */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-[#5F6367] nd-prose">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CompassIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Find your part of Dubailand
             </h2>
-          </div>
           <p>These communities have their own pages with local advice:</p>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 list-none p-0">
             <li className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-4">
@@ -246,14 +229,9 @@ export default function DubailandMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
             <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-7 space-y-4 text-[#5F6367]">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <VillaIcon className="w-5 h-5" />
-                </span>
-                <h3 className="text-xl font-bold text-[#191919]">
+            <h3 className="text-xl font-bold text-[#191919]">
                   Townhouse movers in Dubailand
                 </h3>
-              </div>
               <p>
                 A townhouse has two or three floors and one narrow staircase.
                 The main cost is time spent on the stairs. Townhouse movers in
@@ -268,14 +246,9 @@ export default function DubailandMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-7 space-y-4 text-[#5F6367] nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <VillaIcon className="w-5 h-5" />
-                </span>
-                <h3 className="text-xl font-bold text-[#191919]">
+            <h3 className="text-xl font-bold text-[#191919]">
                   Villa movers in Dubailand
                 </h3>
-              </div>
               <p>
                 Detached homes have wide doors and hidden volume. Garages,
                 maid&apos;s rooms and garden stores can add a third to the load.
@@ -291,14 +264,9 @@ export default function DubailandMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-7 space-y-4 text-[#5F6367]">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ApartmentIcon className="w-5 h-5" />
-                </span>
-                <h3 className="text-xl font-bold text-[#191919]">
+            <h3 className="text-xl font-bold text-[#191919]">
                   Apartment movers in Dubailand
                 </h3>
-              </div>
               <p>
                 Flats range from about 400 to 1,300 square feet, mostly from
                 studios to three bedrooms. The lift sets the speed. Apartment
@@ -314,14 +282,9 @@ export default function DubailandMoversPage() {
       {/* Who gives you the permit? */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5 text-[#5F6367]">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-              <CalendarIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Who gives you the permit?
             </h2>
-          </div>
           <p>
             This is the part that confuses people most, because the answer
             changes from one gate to the next.
@@ -386,14 +349,9 @@ export default function DubailandMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Same day movers in Dubailand
               </h2>
-            </div>
             <p>
               Distances inside the district are bigger than they look on a map.
               Going from Remraam to Majan can take longer than crossing a whole
@@ -435,14 +393,9 @@ export default function DubailandMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House shifting inside the district
               </h2>
-            </div>
             <p>
               A common story: a couple rents a studio in Skycourts, moves to a
               two-bedroom flat in Remraam, and later buys a townhouse in
@@ -480,14 +433,9 @@ export default function DubailandMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 text-[#5F6367] self-start">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <MapPinIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Roads and timing
               </h2>
-            </div>
             <p>
               Emirates Road and Sheikh Mohammed bin Zayed Road are the long
               routes through the district. Al Qudra Road connects its southern
@@ -508,14 +456,9 @@ export default function DubailandMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What a move costs
               </h2>
-            </div>
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
                 <tr className="bg-[#191919] text-white">
@@ -592,14 +535,9 @@ export default function DubailandMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <WrenchIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Services in every community
               </h2>
-            </div>
             <p>
               Packing materials and packing, furniture dismantling and
               rebuilding, loading, transport, unpacking, AC removal, TV mounting
@@ -611,14 +549,9 @@ export default function DubailandMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why local knowledge is about questions
               </h2>
-            </div>
             <p>
               Nobody remembers the lift size of every building. Good movers in
               Dubailand know what to ask, and they ask before the day. NewDoor

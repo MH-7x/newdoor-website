@@ -9,13 +9,6 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { buildPageMetadata } from "@/lib/site";
-import {
-  TagIcon,
-  ClipboardIcon,
-  BoxIcon,
-  ShieldIcon,
-  CheckIcon,
-} from "@/components/Icons";
 
 export const metadata = buildPageMetadata({
   title: "Cheap Movers and Packers in Dubai | From AED 683",
@@ -179,14 +172,9 @@ export default function CheapMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Our starting prices
               </h2>
-            </div>
 
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
@@ -270,14 +258,9 @@ export default function CheapMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ClipboardIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   What decides your moving price
                 </h2>
-              </div>
               <p>
                 Moving rates look confusing until you know what is behind them.
                 You are paying for people&apos;s time, a truck, and materials.
@@ -358,14 +341,9 @@ export default function CheapMoversPage() {
       {/* Ways to spend less without taking risks — Dark band */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <BoxIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
               Ways to spend less without taking risks
             </h2>
-          </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             <div className="lg:col-span-7 space-y-6 nd-prose-dark">
@@ -485,14 +463,9 @@ export default function CheapMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Where a cheap quote goes wrong
                 </h2>
-              </div>
               <p>
                 Be careful when a price is far below the others. Check for these
                 gaps:
@@ -520,14 +493,9 @@ export default function CheapMoversPage() {
 
             <div className="lg:col-span-6 space-y-8">
               <div className="bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4">
-                <div className="flex items-center gap-3">
-                  <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                    <CheckIcon className="w-5 h-5" />
-                  </span>
-                  <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                     What you still get at our lowest price
                   </h2>
-                </div>
                 <p>
                   The basic service covers a crew, a truck, loading, transport
                   and unloading, with furniture protected by blankets. Packing,

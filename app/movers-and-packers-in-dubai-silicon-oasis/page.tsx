@@ -8,17 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  OfficeIcon,
-  VillaIcon,
-  ApartmentIcon,
-  ClipboardIcon,
-  MapPinIcon,
-  TagIcon,
-  BoxIcon,
-  StorageIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -199,14 +188,9 @@ export default function DubaiSiliconOasisMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4 text-[#5F6367]">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <OfficeIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Free zone office relocation in DSO
                 </h2>
-              </div>
               <p>
                 Moving a company inside or into a free zone has two sides: the
                 paperwork and the furniture. The paperwork should come first.
@@ -301,14 +285,9 @@ export default function DubaiSiliconOasisMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 text-[#5F6367] nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa movers in Dubai Silicon Oasis: Cedre and Semmer
               </h2>
-            </div>
             <p>
               Cedre is a gated community of more than 1,200 homes, with three to
               five bedrooms and covered areas from about 4,000 to 7,280 square
@@ -346,14 +325,9 @@ export default function DubaiSiliconOasisMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Apartment movers in Silicon Oasis
               </h2>
-            </div>
             <p>
               Apartments here go from studios to three bedrooms. Some blocks
               have been there for years, and others are new. That changes the
@@ -373,14 +347,9 @@ export default function DubaiSiliconOasisMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Getting permission as a resident
               </h2>
-            </div>
             <p>
               We looked for a public rule book on residential moves in DSO and
               did not find one. Landlords here also differ, since many buildings
@@ -411,14 +380,9 @@ export default function DubaiSiliconOasisMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <MapPinIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Access by road
               </h2>
-            </div>
             <p>
               Dubai Silicon Oasis is at the meeting point of Sheikh Mohammed bin
               Zayed Road and the Dubai-Al Ain Road. That is convenient, and it
@@ -434,14 +398,9 @@ export default function DubaiSiliconOasisMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Prices for DSO
               </h2>
-            </div>
             <DataTable className="border-t-4 border-t-[#FFAD2B] text-[#5F6367]">
               <thead>
                 <tr className="bg-[#232323] text-white">
@@ -508,14 +467,9 @@ export default function DubaiSiliconOasisMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Packing for people who own a lot of technology
               </h2>
-            </div>
             <p>
               In this part of the city, many homes look like small offices.
               These habits help:
@@ -544,14 +498,9 @@ export default function DubaiSiliconOasisMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Help between two addresses
                 </h2>
-              </div>
               <p>
                 If the new office is still being fitted out or the villa is
                 being painted, furniture can wait at a partner facility with
@@ -562,14 +511,9 @@ export default function DubaiSiliconOasisMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367]">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Who will do the work?
                 </h2>
-              </div>
               <p>
                 Our own crew. NewDoor has more than ten workers and has operated
                 from Al Quoz since 2012, with a trade licence and insurance.

@@ -8,15 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  SafeIcon,
-  ClipboardIcon,
-  WrenchIcon,
-  TruckIcon,
-  ShieldIcon,
-  OfficeIcon,
-  TagIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -182,14 +173,9 @@ export default function SafeMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SafeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why a safe is different from other furniture
               </h2>
-            </div>
             <p>
               A small safe can weigh more than a large fridge, and a big one can
               weigh over a tonne. The weight sits in a compact block, so it
@@ -222,14 +208,9 @@ export default function SafeMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What we need to know first
               </h2>
-            </div>
             <ol className="space-y-2.5 pl-5 list-decimal marker:font-bold marker:text-[#191919]">
               <li>
                 <strong className="text-[#191919]">Weight.</strong> Look for a
@@ -277,14 +258,9 @@ export default function SafeMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <WrenchIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919]">
                 Equipment our locker movers use
               </h2>
-            </div>
             <p>The method depends on the route, not only on the weight.</p>
           </div>
 
@@ -374,14 +350,9 @@ export default function SafeMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
                 How a safe move works
               </h2>
-            </div>
 
             <ol className="space-y-4 pl-5 list-decimal marker:font-bold marker:text-[#FFAD2B]">
               <li>
@@ -429,14 +400,9 @@ export default function SafeMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Privacy and discretion
                 </h2>
-              </div>
               <p>
                 People prefer not to announce that they own a safe. Tell us if
                 you want it wrapped before it leaves the room, moved at a quiet
@@ -451,14 +417,9 @@ export default function SafeMoversPage() {
             </div>
 
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <OfficeIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Lockers, cabinets and other heavy items
                 </h2>
-              </div>
               <p>
                 The same crew handles banks of steel lockers from gyms, schools
                 and staff rooms, fireproof filing cabinets, and strongroom doors
@@ -475,14 +436,9 @@ export default function SafeMoversPage() {
           </div>
 
           <div className="bg-white border-l-4 border-[#FFAD2B] border border-[#DFE1E4] p-6 sm:p-8 max-w-4xl space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How much does it cost to move a safe?
               </h2>
-            </div>
             <p>
               We quote each safe separately. The weight, the number of steps,
               the equipment and the time all matter. A small safe on the ground

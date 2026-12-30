@@ -8,19 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  MapPinIcon,
-  VillaIcon,
-  ClipboardIcon,
-  SafeIcon,
-  CalendarIcon,
-  ShieldIcon,
-  ApartmentIcon,
-  SofaIcon,
-  CompassIcon,
-  TruckIcon,
-  TagIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -200,14 +187,9 @@ export default function NadAlHamarMoversPage() {
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <MapPinIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 One area, three spellings
               </h2>
-            </div>
             <p>
               You will find Nad Al Hamar, Nadd Al Hamar and Nad Al Hammar on
               maps, bills and road signs. They are the same neighbourhood. For
@@ -222,14 +204,9 @@ export default function NadAlHamarMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What we find behind the walls
               </h2>
-            </div>
             <p>
               Villas on the market here range from four to ten bedrooms and from
               about 5,500 to 15,000 square feet. Compared with a gated townhouse
@@ -270,14 +247,9 @@ export default function NadAlHamarMoversPage() {
       {/* Villa movers in Nad Al Hamar: how we count */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5 nd-prose">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <ClipboardIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Villa movers in Nad Al Hamar: how we count
             </h2>
-          </div>
           <p className="max-w-3xl">
             During the visit, the team leader draws a simple map of the property
             and writes numbers on it.
@@ -352,14 +324,9 @@ export default function NadAlHamarMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <SafeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Heavy items and how they travel
               </h2>
-            </div>
 
             <div className="space-y-3">
               <p className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-4">
@@ -407,14 +374,9 @@ export default function NadAlHamarMoversPage() {
       {/* Dark Charcoal Band: House shifting in Nad Al Hamar: a month of small steps */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CalendarIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
               House shifting in Nad Al Hamar: a month of small steps
             </h2>
-          </div>
           <p className="max-w-3xl">
             House shifting in Nad Al Hamar becomes easy when the store rooms are
             done early.
@@ -471,14 +433,9 @@ export default function NadAlHamarMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Permission and good manners
               </h2>
-            </div>
             <p>
               Nad Al Hamar is mostly open streets, so an independent villa does
               not normally have a community office that issues permits. Newer
@@ -498,14 +455,9 @@ export default function NadAlHamarMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Apartments near the main roads
               </h2>
-            </div>
             <p>
               Flats are usually found towards the edges of the area, above shops
               and close to the bus stops. Listings show mostly one and
@@ -526,14 +478,9 @@ export default function NadAlHamarMoversPage() {
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Furniture movers in Nad Al Hamar
               </h2>
-            </div>
             <p>
               Not every job is a full home. Furniture movers in Nad Al Hamar can
               bring a new bedroom set from a shop, take an old sofa to a
@@ -550,14 +497,9 @@ export default function NadAlHamarMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Home relocation in Nad Al Hamar to another emirate
               </h2>
-            </div>
             <p>
               Sometimes the next home is in Sharjah, Ajman or Fujairah. Home
               relocation in Nad Al Hamar can therefore mean a longer road.
@@ -579,14 +521,9 @@ export default function NadAlHamarMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Our truck and your street
               </h2>
-            </div>
             <p>
               The inner streets are quiet and usually wide enough for a 3-ton
               truck. School hours are the exception. We prefer to arrive after
@@ -615,14 +552,9 @@ export default function NadAlHamarMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Cost
               </h2>
-            </div>
             <p>
               A three-bedroom villa starts from AED 2,468 and one with five
               bedrooms from AED 3,308. Prices include 5% VAT. For homes above
@@ -636,14 +568,9 @@ export default function NadAlHamarMoversPage() {
           </div>
 
           <div className="lg:col-span-7 bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 About NewDoor
               </h2>
-            </div>
             <p>
               The company was started in 2012 in Dubai. The crew and the trucks
               are ours, we are licensed and insured, and the phone line is open

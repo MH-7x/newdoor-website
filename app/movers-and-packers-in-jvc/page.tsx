@@ -8,18 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CheckIcon,
-  CompassIcon,
-  CalendarIcon,
-  ApartmentIcon,
-  VillaIcon,
-  SofaIcon,
-  OfficeIcon,
-  TagIcon,
-  ClipboardIcon,
-  ShieldIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -198,14 +187,9 @@ export default function JvcMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Know your district first
               </h2>
-            </div>
             <p>
               JVC is divided into numbered districts, from 10 to 19, inside a
               ring of main roads. The number matters more than the street name,
@@ -239,14 +223,9 @@ export default function JvcMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving hours and permits in JVC
               </h2>
-            </div>
             <p>
               Dubai Holding&apos;s community rules list Jumeirah Village Circle
               among its communities. The published rules say:
@@ -318,14 +297,9 @@ export default function JvcMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Apartment blocks
               </h2>
-            </div>
             <p>
               Most JVC blocks are mid-rise, with studios and one or two-bedroom
               flats in large numbers. The usual problem is not the height. It is
@@ -372,14 +346,9 @@ export default function JvcMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House moving in a JVC townhouse
               </h2>
-            </div>
             <p>
               Townhouses here usually have two or three floors and a covered
               carport. They look simple from outside, but the stairs are narrow
@@ -407,14 +376,9 @@ export default function JvcMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa relocation in Jumeirah Village Circle
               </h2>
-            </div>
             <p>
               The community also has older two-bedroom villas and larger family
               villas around the parks. They have their own gates and small
@@ -445,14 +409,9 @@ export default function JvcMoversPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <SofaIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Furniture movers in JVC
                 </h2>
-              </div>
               <p>
                 People in JVC move often, and a lot of furniture changes hands
                 between neighbours. If you have sold a sofa to someone in the
@@ -476,14 +435,9 @@ export default function JvcMoversPage() {
           </div>
 
           <div className="pt-8 border-t border-[#DFE1E4] max-w-3xl space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Office movers for small JVC businesses
               </h2>
-            </div>
             <p>
               Many people run a business from a JVC flat or from a small
               ground-floor unit. Salons, clinics, nurseries and online shops all
@@ -564,14 +518,9 @@ export default function JvcMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-6 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Saving money on a JVC move
                 </h2>
-              </div>
               <p>
                 The cheapest hour is the one you do not pay for. In JVC, time is
                 usually lost while waiting for a lift, looking for parking or
@@ -607,14 +556,9 @@ export default function JvcMoversPage() {
             </div>
 
             <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ClipboardIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Moving out of JVC
                 </h2>
-              </div>
               <p>Before you hand back the keys, close these points:</p>
               <ol className="space-y-3 pl-5 list-decimal marker:font-bold marker:text-[#191919]">
                 <li>
@@ -635,14 +579,9 @@ export default function JvcMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why choose NewDoor in JVC?
               </h2>
-            </div>
             <p>
               JVC movers often arrive with one plan for every address. We ask
               about the district, the building and the stairs, then choose the

@@ -8,16 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  CalendarIcon,
-  TruckIcon,
-  VillaIcon,
-  BoxIcon,
-  TagIcon,
-  ClipboardIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -197,14 +187,9 @@ export default function VillanovaMoversPage() {
       {/* Clusters table */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CompassIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Amaranta, La Rosa, La Violeta, La Quinta and La Tilia
             </h2>
-          </div>
           <p className="max-w-3xl">
             The community, sometimes written Villa Nova, was built by Dubai
             Properties in Dubailand. Each part has a different type of home, and
@@ -292,14 +277,9 @@ export default function VillanovaMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How to get your move-in permit
               </h2>
-            </div>
             <p>
               Villanova is on the list of communities run by Dubai Holding
               Community Management. Its published rules ask new residents to get
@@ -322,14 +302,9 @@ export default function VillanovaMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Where the truck stands
               </h2>
-            </div>
             <p>
               Commercial vehicles may stay for up to four hours while they
               deliver or provide a service. For a packed townhouse, that is
@@ -355,14 +330,9 @@ export default function VillanovaMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Townhouse movers in Villanova: a floor-by-floor order
               </h2>
-            </div>
             <p>
               Townhouse movers in Villanova work best from the top down. This is
               our usual order for a three-bedroom home:
@@ -490,14 +460,9 @@ export default function VillanovaMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BoxIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Packing and extra help
                 </h2>
-              </div>
               <p>
                 The basic service includes loading, transport and unloading. You
                 can add packing materials, full or partial packing, unpacking,
@@ -538,14 +503,9 @@ export default function VillanovaMoversPage() {
             </div>
 
             <div className="lg:col-span-7 order-1 lg:order-2 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   The cost of a move in Villanova
                 </h2>
-              </div>
               <p>
                 Villas start from AED 2,468 with three bedrooms, or AED 3,308
                 with five. Prices include 5% VAT. A townhouse is quoted by its
@@ -571,14 +531,9 @@ export default function VillanovaMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Keeping children and pets out of the way
               </h2>
-            </div>
             <p>
               Moving day is noisy, and doors stay open. Ask a friend or a
               neighbour to take small children for the morning. Tell the school
@@ -589,14 +544,9 @@ export default function VillanovaMoversPage() {
           </div>
 
           <div className="lg:col-span-7 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why families call NewDoor
               </h2>
-            </div>
             <p>
               There are several movers in Villanova, and many of them will give
               you a number in one minute on the phone. We ask a few more

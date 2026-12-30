@@ -8,18 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  ApartmentIcon,
-  VillaIcon,
-  CalendarIcon,
-  OfficeIcon,
-  BoxIcon,
-  TagIcon,
-  StorageIcon,
-  ClipboardIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -197,14 +185,9 @@ export default function DubaiSportsCityMoversPage() {
       {/* Two very different halves */}
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CompassIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Two very different halves
             </h2>
-          </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8">
@@ -239,14 +222,9 @@ export default function DubaiSportsCityMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ApartmentIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Apartment movers in Sports City
                 </h2>
-              </div>
               <p>
                 Each tower is managed on its own, so rules differ even between
                 two buildings that share a name. Apartment movers in Sports City
@@ -321,14 +299,9 @@ export default function DubaiSportsCityMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa movers in Victory Heights
               </h2>
-            </div>
             <p>
               Victory Heights has four main clusters: Oliva, Calida, Estella and
               Esmeralda. Homes are Mediterranean or Spanish in style, with four
@@ -370,14 +343,9 @@ export default function DubaiSportsCityMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-[#232323] border border-[#343434] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Match days and event traffic
               </h2>
-            </div>
             <p>
               The cricket stadium, the academies and the golf club bring
               visitors, mainly in the evening and at weekends in the cooler
@@ -394,14 +362,9 @@ export default function DubaiSportsCityMoversPage() {
           </div>
 
           <div className="bg-[#232323] border border-[#343434] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose-dark">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Office movers in Sports City
               </h2>
-            </div>
             <p>
               Small companies, clinics, gyms and training centres rent space
               here. Office movers in Sports City often work in the hours between
@@ -423,14 +386,9 @@ export default function DubaiSportsCityMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House shifting for shared flats
               </h2>
-            </div>
             <p>
               Friends who share an apartment rarely leave on the same day. House
               shifting for one room is a small job, but the building still sees
@@ -455,14 +413,9 @@ export default function DubaiSportsCityMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Starting prices in Dubai Sports City
               </h2>
-            </div>
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
                 <tr className="bg-[#191919] text-white">
@@ -530,14 +483,9 @@ export default function DubaiSportsCityMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <StorageIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Storage for athletes and everyone else
               </h2>
-            </div>
             <p>
               Seasonal things take up space: snowboards for trips abroad, winter
               clothes, a second bicycle, camping gear. If the new flat is
@@ -549,14 +497,9 @@ export default function DubaiSportsCityMoversPage() {
           </div>
 
           <div className="bg-white border-2 border-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What is included, and what is extra
               </h2>
-            </div>
             <p>
               <strong className="text-[#191919]">Usually included:</strong>{" "}
               crew, truck, blankets, straps, loading, transport, unloading and
@@ -579,14 +522,9 @@ export default function DubaiSportsCityMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-t border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why people pick NewDoor
               </h2>
-            </div>
             <p>
               We have been moving people since 2012 and have our own crew and
               trucks. The company is licensed and insured. You can call at night

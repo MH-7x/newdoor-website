@@ -8,18 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  ClipboardIcon,
-  CalendarIcon,
-  VillaIcon,
-  PianoIcon,
-  TruckIcon,
-  ApartmentIcon,
-  TagIcon,
-  StorageIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -189,14 +177,9 @@ export default function AlBarariMoversPage() {
       {/* The homes and their size */}
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CompassIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               The homes and their size
             </h2>
-          </div>
 
           <DataTable className="border-t-4 border-t-[#FFAD2B]">
             <thead>
@@ -270,14 +253,9 @@ export default function AlBarariMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The site visit: two hours well spent
               </h2>
-            </div>
             <p>
               A survey for a large villa is slower than for a flat. Our team
               leader walks through every room, the staff rooms, the garage, the
@@ -313,14 +291,9 @@ export default function AlBarariMoversPage() {
       {/* Dark Charcoal Band: Luxury villa movers in Al Barari: a two or three-day plan */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CalendarIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
               Luxury villa movers in Al Barari: a two or three-day plan
             </h2>
-          </div>
           <p className="max-w-3xl">
             Luxury villa movers in Al Barari should not try to do everything in
             one long shift. Tired people drop things.
@@ -371,14 +344,9 @@ export default function AlBarariMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Garden furniture movers in Al Barari
               </h2>
-            </div>
             <p>
               Here the garden is a room of its own, and sometimes the largest
               one. Garden furniture movers in Al Barari deal with teak tables,
@@ -419,14 +387,9 @@ export default function AlBarariMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <PianoIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Piano movers in Al Barari
               </h2>
-            </div>
             <p>
               Large homes often have a grand piano, and gardens bring humidity.
               Piano movers in Al Barari should keep the instrument out of the
@@ -447,14 +410,9 @@ export default function AlBarariMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa movers in Al Barari and the question of access
               </h2>
-            </div>
             <p>
               Al Barari is a private gated community off Sheikh Mohammed bin
               Zayed Road. The junctions around it can be slow, so we take that
@@ -485,14 +443,9 @@ export default function AlBarariMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-6 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ApartmentIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Apartments in Seventh Heaven, Ashjar and The Neighbourhood
                 </h2>
-              </div>
               <p>
                 An apartment here is still not an ordinary flat. Terraces are
                 deep, furniture is often large, and planting covers the
@@ -508,14 +461,9 @@ export default function AlBarariMoversPage() {
             </div>
 
             <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Villa prices
                 </h2>
-              </div>
               <p>
                 Our lists begin at AED 2,468 for a three-bedroom villa and AED
                 3,308 for one with five bedrooms. Prices include 5% VAT. Homes
@@ -533,14 +481,9 @@ export default function AlBarariMoversPage() {
 
           <div className="pt-10 border-t border-[#DFE1E4] grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Storage during renovation
                 </h2>
-              </div>
               <p>
                 Owners often renovate before they move in. Paint dust and humid
                 air are bad for wood, books and paintings. Our partner&apos;s
@@ -555,14 +498,9 @@ export default function AlBarariMoversPage() {
             </div>
 
             <div className="lg:col-span-7 bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Privacy and trust
                 </h2>
-              </div>
               <p>
                 You are letting a team into every room, so it is fair to ask who
                 they are. Ask us for the crew names before the day. The team

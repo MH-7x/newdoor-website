@@ -7,18 +7,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  TruckIcon,
-  CompassIcon,
-  BoxIcon,
-  TagIcon,
-  ShieldIcon,
-  CalendarIcon,
-  ClipboardIcon,
-  OfficeIcon,
-  StorageIcon,
-  CheckIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -194,14 +183,9 @@ export default function FujairahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why the route matters
               </h2>
-            </div>
             <p>
               On a flat city road, a load mostly stays where you put it. On a
               mountain highway it leans in every bend and presses forward on
@@ -269,14 +253,9 @@ export default function FujairahMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving to Fujairah: which area?
               </h2>
-            </div>
             <p>
               <strong className="text-[#191919]">Fujairah city.</strong> Flats
               near the corniche and the main streets need a lift check and a
@@ -315,14 +294,9 @@ export default function FujairahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Services our house movers offer
               </h2>
-            </div>
             <p>Three levels cover almost every move.</p>
           </div>
 
@@ -365,14 +339,9 @@ export default function FujairahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What does a moving company in Fujairah cost?
               </h2>
-            </div>
             <p>
               The distance is fixed, so the volume decides the price. A studio
               that fills a quarter of a truck and a villa that needs two trucks
@@ -428,14 +397,9 @@ export default function FujairahMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Move with friends or book a crew?
               </h2>
-            </div>
             <p>
               Some people hire a pickup and ask friends to help. For a few
               boxes, that is fine. For a full home on a mountain road, think
@@ -471,14 +435,9 @@ export default function FujairahMoversPage() {
       {/* A timetable for a Dubai to Fujairah move */}
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-              <CalendarIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               A timetable for a Dubai to Fujairah move
             </h2>
-          </div>
           <p>
             This is an example for a two-bedroom flat. Your day may differ.
           </p>
@@ -557,14 +516,9 @@ export default function FujairahMoversPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ClipboardIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   How to prepare for the movers
                 </h2>
-              </div>
               <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
                 <li>
                   Arrange the electricity and water. In Fujairah, this is
@@ -598,14 +552,9 @@ export default function FujairahMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 pt-6 border-t border-[#DFE1E4]">
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-3 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <OfficeIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                   Offices, shops and hotels
                 </h2>
-              </div>
               <p>
                 Fujairah has a busy port, hotels and many small businesses. We
                 can move office desks, files, display units and boxed stock.
@@ -617,14 +566,9 @@ export default function FujairahMoversPage() {
             </div>
 
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-3 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                   If the new home is not ready
                 </h2>
-              </div>
               <p>
                 We can hold your things at our partner&apos;s facility and drive
                 them over when you call. Prepare them as our{" "}

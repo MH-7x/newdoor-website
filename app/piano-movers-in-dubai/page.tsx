@@ -7,16 +7,6 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  PianoIcon,
-  TruckIcon,
-  ShieldIcon,
-  ApartmentIcon,
-  TagIcon,
-  ClipboardIcon,
-  StorageIcon,
-  CalendarIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -188,14 +178,9 @@ export default function PianoMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
           <div className="lg:col-span-7 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <PianoIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Who books a piano move
               </h2>
-            </div>
             <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>Families moving to a new villa or apartment</li>
               <li>Buyers and sellers of second-hand pianos</li>
@@ -222,14 +207,9 @@ export default function PianoMoversPage() {
       {/* How we move each type of piano */}
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-              <ShieldIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919]">
               How we move each type of piano
             </h2>
-          </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-3">
@@ -299,14 +279,9 @@ export default function PianoMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-6">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
                 Our piano moving services in Dubai
               </h2>
-            </div>
 
             <ol className="space-y-4 pl-5 list-decimal marker:font-bold marker:text-[#FFAD2B]">
               <li>
@@ -355,14 +330,9 @@ export default function PianoMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving a piano in Dubai&apos;s climate
               </h2>
-            </div>
             <p>
               Wood and felt react to changes in heat and humidity. Going from a
               cool room to a hot loading bay and into another cool room is a
@@ -387,14 +357,9 @@ export default function PianoMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Pianos in towers and villas
               </h2>
-            </div>
             <p>
               In a high-rise, the service lift decides the plan. Measure the
               lift door, the depth and the height, and ask the building for its
@@ -416,14 +381,9 @@ export default function PianoMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-6 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   How much does piano moving cost?
                 </h2>
-              </div>
               <p>
                 Every piano is quoted individually, because access changes the
                 work so much. Tell us:
@@ -447,14 +407,9 @@ export default function PianoMoversPage() {
 
             <div className="lg:col-span-6 space-y-6">
               <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-                <div className="flex items-center gap-3">
-                  <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                    <ClipboardIcon className="w-5 h-5" />
-                  </span>
-                  <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                     After the move
                   </h2>
-                </div>
                 <p>
                   Do not play it hard on the first evening. Let the piano settle
                   in the new room for about two weeks, then book a tuner. Moving
@@ -471,14 +426,9 @@ export default function PianoMoversPage() {
               </div>
 
               <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] border border-[#DFE1E4] p-6 sm:p-8 space-y-3 nd-prose">
-                <div className="flex items-center gap-3">
-                  <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                    <StorageIcon className="w-5 h-5" />
-                  </span>
-                  <h2 className="text-2xl font-bold text-[#191919]">
+            <h2 className="text-2xl font-bold text-[#191919]">
                     Need to store the piano?
                   </h2>
-                </div>
                 <p>
                   If the new home is not ready, choose climate-controlled space.
                   Our partner&apos;s{" "}

@@ -8,18 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  ClockIcon,
-  CalendarIcon,
-  ApartmentIcon,
-  TagIcon,
-  BoxIcon,
-  SofaIcon,
-  StorageIcon,
-  ShieldIcon,
-  CheckIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -198,14 +187,9 @@ export default function MajanMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 lg:p-10 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Majan in short
               </h2>
-            </div>
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-1 text-[#5F6367] leading-relaxed">
               <p>
                 Majan is part of Dubailand, just off Sheikh Mohammed bin Zayed
@@ -246,14 +230,9 @@ export default function MajanMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClockIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Take the early lift
               </h2>
-            </div>
             <p>
               The best advice for Majan is to start in the morning. By late
               morning the service lift is busy with deliveries, maintenance
@@ -293,14 +272,9 @@ export default function MajanMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Permission to move
               </h2>
-            </div>
             <p>
               Dubai Holding Community Management names Majan on its community
               list. Its general rules require a permit before you move in, ask
@@ -322,14 +296,9 @@ export default function MajanMoversPage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#232323] border border-[#2E2E2E] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Apartment movers in Majan: what you get
               </h2>
-            </div>
             <p>
               Apartment movers in Majan can take on the full job or only the
               heavy half.
@@ -379,14 +348,9 @@ export default function MajanMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-6 space-y-4 text-[#5F6367] nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Cheap movers in Majan without bad surprises
               </h2>
-            </div>
             <p>
               When people compare cheap movers in Majan, the gap between two
               quotes is often hidden in small words. One includes packing tape
@@ -469,14 +433,9 @@ export default function MajanMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Packing by yourself? Do it like this
               </h2>
-            </div>
             <p>
               You can save a good part of the cost with a few evenings of work.
             </p>
@@ -521,14 +480,9 @@ export default function MajanMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <SofaIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Furniture movers in Majan for one or two pieces
                 </h2>
-              </div>
               <p>
                 If you have found a dining set in Liwan or sold a fridge to
                 someone in Mirdif, you do not need a full move. Furniture movers
@@ -542,14 +496,9 @@ export default function MajanMoversPage() {
             </div>
 
             <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   House shifting in Majan with a gap between leases
                 </h2>
-              </div>
               <p>
                 Sometimes the old flat must be empty on the 30th and the new one
                 opens on the 5th. House shifting in Majan can include a stop at
@@ -565,14 +514,9 @@ export default function MajanMoversPage() {
           </div>
 
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 About the team
               </h2>
-            </div>
             <p>
               NewDoor started in 2012 and is based in Al Quoz. We have our own
               workers and trucks, a trade licence and insurance. Movers in Majan

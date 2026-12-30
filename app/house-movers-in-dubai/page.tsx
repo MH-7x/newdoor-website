@@ -10,15 +10,7 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { buildPageMetadata } from "@/lib/site";
-import {
-  VillaIcon,
-  CheckIcon,
-  BoxIcon,
-  SofaIcon,
-  TagIcon,
-  CalendarIcon,
-  ShieldIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 
 export const metadata = buildPageMetadata({
   title: "House Movers and Packers in Dubai | Full Home Moves",
@@ -182,14 +174,9 @@ export default function HouseMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-6 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Who this service is for
               </h2>
-            </div>
             <p>
               House moving is for complete households: furniture, kitchen,
               clothes, toys, appliances and everything in the cupboards. It
@@ -361,14 +348,9 @@ export default function HouseMoversPage() {
       {/* How we pack each part of the house */}
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <BoxIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               How we pack each part of the house
             </h2>
-          </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             <div className="lg:col-span-7 space-y-5">
@@ -478,14 +460,9 @@ export default function HouseMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Heavy furniture and appliances
               </h2>
-            </div>
             <p>
               A normal home has five or six pieces that need real care. These
               are the usual ones.
@@ -535,14 +512,9 @@ export default function HouseMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
             <div className="lg:col-span-6 space-y-5 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   House shifting costs in Dubai
                 </h2>
-              </div>
               <DataTable className="border-t-4 border-t-[#FFAD2B]">
                 <thead>
                   <tr className="bg-[#191919] text-white">
@@ -619,14 +591,9 @@ export default function HouseMoversPage() {
             </div>
 
             <div className="lg:col-span-6 space-y-5 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <CalendarIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Keeping a household running during the move
                 </h2>
-              </div>
               <p>
                 A home relocation affects everyone in the house, so plan for
                 people as well as boxes.
@@ -665,14 +632,9 @@ export default function HouseMoversPage() {
 
           {/* Quality checks before we leave */}
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Quality checks before we leave
               </h2>
-            </div>
             <p>
               The team leader checks four things with you: the number of boxes,
               the condition of the large furniture, the fittings bags, and the

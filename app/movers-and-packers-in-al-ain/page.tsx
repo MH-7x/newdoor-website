@@ -8,17 +8,6 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  BoxIcon,
-  TruckIcon,
-  VillaIcon,
-  ClipboardIcon,
-  TagIcon,
-  CalendarIcon,
-  StorageIcon,
-  ShieldIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -207,14 +196,9 @@ export default function AlAinMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why people move to and from Al Ain
               </h2>
-            </div>
             <p>
               Families come for space, schools, the university and government
               jobs. Others leave for work in Dubai or Abu Dhabi. Many own or
@@ -239,14 +223,9 @@ export default function AlAinMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <BoxIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Packers and movers in Al Ain: what we do
               </h2>
-            </div>
             <p>You can ask for the complete service or choose parts of it.</p>
             <ol className="space-y-3 pl-5 list-decimal marker:font-bold marker:text-[#191919]">
               <li>
@@ -290,14 +269,9 @@ export default function AlAinMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white">
                 Loading for a long drive
               </h2>
-            </div>
             <p>
               A load that is good enough for ten minutes in the city can fall
               apart on the highway. For Al Ain we do several things differently.
@@ -352,14 +326,9 @@ export default function AlAinMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <VillaIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   House movers and packers in Al Ain
                 </h2>
-              </div>
               <p>
                 Neighbourhoods here have their own character, and it affects the
                 job. Property portals list flats as well as villas in areas such
@@ -405,14 +374,9 @@ export default function AlAinMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Papers to arrange before you move
               </h2>
-            </div>
             <p>
               Al Ain is part of the emirate of Abu Dhabi, so the system is not
               the same as in Dubai.
@@ -454,14 +418,9 @@ export default function AlAinMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-7 space-y-5 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   How much does it cost to move to Al Ain?
                 </h2>
-              </div>
               <p>
                 We do not publish one price for Al Ain, because the distance and
                 the volume change it so much. For orientation, our Dubai moves
@@ -560,14 +519,9 @@ export default function AlAinMoversPage() {
             </div>
 
             <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <CalendarIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Tips for a calmer move
                 </h2>
-              </div>
               <p>
                 <strong className="text-[#191919]">Four weeks before.</strong>{" "}
                 Walk through the villa and decide what is worth the trip. Old
@@ -599,14 +553,9 @@ export default function AlAinMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-4 border-t border-[#DFE1E4]">
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-7 space-y-3 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <StorageIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
                   If there is a gap between homes
                 </h2>
-              </div>
               <p>
                 A villa may need painting or repairs before you can move in. We
                 can keep your belongings with our storage partner and deliver
@@ -621,14 +570,9 @@ export default function AlAinMoversPage() {
             </div>
 
             <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-7 space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <CalendarIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
                   Moving in the summer months
                 </h2>
-              </div>
               <p>
                 Al Ain is dry and very hot in summer, and many family moves
                 happen exactly then, during the school holidays. Plan around the
@@ -655,14 +599,9 @@ export default function AlAinMoversPage() {
             </div>
 
             <div className="bg-[#191919] text-[#D0D3D6] border-t-4 border-[#FFAD2B] p-6 sm:p-7 space-y-3">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-xl sm:text-2xl font-bold text-white">
+            <h2 className="text-xl sm:text-2xl font-bold text-white">
                   Why NewDoor for a long-distance move
                 </h2>
-              </div>
               <p>
                 You will deal with one company from the first box to the last.
                 NewDoor has worked since 2012 from Al Quoz in Dubai, with its

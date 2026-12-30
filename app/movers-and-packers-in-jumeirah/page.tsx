@@ -7,17 +7,6 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  CompassIcon,
-  VillaIcon,
-  WrenchIcon,
-  ShieldIcon,
-  SofaIcon,
-  PianoIcon,
-  TruckIcon,
-  TagIcon,
-  CalendarIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -189,14 +178,9 @@ export default function JumeirahMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 lg:p-10 space-y-5 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What changes when there is no community office
               </h2>
-            </div>
             <p>
               In a gated community, you ask for a permit. On an open street in
               Jumeirah, nobody gives you one, and that brings other tasks.
@@ -241,14 +225,9 @@ export default function JumeirahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-6">
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-7 space-y-4 text-[#5F6367] nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
                 Villa movers in Jumeirah 1
               </h2>
-            </div>
             <p>
               Jumeirah 1 is the end closest to the old city, with La Mer and
               Pearl Jumeira on its coast. Villas are mixed with clinics, salons
@@ -264,14 +243,9 @@ export default function JumeirahMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-7 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
                 Villa movers in Jumeirah 2
               </h2>
-            </div>
             <p>
               This is mainly an area of independent villas. Three-bedroom homes
               start at about 1,800 square feet, while five-bedroom houses often
@@ -283,14 +257,9 @@ export default function JumeirahMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-7 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <VillaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#191919]">
                 Villa movers in Jumeirah 3
               </h2>
-            </div>
             <p>
               Large family homes stand between Al Wasl Road and Jumeirah Beach
               Road, and some have more than ten bedrooms. Villa movers in
@@ -315,14 +284,9 @@ export default function JumeirahMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <WrenchIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Older villas: measure twice
               </h2>
-            </div>
             <p>
               Many houses have been extended over the years. A room that was
               once a terrace may have a narrow door. A staircase may have been
@@ -347,14 +311,9 @@ export default function JumeirahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-7 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Beachfront villa movers in Jumeirah
               </h2>
-            </div>
             <p>
               Sea air is kind to people and hard on furniture. Beachfront villa
               movers in Jumeirah see the same things often: rusted bolts on
@@ -400,14 +359,9 @@ export default function JumeirahMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <SofaIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Luxury villa movers in Jumeirah: art, carpets and pianos
               </h2>
-            </div>
             <p>
               Homes here often hold things with a history. Luxury villa movers
               in Jumeirah should handle a hand-knotted carpet or a family
@@ -431,14 +385,9 @@ export default function JumeirahMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-[#232323] border border-[#2E2E2E] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose-dark self-start">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <PianoIcon className="w-5 h-5" />
-              </span>
-              <h3 className="text-xl sm:text-2xl font-bold text-white">
+            <h3 className="text-xl sm:text-2xl font-bold text-white">
                 Piano movers in Jumeirah
               </h3>
-            </div>
             <p>
               A piano in a villa usually stands in a hall with a step at the
               door. Piano movers in Jumeirah need a board, straps, a ramp and
@@ -455,14 +404,9 @@ export default function JumeirahMoversPage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 text-[#5F6367]">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Trucks and roads near the coast
               </h2>
-            </div>
             <p>
               Al Wasl Road and Jumeirah Beach Road carry most of the traffic.
               Streets between them are quiet, but cars park on both sides, and a
@@ -478,14 +422,9 @@ export default function JumeirahMoversPage() {
           </div>
 
           <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Prices for villas in Jumeirah
               </h2>
-            </div>
             <p>
               Moving a villa with three bedrooms costs from AED 2,468. For five,
               the lowest price is AED 3,308. Prices include 5% VAT. Flats start
@@ -516,14 +455,9 @@ export default function JumeirahMoversPage() {
       {/* A plan for a large family home */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-[#5F6367] nd-prose">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <CalendarIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               A plan for a large family home
             </h2>
-          </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div className="bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-5">
@@ -567,14 +501,9 @@ export default function JumeirahMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ShieldIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why ask NewDoor?
               </h2>
-            </div>
             <p>
               We are based in Al Quoz, a short drive inland. The company has
               worked in Dubai since 2012, with its own crew and trucks, a trade

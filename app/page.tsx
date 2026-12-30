@@ -2,7 +2,6 @@ import Image from "next/image";
 import Link from "next/link";
 import heroImg from "@/public/images/movers-packers-dubai-apartment-loading.webp";
 import truckImg from "@/public/images/newdoor-moving-truck-dubai.webp";
-import officeImg from "@/public/images/office-desks-packed-for-move-dubai.webp";
 import packingImg from "@/public/images/packing-materials-boxes-bubble-wrap.webp";
 import hallwayImg from "@/public/images/movers-carrying-boxes-dubai-hallway.webp";
 import siteVisitImg from "@/public/images/mover-site-visit-checklist.webp";
@@ -10,27 +9,16 @@ import storageImg from "@/public/images/storage-wrapped-furniture-dubai.webp";
 import { ContentImage } from "@/components/ContentImage";
 import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
+import { HomeServicesGrid } from "@/components/HomeServicesGrid";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import {
   PhoneIcon,
   WhatsAppIcon,
   CheckIcon,
-  BrandTruckIcon,
   BrandBoxIcon,
-  BrandVillaIcon,
-  BrandApartmentIcon,
-  BrandOfficeIcon,
   BrandSofaIcon,
-  BrandPianoIcon,
-  BrandSafeIcon,
-  BrandStorageIcon,
-  BrandTagIcon,
-  BrandCalendarIcon,
   BrandToolsIcon,
-  BrandCompassIcon,
-  BrandClipboardIcon,
-  BrandShieldIcon,
   BrandKeyIcon,
   BrandCrateIcon,
 } from "@/components/Icons";
@@ -300,14 +288,9 @@ export default function HomePage() {
             </div>
 
             <div className="lg:col-span-6 space-y-4 nd-prose">
-              <div className="flex items-center gap-3.5">
-                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BrandTruckIcon className="w-7 h-7" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
                   A Dubai moving company working since 2012
                 </h2>
-              </div>
               <p>
                 We started in 2012 and work from Al Quoz. You can read more{" "}
                 <Link href="/about-us">about our company</Link>. Our team has
@@ -345,179 +328,13 @@ export default function HomePage() {
       {/* Section: Moving services we offer */}
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-          <div className="max-w-3xl flex items-center gap-3.5">
-            <span className="w-12 h-12 bg-white border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <BrandBoxIcon className="w-7 h-7" />
-            </span>
+          <div className="max-w-3xl">
             <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
               Moving services we offer
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <div className="lg:col-span-8">
-              <DataTable>
-                <thead>
-                  <tr className="bg-[#191919] text-white">
-                    <th scope="col" className="px-4 py-3.5 font-semibold w-1/3">
-                      Service
-                    </th>
-                    <th scope="col" className="px-4 py-3.5 font-semibold">
-                      Choose it when
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#DFE1E4] nd-prose">
-                  <tr>
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandVillaIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>Villa moving</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      You have several floors, garden furniture or a gated
-                      community to deal with.{" "}
-                      <Link href="/villa-movers-in-dubai">See villa moving</Link>
-                    </td>
-                  </tr>
-                  <tr className="bg-[#FAFAFA]">
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandApartmentIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>Apartment moving</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      Your move depends on a service lift, a loading bay and
-                      building approval.{" "}
-                      <Link href="/apartment-movers-in-dubai">
-                        See apartment moving
-                      </Link>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandKeyIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>House moving</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      You want one team to plan and move a full family
-                      household.{" "}
-                      <Link href="/house-movers-in-dubai">See house moving</Link>
-                    </td>
-                  </tr>
-                  <tr className="bg-[#FAFAFA]">
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandTruckIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>Local moving</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      Both addresses are in Dubai and you want the job done
-                      quickly.{" "}
-                      <Link href="/local-movers-in-dubai">See local moving</Link>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandOfficeIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>Office moving</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      You need desks, files and IT equipment moved with little
-                      lost working time.{" "}
-                      <Link href="/office-movers-in-dubai">
-                        See office moving
-                      </Link>
-                    </td>
-                  </tr>
-                  <tr className="bg-[#FAFAFA]">
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandSofaIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>Furniture moving</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      You are moving a few large pieces, not a whole home.{" "}
-                      <Link href="/furniture-movers-in-dubai">
-                        See furniture moving
-                      </Link>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandPianoIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>Piano moving</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      You own an upright, baby grand or grand piano.{" "}
-                      <Link href="/piano-movers-in-dubai">See piano moving</Link>
-                    </td>
-                  </tr>
-                  <tr className="bg-[#FAFAFA]">
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandSafeIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>Safe and locker moving</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      You have a steel safe that normal lifting cannot handle.{" "}
-                      <Link href="/safe-movers-in-dubai">
-                        See safe and locker moving
-                      </Link>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="px-4 py-3.5 font-semibold text-[#191919] align-top">
-                      <span className="inline-flex items-center gap-2.5">
-                        <BrandStorageIcon className="w-6 h-6 text-[#191919] shrink-0" />
-                        <span>Furniture storage</span>
-                      </span>
-                    </td>
-                    <td className="px-4 py-3.5">
-                      Your new home is not ready yet, or you need space for a
-                      while.{" "}
-                      <Link href="/furniture-storage-in-dubai">
-                        See furniture storage
-                      </Link>
-                    </td>
-                  </tr>
-                </tbody>
-              </DataTable>
-            </div>
-
-            {/* Half-photo, half-text card inspired by design one.png */}
-            <div className="lg:col-span-4 bg-white border border-[#DFE1E4] flex flex-col">
-              <ContentImage
-                src={officeImg}
-                alt="Dismantled office desks and labelled crates stacked beside a glass wall in a Dubai office"
-                ratio="4:3"
-                sizes="(max-width: 1024px) 100vw, 33vw"
-              />
-              <div className="p-6 space-y-4 nd-prose">
-                <p>
-                  If you are not sure which one fits, start with your home size.
-                  Our house movers, villa movers and local movers pack and move
-                  full homes, while our office movers plan around your working
-                  hours. The full household services cover packing, furniture
-                  and transport together. The furniture, piano and safe services
-                  are for people who only need help with certain items. The{" "}
-                  <Link href="/services">services page</Link> shows all ten side
-                  by side.
-                </p>
-              </div>
-            </div>
-          </div>
+          <HomeServicesGrid variant="icons" />
         </div>
       </section>
 
@@ -526,14 +343,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
             <div className="lg:col-span-7 space-y-5">
-              <div className="flex items-center gap-3.5">
-                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BrandBoxIcon className="w-7 h-7" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
                   What is included in a move
                 </h2>
-              </div>
               <p>
                 A full move covers these jobs. Tell us which ones you need, and
                 the quote will list them.
@@ -637,14 +449,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3.5">
-                <span className="w-12 h-12 bg-[#242424] border border-[#333333] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
-                  <BrandClipboardIcon className="w-7 h-7" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-tight">
                   How a move works
                 </h2>
-              </div>
               <ol className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
                 <li className="bg-[#242424] border border-[#333333] p-5 space-y-2">
                   <span className="inline-flex items-center justify-center w-9 h-9 bg-[#FFAD2B] text-[#191919] font-bold text-sm tabular-nums">
@@ -733,14 +540,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-7 space-y-5 nd-prose">
-              <div className="flex items-center gap-3.5">
-                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BrandTagIcon className="w-7 h-7" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
                   How much do movers and packers cost in Dubai?
                 </h2>
-              </div>
               <p>
                 Our moves start from AED 683 for a studio. The final price
                 depends mainly on how much you own, how easy the access is, and
@@ -924,14 +726,9 @@ export default function HomePage() {
       <section className="py-12 md:py-16 lg:py-20 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] border-t-4 border-t-[#191919] p-6 sm:p-8 space-y-4 nd-prose">
-            <div className="flex items-center gap-3.5">
-              <span className="w-12 h-12 bg-[#191919] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
-                <BrandCalendarIcon className="w-7 h-7" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 Moving hours and truck rules in Dubai
               </h2>
-            </div>
             <p>
               Since 1 October 2026, trucks have been restricted on some Dubai
               roads.{" "}
@@ -957,14 +754,9 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-7 space-y-5">
-            <div className="flex items-center gap-3.5">
-              <span className="w-12 h-12 bg-white border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BrandToolsIcon className="w-7 h-7" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 Furniture that needs extra planning
               </h2>
-            </div>
             <p>
               Some pieces cause most of the trouble on moving day. Knowing about
               them early saves time.
@@ -1036,14 +828,9 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-6 space-y-4">
-              <div className="flex items-center gap-3.5">
-                <span className="w-12 h-12 bg-[#F2F2F2] border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BrandStorageIcon className="w-7 h-7" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
+            <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-[#191919] leading-tight">
                   Need storage between two homes?
                 </h2>
-              </div>
               <p>
                 If your lease ends before the new keys arrive, we can collect
                 your furniture and place it in a partner storage facility. The
@@ -1068,14 +855,9 @@ export default function HomePage() {
       {/* Section: Areas we cover — Dark Directory Band */}
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 nd-prose-dark">
-          <div className="flex items-center gap-3.5">
-            <span className="w-12 h-12 bg-[#242424] border border-[#333333] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
-              <BrandCompassIcon className="w-7 h-7" />
-            </span>
             <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold text-white leading-tight">
               Areas we cover
             </h2>
-          </div>
           <p className="max-w-3xl">
             Most of our work is in Dubai. We have guides for{" "}
             <Link href="/movers-and-packers-in-palm-jumeirah">
@@ -1184,14 +966,9 @@ export default function HomePage() {
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12">
           <div className="lg:col-span-6 space-y-4">
-            <div className="flex items-center gap-3.5">
-              <span className="w-12 h-12 bg-[#191919] border-b-2 border-b-[#FFAD2B] text-white flex items-center justify-center shrink-0">
-                <BrandShieldIcon className="w-7 h-7" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 How to choose movers and packers in Dubai
               </h2>
-            </div>
             <p>
               Compare at least two or three companies, and ask each one the same
               questions:
@@ -1226,14 +1003,9 @@ export default function HomePage() {
           </div>
 
           <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3.5">
-              <span className="w-12 h-12 bg-white border border-[#DFE1E4] border-b-2 border-b-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <BrandClipboardIcon className="w-7 h-7" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 A simple plan for the last two weeks
               </h2>
-            </div>
             <ul className="space-y-3.5">
               <li className="border-l-4 border-[#FFAD2B] pl-4">
                 <strong className="text-[#191919]">Two weeks before:</strong>{" "}

@@ -10,16 +10,7 @@ import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
 import { buildPageMetadata } from "@/lib/site";
-import {
-  ApartmentIcon,
-  ClipboardIcon,
-  CheckIcon,
-  WrenchIcon,
-  BoxIcon,
-  TagIcon,
-  CompassIcon,
-  ShieldIcon,
-} from "@/components/Icons";
+import { CheckIcon } from "@/components/Icons";
 
 export const metadata = buildPageMetadata({
   title: "Apartment Movers in Dubai | Lift, Permit & Packing Help",
@@ -209,14 +200,9 @@ export default function ApartmentMoversPage() {
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Which flats and moves we handle
               </h2>
-            </div>
             <ul className="space-y-2.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>Studios and one-bedroom flats, often finished in a day</li>
               <li>Two and three-bedroom family apartments</li>
@@ -249,14 +235,9 @@ export default function ApartmentMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <div className="space-y-3 max-w-3xl">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What to ask your building before you book
               </h2>
-            </div>
             <p>
               Most managed towers have a moving procedure. Ask security or the
               management office these questions, and send us the answers.
@@ -455,14 +436,9 @@ export default function ApartmentMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <WrenchIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Will your furniture fit?
                 </h2>
-              </div>
               <p>
                 Measure before you pay anyone. You need four numbers: the lift
                 door, the lift depth, the flat&apos;s front door, and the
@@ -524,14 +500,9 @@ export default function ApartmentMoversPage() {
             </div>
 
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <BoxIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   How we pack an apartment
                 </h2>
-              </div>
               <p>
                 Flats have little spare space, so boxes fill the floor quickly.
                 We pack one room at a time and build one stack per room, against
@@ -558,14 +529,9 @@ export default function ApartmentMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <div className="lg:col-span-5 space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <TagIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How much do apartment movers cost in Dubai?
               </h2>
-            </div>
 
             <DataTable className="border-t-4 border-t-[#FFAD2B]">
               <thead>
@@ -639,14 +605,9 @@ export default function ApartmentMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-5 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <CompassIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Areas where we move apartments
               </h2>
-            </div>
             <p>
               We move flats across Dubai. These areas have their own guides,
               because their buildings work differently:
@@ -817,14 +778,9 @@ export default function ApartmentMoversPage() {
       {/* Why choose NewDoor */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
-          <div className="flex items-center gap-3">
-            <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-              <ShieldIcon className="w-5 h-5" />
-            </span>
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Why choose NewDoor as your apartment moving company?
             </h2>
-          </div>
           <p>
             We ask about the lift before we talk about the price. That one habit
             prevents many moving-day delays.

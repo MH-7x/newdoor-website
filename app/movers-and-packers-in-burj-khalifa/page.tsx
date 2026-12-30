@@ -7,17 +7,6 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
-import {
-  ApartmentIcon,
-  BoxIcon,
-  CalendarIcon,
-  ClipboardIcon,
-  OfficeIcon,
-  PianoIcon,
-  ShieldIcon,
-  TagIcon,
-  TruckIcon,
-} from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -198,14 +187,9 @@ export default function BurjKhalifaMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
           <div className="lg:col-span-7 bg-white border-t-4 border-t-[#FFAD2B] border-x border-b border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <CalendarIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Start with the building, not the boxes
               </h2>
-            </div>
             <p>
               The tower sets the terms. Before you agree a date with anyone, ask
               the residential management team these questions:
@@ -248,14 +232,9 @@ export default function BurjKhalifaMoversPage() {
           </div>
 
           <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <TruckIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Truck access in Downtown Dubai
               </h2>
-            </div>
             <p>
               Downtown streets are busy with visitors, taxis and events. Roads
               around the fountain and the boulevard can close at short notice.
@@ -281,14 +260,9 @@ export default function BurjKhalifaMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="max-w-3xl space-y-3">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ApartmentIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Making the most of a lift slot
               </h2>
-            </div>
             <p>
               In a very tall tower, one round trip takes time, and the lift may
               be shared. The number of trips decides the length of your move.
@@ -332,14 +306,9 @@ export default function BurjKhalifaMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <BoxIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Packing for a long lift ride and a high floor
                 </h2>
-              </div>
               <p>
                 High floors have large windows, strong sun and dry, cooled air.
                 Furniture that has spent years beside the glass can be more
@@ -401,14 +370,9 @@ export default function BurjKhalifaMoversPage() {
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-y border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 lg:p-10 space-y-4 nd-prose">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                <OfficeIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Relocation services in Burj Khalifa and nearby towers
               </h2>
-            </div>
             <p>
               <strong className="text-[#191919]">Full-service move.</strong> We
               pack, dismantle, move, rebuild and unpack. It suits owners who
@@ -473,14 +437,9 @@ export default function BurjKhalifaMoversPage() {
             </div>
 
             <div className="bg-white border-t-4 border-t-[#191919] border-x border-b border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <PianoIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Pianos, safes and very heavy items
                 </h2>
-              </div>
               <p>
                 There is always a limit to what a lift may carry. The weight of
                 the people and the trolley counts too. Tell us about any piece
@@ -504,14 +463,9 @@ export default function BurjKhalifaMoversPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
             <div className="lg:col-span-6 space-y-4 nd-prose">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                  <TagIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   What it costs
                 </h2>
-              </div>
               <p>
                 Our starting prices for Dubai apartments are AED 683 for a
                 studio, AED 998 for one bedroom, AED 1,418 for two and AED 2,048
@@ -543,14 +497,9 @@ export default function BurjKhalifaMoversPage() {
             </div>
 
             <div className="lg:col-span-6 bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
-              <div className="flex items-center gap-3">
-                <span className="w-10 h-10 bg-[#191919] text-[#FFAD2B] flex items-center justify-center shrink-0">
-                  <ShieldIcon className="w-5 h-5" />
-                </span>
-                <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
+            <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   What to expect from professional movers
                 </h2>
-              </div>
               <p>
                 Professional movers in Burj Khalifa should behave like guests in
                 the building. They arrive with the right papers, use the right
@@ -573,14 +522,9 @@ export default function BurjKhalifaMoversPage() {
           </div>
 
           <div className="bg-[#191919] text-[#D0D3D6] p-6 sm:p-8 max-w-4xl space-y-4">
-            <div className="flex items-center gap-3">
-              <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <ClipboardIcon className="w-5 h-5" />
-              </span>
-              <h2 className="text-2xl sm:text-3xl font-bold text-white">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 A safe and secure move: what you can do
               </h2>
-            </div>
             <ol className="space-y-2.5 pl-5 list-decimal marker:font-bold marker:text-[#FFAD2B]">
               <li>
                 Carry jewellery, watches, cash, passports and laptops yourself.
