@@ -6,6 +6,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -456,6 +457,11 @@ export default function BusinessBayMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback from Business Bay towers and offices"
+        description="Notes from residents and business teams on after-hours moves, service lifts and numbered IT crating."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

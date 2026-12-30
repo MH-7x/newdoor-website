@@ -7,6 +7,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -539,6 +540,11 @@ export default function TilalAlGhafMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback from new-home villa and townhouse moves"
+        description="Homeowners share how floor protection, careful glass handling and clean packing protected newly handed-over rooms."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

@@ -7,6 +7,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -598,6 +599,11 @@ export default function RasAlKhaimahMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback from coastal villa and long-distance moves"
+        description="Notes from customers who booked NewDoor for well-packed, carefully timed moves across Dubai and the northern emirates."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -606,6 +607,11 @@ export default function AlFurjanMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Customer notes from Al Furjan villas and flats"
+        description="Feedback on site visits, transparent pricing and rebuilding wardrobes and beds before the first evening."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

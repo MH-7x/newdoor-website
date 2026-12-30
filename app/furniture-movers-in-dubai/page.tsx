@@ -9,6 +9,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -891,6 +892,11 @@ export default function FurnitureMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Notes on furniture dismantling, wrapping and reassembly"
+        description="Customers highlight how wardrobes, beds, glass tables and sofas arrived intact and went back together cleanly."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

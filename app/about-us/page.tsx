@@ -4,6 +4,7 @@ import truckImg from "@/public/images/newdoor-moving-truck-dubai.webp";
 import { PageBanner } from "@/components/PageHero";
 import { ContentImage } from "@/components/ContentImage";
 import { CtaBand } from "@/components/CtaBand";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { JsonLd } from "@/components/JsonLd";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -246,6 +247,11 @@ export default function AboutUsPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What working with the NewDoor crew feels like"
+        description="Straightforward comments from families and office managers who have relied on our Al Quoz team for planned moves across Dubai."
+      />
 
       <CtaBand heading="Talk to us about your move" variant="closing-overlap">
         <p>

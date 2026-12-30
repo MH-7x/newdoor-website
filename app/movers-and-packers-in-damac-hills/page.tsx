@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -685,6 +686,11 @@ export default function DamacHillsMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What Damac Hills villa and townhouse movers say"
+        description="Notes from families on organised labelling, stair protection and finishing large moves without wall marks."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

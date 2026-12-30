@@ -12,6 +12,7 @@ import { FaqItem } from "@/components/FaqItem";
 import { HomeServicesGrid } from "@/components/HomeServicesGrid";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import {
   PhoneIcon,
   WhatsAppIcon,
@@ -1107,6 +1108,11 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What Dubai families and offices say after moving day"
+        description="Notes from recent villa, apartment and office moves across Dubai, covering packing care, arrival times and how our crew handled lifts and stairs."
+      />
 
       {/* Closing Quote Section (design 2.png orange panel + white form card) */}
       <QuoteSection heading="Get a free moving quote" idPrefix="home-quote">

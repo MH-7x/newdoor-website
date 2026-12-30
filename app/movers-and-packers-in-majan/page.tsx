@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -596,6 +597,11 @@ export default function MajanMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What Majan apartment tenants say after moving"
+        description="Residents note how padded lift protection, early starts and neatly stacked boxes saved hours on moving day."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

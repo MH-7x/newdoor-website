@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -722,6 +723,11 @@ export default function MiraMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback from Mira townhouse moves"
+        description="Residents share how our crew protected narrow landings, handled king beds safely and kept moving day tidy."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

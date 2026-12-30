@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -682,6 +683,11 @@ export default function JvcMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What JVC residents say about moving with NewDoor"
+        description="Feedback from apartment and townhouse moves on tight lift windows, carport loading and careful kitchen packing."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

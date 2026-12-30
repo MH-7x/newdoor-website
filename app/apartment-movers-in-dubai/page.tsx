@@ -9,6 +9,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 import { CheckIcon } from "@/components/Icons";
 
@@ -876,6 +877,11 @@ export default function ApartmentMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Notes from high-rise and mid-rise apartment moves"
+        description="Residents describe how our team worked inside strict service-lift slots, protected corridors and wrapped glassware without rush."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

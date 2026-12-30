@@ -7,6 +7,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -668,6 +669,11 @@ export default function AlGhadeerMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Customer notes on border and inter-emirate moves"
+        description="Feedback from households that valued organised packing, one dedicated crew and dependable arrival times."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

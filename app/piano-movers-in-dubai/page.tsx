@@ -7,6 +7,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -500,6 +501,11 @@ export default function PianoMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Careful handling for heavy and delicate instruments"
+        description="Feedback from homeowners who trusted our crew with upright pianos, fragile glass tops and high-value furniture."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

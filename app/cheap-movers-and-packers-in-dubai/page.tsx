@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -580,6 +581,11 @@ export default function CheapMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Clear quotes with no moving-day surprises"
+        description="Read how written quotes, honest truck sizing and VAT-inclusive pricing held up from booking to final handover."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

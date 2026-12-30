@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -493,6 +494,11 @@ export default function SafeMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback on heavy lifting and tight-access moves"
+        description="How customers found our planning, floor protection and steady crews when moving bulky, heavy items through homes and towers."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

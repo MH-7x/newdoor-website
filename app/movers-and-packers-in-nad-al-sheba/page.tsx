@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -620,6 +621,11 @@ export default function NadAlShebaMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What Nad Al Sheba families say after moving"
+        description="Notes from multi-bedroom villa moves on transparent VAT-inclusive invoices, appliance care and timely completion."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

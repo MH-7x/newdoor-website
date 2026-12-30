@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -568,6 +569,11 @@ export default function LaMerMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Customer notes from coastal townhouse and villa moves"
+        description="Homeowners highlight thorough furniture wrapping, polite crews and tidy setups from start to finish."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

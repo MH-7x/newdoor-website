@@ -9,6 +9,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 import { CheckIcon } from "@/components/Icons";
 
@@ -698,6 +699,11 @@ export default function HouseMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What families say about full household relocations"
+        description="Feedback from households that handed over packing, dismantling and rebuilding from the first room to the last bed."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

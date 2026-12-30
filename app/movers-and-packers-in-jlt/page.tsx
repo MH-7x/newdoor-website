@@ -7,6 +7,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -503,6 +504,11 @@ export default function JltMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Reviews from JLT apartment and office moves"
+        description="Tenants and office managers note how punctual starts and padded trolleys kept tower moves inside booked slots."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

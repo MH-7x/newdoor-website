@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -605,6 +606,11 @@ export default function DubaiSportsCityMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback from Dubai Sports City flats and Victory Heights"
+        description="Residents share how both tight apartment lift slots and family villa moves finished cleanly and on time."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

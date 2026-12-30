@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -891,6 +892,11 @@ export default function OfficeMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback from evening and weekend office moves"
+        description="How teams experienced workstation crating, labelled monitors and returning to working desks on Monday morning."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

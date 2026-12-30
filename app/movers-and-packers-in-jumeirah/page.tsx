@@ -7,6 +7,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -565,6 +566,11 @@ export default function JumeirahMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What Jumeirah villa homeowners say about NewDoor"
+        description="Feedback on careful handling of heavy furniture, outdoor seating and delicate pieces in established family homes."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

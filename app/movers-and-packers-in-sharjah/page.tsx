@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -920,6 +921,11 @@ export default function SharjahMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What customers say about Dubai and Sharjah moves"
+        description="Feedback from households and offices on punctual arrivals, careful wrapping and clear pricing from start to finish."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

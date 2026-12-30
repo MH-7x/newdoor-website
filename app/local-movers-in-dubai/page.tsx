@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import {
   ApartmentIcon,
   VillaIcon,
@@ -609,6 +610,11 @@ export default function LocalMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Reviews from short-distance moves inside Dubai"
+        description="Customers who moved across the neighbourhood or across town share how clean timing and clear quotes made moving day calmer."
+      />
 
       <QuoteSection
         heading="Get a quote from local movers in Dubai"

@@ -7,6 +7,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -636,6 +637,11 @@ export default function JumeirahGolfEstatesMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Reviews from Jumeirah Golf Estates villas"
+        description="Notes from families who relied on prepared security papers, delicate packing and calm all-day moving crews."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

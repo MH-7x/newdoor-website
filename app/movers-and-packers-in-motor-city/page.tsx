@@ -7,6 +7,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -619,6 +620,11 @@ export default function MotorCityMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="What Motor City residents and offices say"
+        description="Feedback from Uptown flats, Green Community homes and local offices on punctual starts and zero-damage packing."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

@@ -8,6 +8,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -584,6 +585,11 @@ export default function AlBarariMoversPage() {
           </p>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback from large garden villa relocations"
+        description="Homeowners share how pre-move site visits, labelled fittings and careful handling protected custom furniture."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

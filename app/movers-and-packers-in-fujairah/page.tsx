@@ -7,6 +7,7 @@ import { DataTable } from "@/components/DataTable";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { CheckIcon } from "@/components/Icons";
 import { buildPageMetadata } from "@/lib/site";
 
@@ -638,6 +639,11 @@ export default function FujairahMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Customer notes on carefully packed long-road moves"
+        description="Read how tight wrapping, labelled fittings and steady loading protected furniture from pickup to delivery."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection

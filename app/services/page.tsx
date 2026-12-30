@@ -4,6 +4,7 @@ import storageImg from "@/public/images/storage-wrapped-furniture-dubai.webp";
 import { PageHero } from "@/components/PageHero";
 import { ContentImage } from "@/components/ContentImage";
 import { CtaBand } from "@/components/CtaBand";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { JsonLd } from "@/components/JsonLd";
 import {
   BrandVillaIcon,
@@ -509,6 +510,11 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback across our home, office and specialist moves"
+        description="How customers found our crews on full household relocations, tight-slot tower moves, business shifts and delicate single items."
+      />
 
       <CtaBand heading="Ask which service you need" variant="closing-overlap">
         <p>

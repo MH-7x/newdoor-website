@@ -7,6 +7,7 @@ import { ContentImage } from "@/components/ContentImage";
 import { FaqItem } from "@/components/FaqItem";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteSection } from "@/components/QuoteSection";
+import { ReviewsSection } from "@/components/ReviewsSection";
 import { buildPageMetadata } from "@/lib/site";
 
 export const metadata = buildPageMetadata({
@@ -598,6 +599,11 @@ export default function BurjKhalifaMoversPage() {
           </div>
         </div>
       </section>
+
+      <ReviewsSection
+        heading="Feedback from high-floor Downtown tower moves"
+        description="Residents and office teams note how lift-slot discipline, glass protection and clean corridors mattered most."
+      />
 
       {/* Closing Quote Section */}
       <QuoteSection
