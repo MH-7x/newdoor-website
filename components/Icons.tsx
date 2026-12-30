@@ -143,6 +143,23 @@ export function ChevronDownIcon({ className = "w-4 h-4" }: IconProps) {
   );
 }
 
+export function ArrowLeftIcon({ className = "w-4 h-4" }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.1"
+      strokeLinecap="square"
+      strokeLinejoin="miter"
+      aria-hidden="true"
+      className={className}
+    >
+      <path d="M19 12H5M11 19l-7-7 7-7" />
+    </svg>
+  );
+}
+
 export function ArrowRightIcon({ className = "w-4 h-4" }: IconProps) {
   return (
     <svg
@@ -156,6 +173,19 @@ export function ArrowRightIcon({ className = "w-4 h-4" }: IconProps) {
       className={className}
     >
       <path d="M5 12h14M13 5l7 7-7 7" />
+    </svg>
+  );
+}
+
+export function QuoteMarkIcon({ className = "w-7 h-7" }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 28 22"
+      fill="currentColor"
+      aria-hidden="true"
+      className={className}
+    >
+      <path d="M0 13.2C0 5.9 4.5 1.4 11.4 0l1.1 2.7C8.4 3.9 6.3 6.5 6 10.2h5.2V22H0v-8.8Zm15.6 0C15.6 5.9 20.1 1.4 27 0l1 2.7c-4 1.2-6.1 3.8-6.4 7.5h5.2V22H15.6v-8.8Z" />
     </svg>
   );
 }
