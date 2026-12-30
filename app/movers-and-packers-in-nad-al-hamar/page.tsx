@@ -330,31 +330,31 @@ export default function NadAlHamarMoversPage() {
               </h2>
 
             <div className="space-y-3">
-              <p className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-4">
+              <p className="bg-[#F2F2F2] p-4 border border-[#DFE1E4]">
                 <strong className="text-[#191919]">Solid wood beds.</strong> We
                 remove the slats and side rails and wrap each part. The
                 headboard is the heaviest piece and goes down first, while the
                 crew is fresh.
               </p>
-              <p className="bg-[#F2F2F2] border-l-4 border-[#191919] p-4">
+              <p className="bg-[#F2F2F2] p-4 border border-[#DFE1E4]">
                 <strong className="text-[#191919]">Glass cabinets.</strong>{" "}
                 Shelves come out and are packed separately. The doors are tied
                 and padded.
               </p>
-              <p className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-4">
+              <p className="bg-[#F2F2F2] p-4 border border-[#DFE1E4]">
                 <strong className="text-[#191919]">Chest freezers.</strong>{" "}
                 Empty them two days earlier, dry them, and leave the lid
                 slightly open. A wet freezer in a closed truck smells by the
                 evening.
               </p>
-              <p className="bg-[#F2F2F2] border-l-4 border-[#191919] p-4">
+              <p className="bg-[#F2F2F2] p-4 border border-[#DFE1E4]">
                 <strong className="text-[#191919]">Steel safes.</strong> A home
                 safe can weigh more than four people. Tell us the make and size.
                 If needed, our{" "}
                 <Link href="/safe-movers-in-dubai">safe moving team</Link>{" "}
                 brings lifting equipment.
               </p>
-              <p className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-4">
+              <p className="bg-[#F2F2F2] p-4 border border-[#DFE1E4]">
                 <strong className="text-[#191919]">Carpets.</strong> Vacuum both
                 sides. We roll them with the pile inside and label the room.
               </p>
@@ -455,7 +455,7 @@ export default function NadAlHamarMoversPage() {
             </ol>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Apartments near the main roads
               </h2>
@@ -568,7 +568,7 @@ export default function NadAlHamarMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-7 bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-7 bg-[#F2F2F2] p-6 sm:p-8 space-y-4 border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 About NewDoor
               </h2>

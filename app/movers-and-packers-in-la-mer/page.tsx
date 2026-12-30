@@ -278,7 +278,7 @@ export default function LaMerMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-7 bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-7 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Townhouse movers in La Mer
               </h2>
@@ -378,7 +378,7 @@ export default function LaMerMoversPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="border-l-4 border-b-4 border-[#FFAD2B]">
+              <div className="border-4 border-[#2E2E2E]">
                 <ContentImage
                   src={wrapImg}
                   alt="Two movers wrap a grey fabric sofa in padded blankets and clear film in a living room"
@@ -501,7 +501,7 @@ export default function LaMerMoversPage() {
       {/* Services for coastal homes */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl nd-prose">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl nd-prose border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Services for coastal homes
               </h2>

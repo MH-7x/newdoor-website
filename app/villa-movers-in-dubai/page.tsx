@@ -190,7 +190,7 @@ export default function VillaMoversPage() {
       {/* Intro continuation & Is villa moving the right service */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <div className="lg:col-span-5 bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-7">
+          <div className="lg:col-span-5 bg-[#F2F2F2] p-6 sm:p-7 border border-[#DFE1E4]">
             <p className="text-[#191919] leading-relaxed">
               NewDoor is a villa moving company based in Al Quoz, working since
               2012. Our own team is more than 10 people with over five trucks,

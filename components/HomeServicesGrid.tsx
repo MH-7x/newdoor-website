@@ -262,7 +262,7 @@ export function HomeServicesGrid() {
         </div>
       </div>
 
-      <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-7 nd-prose">
+      <div className="bg-white border border-[#DFE1E4] p-6 sm:p-7 nd-prose">
         <p>
           If you are not sure which one fits, start with your home size. Our
           house movers, villa movers and local movers pack and move full homes,

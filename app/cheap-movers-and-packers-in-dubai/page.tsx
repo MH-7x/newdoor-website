@@ -241,7 +241,7 @@ export default function CheapMoversPage() {
             </DataTable>
           </div>
 
-          <div className="lg:col-span-5 bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-5 bg-[#F2F2F2] p-6 sm:p-8 space-y-4 border border-[#DFE1E4]">
             <p className="text-[#191919] leading-relaxed">
               Prices include 5% VAT. A starting price fits a home with a normal
               amount of furniture and easy access. You get your own figure after
@@ -349,7 +349,7 @@ export default function CheapMoversPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
             <div className="lg:col-span-7 space-y-6 nd-prose-dark">
               <ol className="space-y-3.5 list-none pl-0">
-                <li className="bg-[#242424] border border-[#333333] border-l-2 border-l-[#FFAD2B] p-4 flex items-start gap-3">
+                <li className="bg-[#242424] border border-[#333333] p-4 flex items-start gap-3">
                   <span className="w-7 h-7 bg-[#FFAD2B] text-[#191919] font-bold text-sm flex items-center justify-center shrink-0">
                     1
                   </span>
@@ -511,7 +511,7 @@ export default function CheapMoversPage() {
                 </p>
               </div>
 
-              <div className="border-l-4 border-[#191919] pl-6 space-y-3">
+              <div className="space-y-3 bg-[#F2F2F2] border border-[#DFE1E4] p-5">
                 <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   How payment works
                 </h2>

@@ -267,7 +267,7 @@ export default function FurnitureStoragePage() {
             </div>
           </div>
 
-          <div className="bg-white border-l-4 border-[#FFAD2B] border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
             <h3 className="text-xl sm:text-2xl font-semibold text-[#191919]">
               Why climate-controlled storage matters here
             </h3>
@@ -527,7 +527,7 @@ export default function FurnitureStoragePage() {
             </li>
           </ol>
 
-          <p className="border-l-4 border-[#FFAD2B] pl-4 text-white font-medium max-w-3xl">
+          <p className="text-white font-medium max-w-3xl bg-[#242424] border border-[#333333] p-4">
             Try to give a few days&apos; notice before the return. At the end of
             the month, a week is safer.
           </p>
@@ -584,7 +584,7 @@ export default function FurnitureStoragePage() {
                 </p>
               </div>
 
-              <div className="bg-[#F2F2F2] border-l-4 border-[#191919] border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
+              <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
                 <h2 className="text-2xl font-bold text-[#191919]">
                   Is storage the right choice for you?
                 </h2>

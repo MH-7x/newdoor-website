@@ -505,7 +505,7 @@ export default function AlKhawaneejMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4 self-start">
+          <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 self-start">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 A two-day example for a five-bedroom villa
               </h2>

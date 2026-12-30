@@ -188,7 +188,7 @@ export default function DamacHills2MoversPage() {
       {/* First, check which Damac community you mean */}
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl nd-prose">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl nd-prose border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 First, check which Damac community you mean
               </h2>
@@ -537,7 +537,7 @@ export default function DamacHills2MoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Before the truck arrives
               </h2>

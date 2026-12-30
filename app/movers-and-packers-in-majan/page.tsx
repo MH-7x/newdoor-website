@@ -187,7 +187,7 @@ export default function MajanMoversPage() {
       {/* Majan in short */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 lg:p-10 space-y-4 nd-prose">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 lg:p-10 space-y-4 nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Majan in short
               </h2>
@@ -514,7 +514,7 @@ export default function MajanMoversPage() {
             </div>
           </div>
 
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 About the team
               </h2>

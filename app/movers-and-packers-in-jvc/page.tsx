@@ -579,7 +579,7 @@ export default function JvcMoversPage() {
             </div>
           </div>
 
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-4 max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why choose NewDoor in JVC?
               </h2>

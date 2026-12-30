@@ -414,7 +414,7 @@ export default function AlFurjanMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-5 order-2 lg:order-1">
-            <div className="border-l-4 border-b-4 border-[#FFAD2B]">
+            <div className="border-4 border-[#2E2E2E]">
               <ContentImage
                 src={truckImg}
                 alt="White 3-ton box truck with an orange stripe parked on a Dubai residential street, rear door open"
@@ -524,7 +524,7 @@ export default function AlFurjanMoversPage() {
       {/* What makes a good crew here */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What makes a good crew here
               </h2>

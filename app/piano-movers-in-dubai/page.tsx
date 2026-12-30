@@ -193,7 +193,7 @@ export default function PianoMoversPage() {
             </ul>
           </div>
 
-          <div className="lg:col-span-5 bg-white border-l-4 border-[#FFAD2B] border border-[#DFE1E4] p-6 sm:p-8 nd-prose">
+          <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 nd-prose">
             <p className="text-[#191919] leading-relaxed">
               You can book the piano on its own or add it to a{" "}
               <Link href="/house-movers-in-dubai">house move</Link> or an{" "}
@@ -213,7 +213,7 @@ export default function PianoMoversPage() {
             </h2>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-            <div className="lg:col-span-7 bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-3">
+            <div className="lg:col-span-7 bg-[#F2F2F2] p-6 sm:p-8 space-y-3 border border-[#DFE1E4]">
               <h3 className="text-xl sm:text-2xl font-semibold text-[#191919]">
                 Upright pianos
               </h3>
@@ -311,7 +311,7 @@ export default function PianoMoversPage() {
               </li>
             </ol>
 
-            <p className="border-l-4 border-[#FFAD2B] pl-4 text-white font-medium">
+            <p className="text-white font-medium bg-[#242424] border border-[#333333] p-4">
               Floors, door frames and lift walls are covered along the way.
             </p>
           </div>
@@ -426,7 +426,7 @@ export default function PianoMoversPage() {
                 </p>
               </div>
 
-              <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] border border-[#DFE1E4] p-6 sm:p-8 space-y-3 nd-prose">
+              <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-3 nd-prose">
             <h2 className="text-2xl font-bold text-[#191919]">
                     Need to store the piano?
                   </h2>

@@ -315,7 +315,7 @@ export default function DubaiProductionCityMoversPage() {
             </p>
           </div>
 
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-3 text-[#5F6367] max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-3 text-[#5F6367] max-w-4xl border border-[#DFE1E4]">
             <h3 className="text-xl sm:text-2xl font-bold text-[#191919]">
                 Papers for a business move
               </h3>
@@ -500,7 +500,7 @@ export default function DubaiProductionCityMoversPage() {
             </div>
           </div>
 
-          <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Working with NewDoor
               </h2>

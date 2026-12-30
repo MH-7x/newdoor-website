@@ -348,7 +348,7 @@ export default function TilalAlGhafMoversPage() {
       <section className="py-14 md:py-20 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
           <div className="lg:col-span-5 order-2 lg:order-1">
-            <div className="border-l-4 border-b-4 border-[#FFAD2B]">
+            <div className="border-4 border-[#2E2E2E]">
               <ContentImage
                 src={storageImg}
                 alt="Wrapped sofas, stacked boxes and covered chairs arranged on pallets in a clean indoor storage unit"
@@ -412,7 +412,7 @@ export default function TilalAlGhafMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House shifting in Tilal Al Ghaf: prices
               </h2>

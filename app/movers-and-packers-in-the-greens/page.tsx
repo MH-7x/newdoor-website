@@ -380,7 +380,7 @@ export default function TheGreensMoversPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-            <div className="bg-[#232323] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#232323] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Plants.</strong> Balcony gardens
                 are common. Water them two days before, wrap the pots, and keep
@@ -388,34 +388,34 @@ export default function TheGreensMoversPage() {
                 a cool hour.
               </p>
             </div>
-            <div className="bg-[#232323] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#232323] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Books.</strong> Use the smallest
                 boxes and fill them only to about 15 kilograms. A large box of
                 books will break its base.
               </p>
             </div>
-            <div className="bg-[#232323] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#232323] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Bicycles and scooters.</strong>{" "}
                 Turn the handlebars, wrap the chain and load them last.
               </p>
             </div>
-            <div className="bg-[#232323] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#232323] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Children&apos;s things.</strong>{" "}
                 Prams, high chairs and cots come apart quickly. Keep the
                 cot&apos;s bolts in your own bag.
               </p>
             </div>
-            <div className="bg-[#232323] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#232323] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Pets.</strong> Close them in the
                 bathroom with water and a note on the door, or let a friend take
                 them for the day.
               </p>
             </div>
-            <div className="bg-[#232323] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#232323] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Balcony furniture.</strong> Shake
                 off dust and leaves, and dry the cushions before packing.
@@ -580,7 +580,7 @@ export default function TheGreensMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-5 bg-white border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-5 bg-white p-6 sm:p-8 space-y-4 border border-[#DFE1E4]">
             <h2 className="text-2xl font-bold text-[#191919]">
                 The last hour in your old flat
               </h2>

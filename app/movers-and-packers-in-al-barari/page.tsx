@@ -410,7 +410,7 @@ export default function AlBarariMoversPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Villa movers in Al Barari and the question of access
               </h2>
@@ -498,7 +498,7 @@ export default function AlBarariMoversPage() {
               </p>
             </div>
 
-            <div className="lg:col-span-7 bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
+            <div className="lg:col-span-7 bg-[#F2F2F2] p-6 sm:p-8 space-y-4 border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Privacy and trust
                 </h2>

@@ -498,7 +498,7 @@ export default function ServicesPage() {
       {/* What every service includes */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-t border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white border-l-4 border-[#191919] p-6 sm:p-8 space-y-3 max-w-4xl">
+          <div className="bg-white p-6 sm:p-8 space-y-3 max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl font-bold text-[#191919]">
                 What every service includes
               </h2>

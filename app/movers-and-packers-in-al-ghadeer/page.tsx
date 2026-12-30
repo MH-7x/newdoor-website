@@ -505,7 +505,7 @@ export default function AlGhadeerMoversPage() {
             </div>
           </div>
 
-          <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 max-w-4xl space-y-4 nd-prose">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 max-w-4xl space-y-4 nd-prose border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Pianos, artwork and antiques
               </h2>
@@ -590,7 +590,7 @@ export default function AlGhadeerMoversPage() {
             </div>
           </div>
 
-          <div className="bg-white border-l-4 border-[#191919] p-6 sm:p-8 max-w-4xl space-y-4">
+          <div className="bg-white p-6 sm:p-8 max-w-4xl space-y-4 border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why NewDoor for this kind of move?
               </h2>

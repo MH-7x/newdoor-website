@@ -266,21 +266,21 @@ export default function ArjanMoversPage() {
             <p>For a one-bedroom flat with packing, a normal day looks like this.</p>
 
             <div className="space-y-3">
-              <div className="bg-white border-l-4 border-[#FFAD2B] p-4 sm:p-5">
+              <div className="bg-white p-4 sm:p-5 border border-[#DFE1E4]">
                 <p>
                   <strong className="text-[#191919]">8am to 10am.</strong> The
                   team leader walks through the rooms with you. The kitchen and
                   wardrobe are packed while another mover takes the bed apart.
                 </p>
               </div>
-              <div className="bg-white border-l-4 border-[#FFAD2B] p-4 sm:p-5">
+              <div className="bg-white p-4 sm:p-5 border border-[#DFE1E4]">
                 <p>
                   <strong className="text-[#191919]">10am to noon.</strong>{" "}
                   Everything is stacked near the door by size. When the lift
                   slot begins, the boxes go first and the furniture follows.
                 </p>
               </div>
-              <div className="bg-white border-l-4 border-[#191919] p-4 sm:p-5">
+              <div className="bg-white p-4 sm:p-5 border border-[#DFE1E4]">
                 <p>
                   <strong className="text-[#191919]">After lunch.</strong> The
                   truck reaches the new building. Beds are rebuilt before
@@ -489,7 +489,7 @@ export default function ArjanMoversPage() {
       {/* What the crew brings */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What the crew brings
               </h2>

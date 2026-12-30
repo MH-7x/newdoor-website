@@ -78,12 +78,12 @@ export function SiteHeader() {
               className="hidden xl:flex items-center gap-3 border border-[#DFE1E4] px-3.5 py-2.5 hover:border-[#191919] transition-colors"
             >
               <span className="w-10 h-10 bg-[#FFAD2B] text-[#191919] flex items-center justify-center shrink-0">
-                <MapPinIcon className="w-5 h-5" />
+                <ClockIcon className="w-5 h-5" />
               </span>
               <span className="leading-tight">
-                <span className="block text-xs text-[#5F6367]">Based in Dubai</span>
+                <span className="block text-xs text-[#5F6367]">Working Time</span>
                 <span className="block text-sm font-semibold text-[#191919]">
-                  Al Quoz, Dubai
+                  Open 24 Hours
                 </span>
               </span>
             </Link>
@@ -98,7 +98,7 @@ export function SiteHeader() {
           <div className="px-4 h-16 flex items-center justify-between gap-3">
             <Link
               href="/"
-              className="shrink-0 inline-flex items-center"
+              className="shrink-0 inline-flex items-center min-h-[44px]"
               aria-label="NewDoor Movers and Packers — Home"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -444,7 +444,7 @@ export function SiteHeader() {
                 </span>
                 <ChevronDownIcon className="nd-chevron w-4 h-4 text-[#5F6367] transition-transform" />
               </summary>
-              <div className="ml-5 pl-4 my-1.5 border-l-2 border-[#FFAD2B] flex flex-col gap-0.5">
+              <div className="ml-3 pl-3 pr-2 py-1.5 my-1.5 bg-[#F8F9FA] border border-[#DFE1E4] flex flex-col gap-0.5">
                 <a
                   href="/services"
                   className="py-2 text-sm font-semibold text-[#191919]"
@@ -492,7 +492,7 @@ export function SiteHeader() {
                 </span>
                 <ChevronDownIcon className="nd-chevron w-4 h-4 text-[#5F6367] transition-transform" />
               </summary>
-              <div className="ml-5 pl-4 my-1.5 border-l-2 border-[#FFAD2B] flex flex-col gap-0.5">
+              <div className="ml-3 pl-3 pr-2 py-1.5 my-1.5 bg-[#F8F9FA] border border-[#DFE1E4] flex flex-col gap-0.5">
                 <p className="pt-1 pb-1 text-xs font-semibold text-[#5F6367]">
                   Dubai communities
                 </p>

@@ -178,7 +178,7 @@ export default function JumeirahMoversPage() {
       {/* What changes when there is no community office */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 lg:p-10 space-y-5 text-[#5F6367]">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 lg:p-10 space-y-5 text-[#5F6367]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 What changes when there is no community office
               </h2>
@@ -385,7 +385,7 @@ export default function JumeirahMoversPage() {
             </ul>
           </div>
 
-          <div className="lg:col-span-5 bg-[#232323] border border-[#2E2E2E] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose-dark self-start">
+          <div className="lg:col-span-5 bg-[#232323] border border-[#2E2E2E] p-6 sm:p-8 space-y-4 nd-prose-dark self-start">
             <h3 className="text-xl sm:text-2xl font-bold text-white">
                 Piano movers in Jumeirah
               </h3>
@@ -501,7 +501,7 @@ export default function JumeirahMoversPage() {
       {/* Why ask NewDoor? */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-4 text-[#5F6367] max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why ask NewDoor?
               </h2>

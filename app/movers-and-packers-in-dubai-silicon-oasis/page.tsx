@@ -347,7 +347,7 @@ export default function DubaiSiliconOasisMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367]">
+          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 text-[#5F6367]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Getting permission as a resident
               </h2>
@@ -498,7 +498,7 @@ export default function DubaiSiliconOasisMoversPage() {
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
+            <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Help between two addresses
                 </h2>
@@ -511,7 +511,7 @@ export default function DubaiSiliconOasisMoversPage() {
               </p>
             </div>
 
-            <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367]">
+            <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 text-[#5F6367]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   Who will do the work?
                 </h2>

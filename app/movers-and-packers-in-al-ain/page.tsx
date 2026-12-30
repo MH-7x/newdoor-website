@@ -304,7 +304,7 @@ export default function AlAinMoversPage() {
                 trips the crew checks the straps on the way.
               </li>
             </ul>
-            <p className="border-l-4 border-[#FFAD2B] pl-4 text-white">
+            <p className="text-white bg-[#242424] border border-[#333333] p-4">
               Pack one box marked &quot;open first&quot; and keep it by the
               truck door. Put in the kettle, cups, bedsheets, towels, soap and
               phone chargers. You will arrive tired, and it helps.

@@ -197,7 +197,7 @@ export default function JumeirahGolfEstatesMoversPage() {
             </p>
           </div>
 
-          <div className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8">
+          <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8">
             <ul className="space-y-3.5 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>
                 <strong className="text-[#191919]">Entry permits.</strong>{" "}
@@ -492,7 +492,7 @@ export default function JumeirahGolfEstatesMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-7 bg-[#191919] text-[#D0D3D6] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-5">
+          <div className="lg:col-span-7 bg-[#191919] text-[#D0D3D6] p-6 sm:p-8 space-y-5 border border-[#333333]">
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
               House shifting without upsetting the green
             </h2>
@@ -551,7 +551,7 @@ export default function JumeirahGolfEstatesMoversPage() {
       {/* The company */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-4 max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The company
               </h2>

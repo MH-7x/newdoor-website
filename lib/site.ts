@@ -25,21 +25,31 @@ interface PageMetadataInput {
   title: string;
   description: string;
   canonical: string;
+  ogType?: "website" | "article";
   ogTitle?: string;
   ogDescription?: string;
   ogImage?: string;
   ogImageAlt?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
 }
 
 export function buildPageMetadata({
   title,
   description,
   canonical,
+  ogType = "article",
   ogTitle,
   ogDescription,
   ogImage = DEFAULT_OG_IMAGE,
   ogImageAlt = DEFAULT_OG_IMAGE_ALT,
+  ogImageWidth,
+  ogImageHeight,
 }: PageMetadataInput): Metadata {
+  const isDefaultSocialImage = ogImage === DEFAULT_OG_IMAGE;
+  const resolvedWidth = ogImageWidth ?? (isDefaultSocialImage ? 1200 : 1600);
+  const resolvedHeight = ogImageHeight ?? (isDefaultSocialImage ? 630 : 900);
+
   return {
     title: { absolute: title },
     description,
@@ -55,11 +65,13 @@ export function buildPageMetadata({
       description: ogDescription ?? description,
       url: canonical,
       locale: "en_AE",
-      type: "article",
+      type: ogType,
       siteName: SITE_NAME,
       images: [
         {
           url: ogImage,
+          width: resolvedWidth,
+          height: resolvedHeight,
           alt: ogImageAlt,
         },
       ],

@@ -418,7 +418,7 @@ export default function VillanovaMoversPage() {
       {/* La Quinta villas + Cluster-to-cluster shifting */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               Villa movers in Villanova for La Quinta homes
             </h2>
@@ -436,7 +436,7 @@ export default function VillanovaMoversPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
               House shifting in Villanova from one cluster to another
             </h2>

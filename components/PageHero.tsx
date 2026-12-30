@@ -112,7 +112,7 @@ export function PageHero({
             </div>
 
             <div className="lg:col-span-6">
-              <div className="border-l-4 border-b-4 border-[#FFAD2B]">
+              <div className="border-4 border-[#2E2E2E]">
                 <ContentImage
                   src={image}
                   alt={imageAlt}
@@ -205,7 +205,7 @@ export function PageHero({
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 lg:py-20">
         <div className="max-w-3xl space-y-5">
           <Breadcrumb current={breadcrumb} tone="dark" />
-          <h1 className="inline-block bg-white text-[#191919] px-4 py-3 sm:px-5 sm:py-3.5 text-[28px] sm:text-4xl lg:text-[44px] font-bold leading-[1.15] border-l-[6px] border-[#FFAD2B]">
+          <h1 className="inline-block bg-white text-[#191919] px-4 py-3 sm:px-5 sm:py-3.5 text-[28px] sm:text-4xl lg:text-[44px] font-bold leading-[1.15]">
             {h1}
           </h1>
           <div className="text-base sm:text-[17px] leading-relaxed text-[#E5E7E9] space-y-3 max-w-2xl nd-prose-dark">

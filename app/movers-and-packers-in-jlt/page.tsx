@@ -350,7 +350,7 @@ export default function JltMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-6 bg-[#191919] text-[#D0D3D6] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose-dark">
+          <div className="lg:col-span-6 bg-[#191919] text-[#D0D3D6] p-6 sm:p-8 space-y-4 nd-prose-dark border border-[#333333]">
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Office relocation services in JLT
               </h2>
@@ -434,7 +434,7 @@ export default function JltMoversPage() {
             </ol>
           </div>
 
-          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
+          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why use NewDoor?
               </h2>

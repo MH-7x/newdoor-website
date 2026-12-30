@@ -240,7 +240,7 @@ export default function EmiratesHillsMoversPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <div className="bg-[#242424] border-l-4 border-[#FFAD2B] p-6 space-y-2.5">
+            <div className="bg-[#242424] p-6 space-y-2.5 border border-[#333333]">
               <h3 className="text-lg sm:text-xl font-bold text-white">
                 Day 1: Survey
               </h3>
@@ -251,7 +251,7 @@ export default function EmiratesHillsMoversPage() {
               </p>
             </div>
 
-            <div className="bg-[#242424] border-l-4 border-[#FFAD2B] p-6 space-y-2.5">
+            <div className="bg-[#242424] p-6 space-y-2.5 border border-[#333333]">
               <h3 className="text-lg sm:text-xl font-bold text-white">
                 Days 2 and 3: Packing
               </h3>
@@ -262,7 +262,7 @@ export default function EmiratesHillsMoversPage() {
               </p>
             </div>
 
-            <div className="bg-[#242424] border-l-4 border-[#FFAD2B] p-6 space-y-2.5">
+            <div className="bg-[#242424] p-6 space-y-2.5 border border-[#333333]">
               <h3 className="text-lg sm:text-xl font-bold text-white">
                 Day 4: Dismantling and loading
               </h3>
@@ -273,7 +273,7 @@ export default function EmiratesHillsMoversPage() {
               </p>
             </div>
 
-            <div className="bg-[#242424] border-l-4 border-[#FFAD2B] p-6 space-y-2.5">
+            <div className="bg-[#242424] p-6 space-y-2.5 border border-[#333333]">
               <h3 className="text-lg sm:text-xl font-bold text-white">
                 Day 5: Placing and rebuilding
               </h3>
@@ -284,7 +284,7 @@ export default function EmiratesHillsMoversPage() {
               </p>
             </div>
 
-            <div className="bg-[#242424] border-l-4 border-[#FFAD2B] p-6 space-y-2.5 md:col-span-2 lg:col-span-2">
+            <div className="bg-[#242424] p-6 space-y-2.5 md:col-span-2 lg:col-span-2 border border-[#333333]">
               <h3 className="text-lg sm:text-xl font-bold text-white">
                 Day 6: Unpacking and checks
               </h3>
@@ -467,7 +467,7 @@ export default function EmiratesHillsMoversPage() {
       {/* Moving from Emirates Hills to an apartment */}
       <section className="py-12 md:py-16 bg-white border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 max-w-4xl space-y-4 nd-prose">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 max-w-4xl space-y-4 nd-prose border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving from Emirates Hills to an apartment
               </h2>

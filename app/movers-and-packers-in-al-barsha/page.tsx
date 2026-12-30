@@ -248,7 +248,7 @@ export default function AlBarshaMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-7 bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-5 nd-prose">
+          <div className="lg:col-span-7 bg-[#F2F2F2] p-6 sm:p-8 space-y-5 nd-prose border border-[#DFE1E4]">
             <ul className="space-y-3 pl-5 list-disc marker:text-[#FFAD2B]">
               <li>
                 Ask the watchman which hours are quiet, and where deliveries

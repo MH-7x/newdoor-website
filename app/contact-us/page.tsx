@@ -142,7 +142,7 @@ export default function ContactUsPage() {
                         <span>Phone and WhatsApp</span>
                       </span>
                     </th>
-                    <td className="block sm:table-cell pb-3.5 pl-10 sm:pl-0 sm:py-3.5 font-semibold text-[#191919]">
+                    <td className="block sm:table-cell pb-3.5 sm:py-3.5 font-semibold text-[#191919]">
                       <a
                         href={PHONE_HREF}
                         className="underline decoration-[#FFAD2B] decoration-2 underline-offset-4 whitespace-nowrap"
@@ -163,12 +163,12 @@ export default function ContactUsPage() {
                         <span>Email</span>
                       </span>
                     </th>
-                    <td className="block sm:table-cell pb-3.5 pl-10 sm:pl-0 sm:py-3.5 break-all">
+                    <td className="block sm:table-cell pb-3.5 pr-12 sm:pr-0 sm:py-3.5 break-words text-[15px] sm:text-base">
                       <a
                         href={EMAIL_HREF}
                         className="text-[#191919] font-medium underline decoration-[#FFAD2B] decoration-2 underline-offset-4"
                       >
-                        newdoormoversandpackers@gmail.com
+                        newdoormoversandpackers@<wbr />gmail.com
                       </a>
                     </td>
                   </tr>
@@ -184,7 +184,7 @@ export default function ContactUsPage() {
                         <span>Address</span>
                       </span>
                     </th>
-                    <td className="block sm:table-cell pb-3.5 pl-10 sm:pl-0 sm:py-3.5">
+                    <td className="block sm:table-cell pb-3.5 sm:py-3.5">
                       15 17A St - Al Qouz Ind.second - Al Quoz - Dubai - United
                       Arab Emirates
                     </td>
@@ -201,7 +201,7 @@ export default function ContactUsPage() {
                         <span>Hours</span>
                       </span>
                     </th>
-                    <td className="block sm:table-cell pb-3.5 pl-10 sm:pl-0 sm:py-3.5">
+                    <td className="block sm:table-cell pb-3.5 sm:py-3.5">
                       Open 24 hours, every day
                     </td>
                   </tr>
@@ -217,7 +217,7 @@ export default function ContactUsPage() {
                         <span>Area</span>
                       </span>
                     </th>
-                    <td className="block sm:table-cell pb-3.5 pl-10 sm:pl-0 sm:py-3.5">
+                    <td className="block sm:table-cell pb-3.5 sm:py-3.5">
                       Dubai, with moves to and from the other emirates
                     </td>
                   </tr>
@@ -225,7 +225,7 @@ export default function ContactUsPage() {
               </DataTable>
             </div>
 
-            <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4">
+            <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
               <h2 className="text-2xl font-bold text-[#191919]">
                 What to have ready
               </h2>

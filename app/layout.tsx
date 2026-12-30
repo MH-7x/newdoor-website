@@ -47,11 +47,13 @@ export const metadata: Metadata = {
   },
   openGraph: {
     locale: "en_AE",
-    type: "article",
+    type: "website",
     siteName: SITE_NAME,
     images: [
       {
         url: DEFAULT_OG_IMAGE,
+        width: 1200,
+        height: 630,
         alt: DEFAULT_OG_IMAGE_ALT,
       },
     ],

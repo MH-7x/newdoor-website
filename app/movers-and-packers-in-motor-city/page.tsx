@@ -361,7 +361,7 @@ export default function MotorCityMoversPage() {
               Do I need permission?
             </h2>
           </div>
-          <div className="lg:col-span-8 space-y-4 border-l-4 border-[#FFAD2B] pl-5 sm:pl-6">
+          <div className="lg:col-span-8 space-y-4 pl-5 sm:pl-6 bg-[#F2F2F2] border border-[#DFE1E4] p-5">
             <p>
               For most homes here, some approval is needed from the building or
               the community management. We could not confirm the current steps
@@ -529,7 +529,7 @@ export default function MotorCityMoversPage() {
       {/* Dark callout: Why NewDoor */}
       <section className="py-12 md:py-16 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-4xl border-l-4 border-[#FFAD2B] pl-5 sm:pl-8 space-y-4">
+          <div className="max-w-4xl pl-5 sm:pl-8 space-y-4 bg-[#F2F2F2] border border-[#DFE1E4] p-5">
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Why NewDoor
               </h2>

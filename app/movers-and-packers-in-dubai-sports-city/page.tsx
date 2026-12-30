@@ -259,7 +259,7 @@ export default function DubaiSportsCityMoversPage() {
             </div>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4 max-w-4xl">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 max-w-4xl">
             <h3 className="text-xl sm:text-2xl font-bold text-[#191919]">
               Moving a home gym
             </h3>
@@ -522,7 +522,7 @@ export default function DubaiSportsCityMoversPage() {
       {/* Why people pick NewDoor */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-t border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 max-w-4xl">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 max-w-4xl">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why people pick NewDoor
               </h2>

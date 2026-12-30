@@ -251,7 +251,7 @@ export default function AlSufouhMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-6 bg-[#191919] text-[#D0D3D6] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-6 bg-[#191919] text-[#D0D3D6] p-6 sm:p-8 space-y-4 border border-[#333333]">
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Luxury villa movers in Al Sufouh
               </h2>
@@ -512,7 +512,7 @@ export default function AlSufouhMoversPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving in with a company lease
               </h2>
@@ -538,7 +538,7 @@ export default function AlSufouhMoversPage() {
       {/* The people behind the name */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 The people behind the name
               </h2>

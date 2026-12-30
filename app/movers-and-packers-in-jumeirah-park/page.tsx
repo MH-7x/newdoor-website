@@ -374,7 +374,7 @@ export default function JumeirahParkMoversPage() {
               Which way in?
             </h2>
           </div>
-          <div className="lg:col-span-7 space-y-4 border-l-4 border-[#FFAD2B] pl-5 sm:pl-6">
+          <div className="lg:col-span-7 space-y-4 pl-5 sm:pl-6 bg-[#F2F2F2] border border-[#DFE1E4] p-5">
             <p>
               Homes at the northern end are close to Sheikh Zayed Road. For the
               southern districts, Garn Al Sabkha Street and Sheikh Mohammed bin
@@ -467,7 +467,7 @@ export default function JumeirahParkMoversPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 House shifting in Jumeirah Park, from one district to another
               </h2>
@@ -561,7 +561,7 @@ export default function JumeirahParkMoversPage() {
       {/* Dark callout: Choosing between movers in Jumeirah Park */}
       <section className="py-12 md:py-16 bg-[#191919] text-[#D0D3D6]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-4xl border-l-4 border-[#FFAD2B] pl-5 sm:pl-8 space-y-4">
+          <div className="max-w-4xl pl-5 sm:pl-8 space-y-4 bg-[#F2F2F2] border border-[#DFE1E4] p-5">
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Choosing between movers in Jumeirah Park
               </h2>

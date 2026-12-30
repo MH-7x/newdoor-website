@@ -214,7 +214,7 @@ export default function BusinessBayMoversPage() {
             </ul>
           </div>
 
-          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <p>
               Then think about the road. Sheikh Zayed Road has been closed to
               lorries from 6am to 10pm since October 2026, and Business Bay sits
@@ -373,7 +373,7 @@ export default function BusinessBayMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-6 bg-[#242424] border border-[#333333] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose-dark">
+          <div className="lg:col-span-6 bg-[#242424] border border-[#333333] p-6 sm:p-8 space-y-4 nd-prose-dark">
             <h2 className="text-2xl sm:text-3xl font-bold text-white">
                 Why call NewDoor?
               </h2>

@@ -101,7 +101,7 @@ export function ReviewsSection({ heading, description }: ReviewsSectionProps) {
           {/* Review 1 */}
           <article
             id="reviews-start"
-            className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start"
+            className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start"
           >
             <div className="sm:col-span-4 pb-3.5 border-b border-[#DFE1E4] sm:pb-0 sm:border-b-0 sm:pr-6 sm:border-r sm:border-[#DFE1E4] space-y-3">
               <div className="flex items-center gap-3 sm:block sm:space-y-3">
@@ -133,7 +133,7 @@ export function ReviewsSection({ heading, description }: ReviewsSectionProps) {
           </article>
 
           {/* Review 2 */}
-          <article className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start">
+          <article className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start">
             <div className="sm:col-span-4 pb-3.5 border-b border-[#DFE1E4] sm:pb-0 sm:border-b-0 sm:pr-6 sm:border-r sm:border-[#DFE1E4] space-y-3">
               <div className="flex items-center gap-3 sm:block sm:space-y-3">
                 <ReviewerAvatar initials="PM" tone="orange" />
@@ -166,7 +166,7 @@ export function ReviewsSection({ heading, description }: ReviewsSectionProps) {
           {/* Review 3 */}
           <article
             id="reviews-more"
-            className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start"
+            className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start"
           >
             <div className="sm:col-span-4 pb-3.5 border-b border-[#DFE1E4] sm:pb-0 sm:border-b-0 sm:pr-6 sm:border-r sm:border-[#DFE1E4] space-y-3">
               <div className="flex items-center gap-3 sm:block sm:space-y-3">
@@ -197,7 +197,7 @@ export function ReviewsSection({ heading, description }: ReviewsSectionProps) {
           </article>
 
           {/* Review 4 */}
-          <article className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start">
+          <article className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start">
             <div className="sm:col-span-4 pb-3.5 border-b border-[#DFE1E4] sm:pb-0 sm:border-b-0 sm:pr-6 sm:border-r sm:border-[#DFE1E4] space-y-3">
               <div className="flex items-center gap-3 sm:block sm:space-y-3">
                 <ReviewerAvatar initials="FA" tone="orange" />
@@ -227,7 +227,7 @@ export function ReviewsSection({ heading, description }: ReviewsSectionProps) {
           </article>
 
           {/* Review 5 */}
-          <article className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start">
+          <article className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start">
             <div className="sm:col-span-4 pb-3.5 border-b border-[#DFE1E4] sm:pb-0 sm:border-b-0 sm:pr-6 sm:border-r sm:border-[#DFE1E4] space-y-3">
               <div className="flex items-center gap-3 sm:block sm:space-y-3">
                 <ReviewerAvatar initials="NH" tone="charcoal" />
@@ -258,7 +258,7 @@ export function ReviewsSection({ heading, description }: ReviewsSectionProps) {
           </article>
 
           {/* Review 6 */}
-          <article className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start">
+          <article className="snap-start shrink-0 w-[90%] sm:w-[82%] lg:w-[62%] bg-white border border-[#DFE1E4] p-5 sm:p-8 lg:p-9 grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-6 items-start">
             <div className="sm:col-span-4 pb-3.5 border-b border-[#DFE1E4] sm:pb-0 sm:border-b-0 sm:pr-6 sm:border-r sm:border-[#DFE1E4] space-y-3">
               <div className="flex items-center gap-3 sm:block sm:space-y-3">
                 <ReviewerAvatar initials="RK" tone="orange" />

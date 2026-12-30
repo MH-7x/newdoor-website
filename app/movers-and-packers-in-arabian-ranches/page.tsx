@@ -207,7 +207,7 @@ export default function ArabianRanchesMoversPage() {
           </div>
 
           <div className="lg:col-span-7 space-y-5">
-            <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8">
+            <div className="bg-[#F2F2F2] p-6 sm:p-8 border border-[#DFE1E4]">
               <ul className="space-y-3 pl-5 list-disc marker:text-[#FFAD2B]">
                 <li>
                   <strong className="text-[#191919]">Four steps:</strong> enter
@@ -488,7 +488,7 @@ export default function ArabianRanchesMoversPage() {
             </p>
           </div>
 
-          <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4 self-start">
+          <div className="lg:col-span-5 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 self-start">
             <h3 className="text-xl sm:text-2xl font-bold text-[#191919]">
               Moving with pets and helpers
             </h3>
@@ -631,14 +631,14 @@ export default function ArabianRanchesMoversPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6">
+            <div className="bg-white border border-[#DFE1E4] p-6">
               <p>
                 <strong className="text-[#191919]">Care.</strong> We cover
                 floors and door frames, wrap furniture in blankets and keep the
                 route clear.
               </p>
             </div>
-            <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6">
+            <div className="bg-white border border-[#DFE1E4] p-6">
               <p>
                 <strong className="text-[#191919]">Quick answers.</strong>{" "}
                 Movers in Arabian Ranches often hear from parents late in the
@@ -646,7 +646,7 @@ export default function ArabianRanchesMoversPage() {
                 WhatsApp message when the children are asleep.
               </p>
             </div>
-            <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6">
+            <div className="bg-white border border-[#DFE1E4] p-6">
               <p>
                 <strong className="text-[#191919]">A real company.</strong>{" "}
                 NewDoor started in 2012 and works from Al Quoz. It has a trade

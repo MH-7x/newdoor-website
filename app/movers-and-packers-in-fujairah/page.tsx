@@ -253,7 +253,7 @@ export default function FujairahMoversPage() {
             </ul>
           </div>
 
-          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-6 bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Moving to Fujairah: which area?
               </h2>
@@ -409,20 +409,20 @@ export default function FujairahMoversPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-[#242424] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#242424] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Security.</strong> An open
                 vehicle leaves everything visible and exposed to sun and wind
                 for the whole trip. A closed truck does not.
               </p>
             </div>
-            <div className="bg-[#242424] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#242424] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Effort.</strong> After loading,
                 driving and unloading, someone still has to rebuild the beds.
               </p>
             </div>
-            <div className="bg-[#242424] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#242424] p-6 border border-[#333333]">
               <p>
                 <strong className="text-white">Responsibility.</strong> A
                 company with a trade licence and insurance has to answer for its

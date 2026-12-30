@@ -404,7 +404,7 @@ export default function RasAlKhaimahMoversPage() {
                 </li>
               </ol>
             </div>
-            <p className="border-l-4 border-[#FFAD2B] pl-4 text-white">
+            <p className="text-white bg-[#242424] border border-[#333333] p-4">
               It works in the other direction too. If you are leaving RAK for
               Dubai, ask your new building about its lift slot before you agree
               a time with us. Dubai towers are often stricter.
@@ -541,7 +541,7 @@ export default function RasAlKhaimahMoversPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose">
             <h2 className="text-2xl font-bold text-[#191919]">
                 Storage when dates do not match
               </h2>

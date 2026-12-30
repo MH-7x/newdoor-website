@@ -184,34 +184,34 @@ export default function DubailandMoversPage() {
             </h2>
           <p>These communities have their own pages with local advice:</p>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 list-none p-0">
-            <li className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-4">
+            <li className="bg-[#F2F2F2] border border-[#DFE1E4] p-4">
               <Link href="/movers-and-packers-in-villanova">Villanova</Link>:
               townhouses and villas for families
             </li>
-            <li className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-4">
+            <li className="bg-[#F2F2F2] border border-[#DFE1E4] p-4">
               <Link href="/movers-and-packers-in-remraam">Remraam</Link>:
               apartment buildings around green courtyards
             </li>
-            <li className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-4">
+            <li className="bg-[#F2F2F2] border border-[#DFE1E4] p-4">
               <Link href="/movers-and-packers-in-arjan">Arjan</Link>: new
               mid-rise flats close to Al Barsha South
             </li>
-            <li className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-4">
+            <li className="bg-[#F2F2F2] border border-[#DFE1E4] p-4">
               <Link href="/movers-and-packers-in-majan">Majan</Link>: practical
               flats beside Liwan
             </li>
-            <li className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-4">
+            <li className="bg-[#F2F2F2] border border-[#DFE1E4] p-4">
               <Link href="/movers-and-packers-in-arabian-ranches">
                 Arabian Ranches
               </Link>
               : older villas and newer townhouses
             </li>
-            <li className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-4">
+            <li className="bg-[#F2F2F2] border border-[#DFE1E4] p-4">
               <Link href="/movers-and-packers-in-al-barari">Al Barari</Link>:
               large villas in a garden setting
             </li>
           </ul>
-          <p className="bg-[#F2F2F2] border-l-4 border-[#191919] p-5">
+          <p className="bg-[#F2F2F2] p-5 border border-[#DFE1E4]">
             We also work in places without a separate page. Mudon has townhouses
             and family villas. Rukan has smaller townhouses, some with roof
             terraces. The Villa and Al Waha have detached homes with private
@@ -378,7 +378,7 @@ export default function DubailandMoversPage() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="border-l-4 border-b-4 border-[#FFAD2B]">
+            <div className="border-4 border-[#2E2E2E]">
               <ContentImage
                 src={storageImg}
                 alt="Wrapped sofas, stacked boxes and covered chairs arranged on pallets in a clean indoor storage unit"
@@ -403,14 +403,14 @@ export default function DubailandMoversPage() {
               Villanova. Each step needs a different kind of help.
             </p>
             <div className="space-y-3 pt-1">
-              <p className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-4">
+              <p className="bg-[#F2F2F2] p-4 border border-[#DFE1E4]">
                 <strong className="text-[#191919]">
                   From flat to larger flat.
                 </strong>{" "}
                 Keep it simple. Pack the small things yourself and let us take
                 the furniture.
               </p>
-              <p className="bg-[#F2F2F2] border-l-4 border-[#191919] p-4">
+              <p className="bg-[#F2F2F2] p-4 border border-[#DFE1E4]">
                 <strong className="text-[#191919]">
                   From flat to townhouse.
                 </strong>{" "}
@@ -418,7 +418,7 @@ export default function DubailandMoversPage() {
                 until you have lived there for a month. Do buy a ladder, a
                 garden hose and extra bulbs.
               </p>
-              <p className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-4">
+              <p className="bg-[#F2F2F2] p-4 border border-[#DFE1E4]">
                 <strong className="text-[#191919]">
                   From villa to townhouse.
                 </strong>{" "}
@@ -535,7 +535,7 @@ export default function DubailandMoversPage() {
       {/* Services in every community + Why local knowledge */}
       <section className="py-12 md:py-16 lg:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8">
-          <div className="bg-[#F2F2F2] border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
+          <div className="bg-[#F2F2F2] border border-[#DFE1E4] p-6 sm:p-8 space-y-4 text-[#5F6367] nd-prose">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Services in every community
               </h2>
@@ -549,7 +549,7 @@ export default function DubailandMoversPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 sm:p-8 space-y-4 text-[#5F6367]">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 text-[#5F6367]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why local knowledge is about questions
               </h2>

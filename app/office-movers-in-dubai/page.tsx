@@ -205,7 +205,7 @@ export default function OfficeMoversPage() {
       {/* Intro continuation & Which businesses use this service */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-          <div className="lg:col-span-5 bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-7">
+          <div className="lg:col-span-5 bg-[#F2F2F2] p-6 sm:p-7 border border-[#DFE1E4]">
             <p className="text-[#191919] leading-relaxed">
               Good office moving services do not begin with boxes. They begin
               with a list: what is moving, what is staying, what is being thrown
@@ -495,7 +495,7 @@ export default function OfficeMoversPage() {
           </div>
 
           {/* Files and confidential documents */}
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-3 max-w-4xl nd-prose">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-3 max-w-4xl nd-prose border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Files and confidential documents
               </h2>

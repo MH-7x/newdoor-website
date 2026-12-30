@@ -216,7 +216,7 @@ export default function ApartmentMoversPage() {
             </ul>
           </div>
 
-          <div className="lg:col-span-5 bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-7 space-y-4 nd-prose">
+          <div className="lg:col-span-5 bg-[#F2F2F2] p-6 sm:p-7 space-y-4 nd-prose border border-[#DFE1E4]">
             <p>
               For the last one, compare the plan with our{" "}
               <Link href="/villa-movers-in-dubai">villa moving</Link> page.

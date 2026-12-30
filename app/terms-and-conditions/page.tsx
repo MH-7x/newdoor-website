@@ -218,7 +218,7 @@ export default function TermsAndConditionsPage() {
             </p>
           </section>
 
-          <section className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 space-y-3">
+          <section className="bg-[#F2F2F2] p-6 space-y-3 border border-[#DFE1E4]">
             <h2 className="text-2xl font-bold text-[#191919]">
               Questions about these terms
             </h2>

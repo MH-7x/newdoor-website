@@ -497,7 +497,7 @@ export default function BurjKhalifaMoversPage() {
               </p>
             </div>
 
-            <div className="lg:col-span-6 bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
+            <div className="lg:col-span-6 bg-[#F2F2F2] p-6 sm:p-8 space-y-4 border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                   What to expect from professional movers
                 </h2>

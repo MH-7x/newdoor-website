@@ -277,13 +277,13 @@ export default function PalmJumeirahMoversPage() {
           </DataTable>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
-            <p className="bg-[#F2F2F2] border-l-4 border-[#191919] p-5">
+            <p className="bg-[#F2F2F2] p-5 border border-[#DFE1E4]">
               Sunday rules differ between Nakheel&apos;s own pages, and
               move-outs can have shorter hours. Check both with community
               management before you book a truck. Your building may add its own
               form too.
             </p>
-            <p className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-5">
+            <p className="bg-[#F2F2F2] p-5 border border-[#DFE1E4]">
               The published community rules also let commercial vehicles stay
               for up to four hours for a delivery or service. A full villa takes
               longer than that, so ask how the limit applies to your permit.
@@ -348,7 +348,7 @@ export default function PalmJumeirahMoversPage() {
                 </span>
               </li>
             </ul>
-            <p className="border-l-4 border-[#FFAD2B] pl-4 text-white">
+            <p className="text-white bg-[#242424] border border-[#333333] p-4">
               NewDoor is a moving company in Al Quoz, open since 2012, with its
               own trade licence and insurance. We have more than 10 workers and
               more than five trucks.
@@ -465,7 +465,7 @@ export default function PalmJumeirahMoversPage() {
             </div>
           </div>
 
-          <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 max-w-4xl space-y-3">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 max-w-4xl space-y-3 border border-[#DFE1E4]">
             <h2 className="text-2xl font-bold text-[#191919]">
                 Living on the crescent
               </h2>

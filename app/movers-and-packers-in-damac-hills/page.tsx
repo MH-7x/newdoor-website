@@ -180,7 +180,7 @@ export default function DamacHillsMoversPage() {
       {/* Damac Hills or Damac Hills 2 + Community management */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-b border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
-          <div className="lg:col-span-5 bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose self-start">
+          <div className="lg:col-span-5 bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-4 nd-prose self-start">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Damac Hills or Damac Hills 2?
               </h2>

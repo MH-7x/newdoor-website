@@ -260,21 +260,21 @@ export default function MiraMoversPage() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#F2F2F2] p-6 border border-[#DFE1E4]">
               <p>
                 <strong className="text-[#191919]">A few days before:</strong>{" "}
                 park outside and clear it. Sort what is already there into keep,
                 give away and throw away.
               </p>
             </div>
-            <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#F2F2F2] p-6 border border-[#DFE1E4]">
               <p>
                 <strong className="text-[#191919]">While packing:</strong> carry
                 finished boxes to the garage and stack them by room. The house
                 stays usable, and loading becomes much faster.
               </p>
             </div>
-            <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6">
+            <div className="bg-[#F2F2F2] p-6 border border-[#DFE1E4]">
               <p>
                 <strong className="text-[#191919]">On the day:</strong> the
                 boxes go straight from the garage to the truck, while another
@@ -620,7 +620,7 @@ export default function MiraMoversPage() {
           </div>
 
           {/* Why use NewDoor */}
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 space-y-4 max-w-4xl nd-prose">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-4 max-w-4xl nd-prose border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why use NewDoor&apos;s villa movers in Mira?
               </h2>

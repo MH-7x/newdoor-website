@@ -262,7 +262,7 @@ export default function NadAlShebaMoversPage() {
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-7 space-y-5">
-              <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 space-y-2">
+              <div className="bg-white border border-[#DFE1E4] p-6 space-y-2">
                 <h3 className="text-xl font-bold text-[#191919]">The majlis</h3>
                 <p>
                   Majlis seating is often made to measure and fixed in long
@@ -273,7 +273,7 @@ export default function NadAlShebaMoversPage() {
                 </p>
               </div>
 
-              <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#191919] p-6 space-y-2">
+              <div className="bg-white border border-[#DFE1E4] p-6 space-y-2">
                 <h3 className="text-xl font-bold text-[#191919]">
                   Two kitchens
                 </h3>
@@ -285,7 +285,7 @@ export default function NadAlShebaMoversPage() {
                 </p>
               </div>
 
-              <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 space-y-2">
+              <div className="bg-white border border-[#DFE1E4] p-6 space-y-2">
                 <h3 className="text-xl font-bold text-[#191919]">
                   Staff rooms and stores
                 </h3>
@@ -387,7 +387,7 @@ export default function NadAlShebaMoversPage() {
           </div>
 
           <div className="lg:col-span-5">
-            <div className="border-l-4 border-b-4 border-[#FFAD2B]">
+            <div className="border-4 border-[#2E2E2E]">
               <ContentImage
                 src={storageImg}
                 alt="Wrapped sofas, stacked boxes and covered chairs arranged on pallets in a clean indoor storage unit"
@@ -534,7 +534,7 @@ export default function NadAlShebaMoversPage() {
       {/* Working with a team you can check */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#191919] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 lg:p-10 space-y-4 max-w-4xl border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Working with a team you can check
               </h2>

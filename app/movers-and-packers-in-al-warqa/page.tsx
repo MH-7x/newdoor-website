@@ -646,7 +646,7 @@ export default function AlWarqaMoversPage() {
       {/* Why families choose NewDoor + Before you hand back the old keys */}
       <section className="py-12 md:py-16 bg-[#F2F2F2] border-t border-[#DFE1E4]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8">
-          <div className="lg:col-span-7 bg-white border-l-4 border-[#191919] p-6 sm:p-8 space-y-4">
+          <div className="lg:col-span-7 bg-white p-6 sm:p-8 space-y-4 border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 Why families choose NewDoor for shifting in Al Warqa
               </h2>

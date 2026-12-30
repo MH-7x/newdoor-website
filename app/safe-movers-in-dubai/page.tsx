@@ -436,7 +436,7 @@ export default function SafeMoversPage() {
             </div>
           </div>
 
-          <div className="bg-white border-l-4 border-[#FFAD2B] border border-[#DFE1E4] p-6 sm:p-8 max-w-4xl space-y-4">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 max-w-4xl space-y-4">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 How much does it cost to move a safe?
               </h2>

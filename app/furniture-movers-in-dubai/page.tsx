@@ -207,7 +207,7 @@ export default function FurnitureMoversPage() {
       {/* When you need furniture movers & Our furniture moving services */}
       <section className="py-12 md:py-16 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-          <div className="bg-[#F2F2F2] border-l-4 border-[#FFAD2B] p-6 sm:p-8 space-y-4 nd-prose">
+          <div className="bg-[#F2F2F2] p-6 sm:p-8 space-y-4 nd-prose border border-[#DFE1E4]">
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919]">
                 When you need furniture movers, not a full moving service
               </h2>

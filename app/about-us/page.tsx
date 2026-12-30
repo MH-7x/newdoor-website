@@ -98,7 +98,7 @@ export default function AboutUsPage() {
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 preload
               />
-              <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-6 bg-[#FFAD2B] text-[#191919] px-6 py-4 shadow-md border-l-4 border-[#191919]">
+              <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-6 bg-[#FFAD2B] text-[#191919] px-6 py-4 shadow-md">
                 <p className="text-2xl font-bold leading-none font-[family-name:var(--font-heading)]">
                   Since 2012
                 </p>
@@ -231,7 +231,7 @@ export default function AboutUsPage() {
             </p>
           </div>
 
-          <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-6 sm:p-8 space-y-3">
+          <div className="bg-white border border-[#DFE1E4] p-6 sm:p-8 space-y-3">
             <h2 className="text-2xl font-bold text-[#191919]">
                 Where to find us
               </h2>

@@ -17,6 +17,7 @@ import {
   PhoneIcon,
   WhatsAppIcon,
   CheckIcon,
+  ChevronDownIcon,
   BrandBoxIcon,
   BrandSofaIcon,
   BrandToolsIcon,
@@ -36,6 +37,7 @@ export const metadata = buildPageMetadata({
   description:
     "Movers and packers in Dubai for homes, villas and offices. See starting prices from AED 683, how a move works, and book a free site visit with NewDoor.",
   canonical: `${SITE_URL}/`,
+  ogType: "website",
   ogImage:
     `${SITE_URL}/images/movers-packers-dubai-apartment-loading.webp`,
   ogImageAlt:
@@ -155,6 +157,7 @@ export default function HomePage() {
             alt="Two movers in orange shirts load a blanket-wrapped sofa into a truck outside a Dubai apartment building"
             fill
             sizes="100vw"
+            quality={65}
             preload
             fetchPriority="high"
             className="object-cover opacity-35"
@@ -173,7 +176,7 @@ export default function HomePage() {
 
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-16 sm:pt-12 sm:pb-24 lg:pt-16 lg:pb-28">
           <div className="max-w-3xl space-y-5">
-            <h1 className="inline-block bg-white text-[#191919] px-4 py-3 sm:px-6 sm:py-4 text-[28px] sm:text-4xl lg:text-[50px] font-bold leading-[1.1] border-l-[6px] border-[#FFAD2B]">
+            <h1 className="inline-block bg-white text-[#191919] px-4 py-3 sm:px-6 sm:py-4 text-[28px] sm:text-4xl lg:text-[50px] font-bold leading-[1.1]">
               Movers and Packers in Dubai for Homes, Villas and Offices
             </h1>
 
@@ -193,27 +196,17 @@ export default function HomePage() {
 
             <div className="pt-2 flex flex-wrap gap-3">
               <a
-                href={PHONE_HREF}
-                className="inline-flex items-center justify-center gap-2 bg-[#FFAD2B] text-[#191919] hover:bg-[#E8991A] transition-colors font-semibold text-base px-6 min-h-[52px]"
-              >
-                <PhoneIcon className="w-5 h-5" />
-                <span>Call {PHONE_DISPLAY}</span>
-              </a>
-              <a
                 href="#get-a-quote"
-                className="inline-flex items-center justify-center border-2 border-[#FFAD2B] text-[#FFAD2B] hover:bg-[#FFAD2B] hover:text-[#191919] transition-colors font-semibold text-base px-6 min-h-[52px]"
+                className="inline-flex items-center justify-center bg-[#FFAD2B] text-[#191919] hover:bg-[#E8991A] transition-colors font-semibold text-base px-7 min-h-[52px]"
               >
                 Get a Quote
               </a>
-              <a
-                href={WHATSAPP_HREF}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 bg-[#0F766B] text-white hover:bg-[#0B5C53] transition-colors font-semibold text-base px-6 min-h-[52px]"
+              <Link
+                href="/services"
+                className="inline-flex items-center justify-center border-2 border-[#FFAD2B] text-[#FFAD2B] hover:bg-[#FFAD2B] hover:text-[#191919] transition-colors font-semibold text-base px-7 min-h-[52px]"
               >
-                <WhatsAppIcon className="w-5 h-5" />
-                <span>WhatsApp Us</span>
-              </a>
+                Our Services
+              </Link>
             </div>
           </div>
         </div>
@@ -223,7 +216,7 @@ export default function HomePage() {
       <section className="relative z-10 -mt-8 sm:-mt-10 pb-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
-            <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#FFAD2B] p-5 sm:p-6 shadow-[0_8px_24px_rgba(25,25,25,0.08)] flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div className="bg-white border border-[#DFE1E4] p-5 sm:p-6 shadow-[0_8px_24px_rgba(25,25,25,0.08)] flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
               <div className="flex items-center gap-4">
                 <span className="w-12 h-12 bg-[#F2F2F2] text-[#191919] flex items-center justify-center shrink-0">
                   <PhoneIcon className="w-6 h-6" />
@@ -243,7 +236,7 @@ export default function HomePage() {
               </a>
             </div>
 
-            <div className="bg-white border border-[#DFE1E4] border-l-4 border-l-[#0F766B] p-5 sm:p-6 shadow-[0_8px_24px_rgba(25,25,25,0.08)] flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div className="bg-white border border-[#DFE1E4] p-5 sm:p-6 shadow-[0_8px_24px_rgba(25,25,25,0.08)] flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
               <div className="flex items-center gap-4">
                 <span className="w-12 h-12 bg-[#F2F2F2] text-[#0F766B] flex items-center justify-center shrink-0">
                   <WhatsAppIcon className="w-6 h-6" />
@@ -279,7 +272,7 @@ export default function HomePage() {
                 ratio="3:2"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
-              <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-6 bg-[#FFAD2B] text-[#191919] px-6 py-4 shadow-md border-l-4 border-[#191919]">
+              <div className="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:left-6 bg-[#FFAD2B] text-[#191919] px-6 py-4 shadow-md">
                 <p className="text-2xl font-bold leading-none font-[family-name:var(--font-heading)]">
                   Since 2012
                 </p>
@@ -307,21 +300,30 @@ export default function HomePage() {
                 crew and the vehicles after we know what you own and how we can
                 reach it.
               </p>
-              <p>
-                People who compare moving companies in Dubai usually want to
-                know three things: who will come to the door, what the price
-                covers, and who answers if something goes wrong. Our answers are
-                simple. Our own crew does the work, and one team leader is your
-                contact on the day. The quote lists every job you asked for.
-                NewDoor has its own trade licence and insurance, and you can ask
-                what the cover includes before you book.
-              </p>
-              <p>
-                We answer calls at all hours, and our crews can also work at
-                night. A night or early morning move suits office towers, shift
-                workers and buildings with busy lifts, as long as the building
-                allows it.
-              </p>
+              <details className="group pt-1">
+                <summary className="inline-flex items-center gap-2 bg-[#F2F2F2] hover:bg-[#191919] text-[#191919] hover:text-white border border-[#DFE1E4] hover:border-[#191919] px-5 min-h-[48px] font-semibold text-sm transition-colors cursor-pointer select-none">
+                  <span className="group-open:hidden">Read more</span>
+                  <span className="hidden group-open:inline">Show less</span>
+                  <ChevronDownIcon className="nd-chevron w-4 h-4 transition-transform" />
+                </summary>
+                <div className="mt-4 pt-4 border-t border-[#DFE1E4] space-y-4">
+                  <p>
+                    People who compare moving companies in Dubai usually want to
+                    know three things: who will come to the door, what the price
+                    covers, and who answers if something goes wrong. Our answers
+                    are simple. Our own crew does the work, and one team leader
+                    is your contact on the day. The quote lists every job you
+                    asked for. NewDoor has its own trade licence and insurance,
+                    and you can ask what the cover includes before you book.
+                  </p>
+                  <p>
+                    We answer calls at all hours, and our crews can also work at
+                    night. A night or early morning move suits office towers,
+                    shift workers and buildings with busy lifts, as long as the
+                    building allows it.
+                  </p>
+                </div>
+              </details>
             </div>
           </div>
         </div>
@@ -1008,28 +1010,28 @@ export default function HomePage() {
             <h2 className="text-2xl sm:text-3xl font-bold text-[#191919] leading-tight">
                 A simple plan for the last two weeks
               </h2>
-            <ul className="space-y-3.5">
-              <li className="border-l-4 border-[#FFAD2B] pl-4">
+            <ul className="space-y-3">
+              <li className="bg-white border border-[#DFE1E4] p-4">
                 <strong className="text-[#191919]">Two weeks before:</strong>{" "}
                 confirm the date, ask for the building permit and book the lift.
                 Give away what you do not want to move.
               </li>
-              <li className="border-l-4 border-[#FFAD2B] pl-4">
+              <li className="bg-white border border-[#DFE1E4] p-4">
                 <strong className="text-[#191919]">One week before:</strong>{" "}
                 pack books, spare bedding and anything seasonal. Use up food in
                 the freezer.
               </li>
-              <li className="border-l-4 border-[#FFAD2B] pl-4">
+              <li className="bg-white border border-[#DFE1E4] p-4">
                 <strong className="text-[#191919]">Three days before:</strong>{" "}
                 arrange the electricity and water for both homes. Send us photos
                 of any item you forgot to mention.
               </li>
-              <li className="border-l-4 border-[#FFAD2B] pl-4">
+              <li className="bg-white border border-[#DFE1E4] p-4">
                 <strong className="text-[#191919]">The day before:</strong>{" "}
                 defrost the freezer, empty the washing machine and pack one bag
                 for the first night.
               </li>
-              <li className="border-l-4 border-[#FFAD2B] pl-4">
+              <li className="bg-white border border-[#DFE1E4] p-4">
                 <strong className="text-[#191919]">Moving day:</strong> keep
                 keys, phones, chargers and documents with you, not in the truck.
               </li>
