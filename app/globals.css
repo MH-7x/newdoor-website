@@ -182,6 +182,15 @@ details[open] > summary .nd-chevron {
   scrollbar-color: #FFAD2B #2E2E2E;
 }
 
+/* Reveal streamed Suspense quote status modal when JavaScript is disabled */
+@layer base {
+  @media (scripting: none) {
+    div[hidden]:has(#quote-status-popup) {
+      display: block !important;
+    }
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html,
   .nd-scroll-rail,

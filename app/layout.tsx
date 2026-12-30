@@ -1,8 +1,10 @@
 import type { Metadata, Viewport } from "next";
+import { Suspense } from "react";
 import { Fira_Sans, Kumbh_Sans } from "next/font/google";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { FloatingActions } from "@/components/FloatingActions";
+import { QuoteStatusModal } from "@/components/QuoteStatusModal";
 import { JsonLd } from "@/components/JsonLd";
 import {
   DEFAULT_OG_IMAGE,
@@ -77,6 +79,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </main>
         <SiteFooter />
         <FloatingActions />
+        <Suspense fallback={null}>
+          <QuoteStatusModal />
+        </Suspense>
       </body>
     </html>
   );

@@ -207,6 +207,25 @@ export function CheckIcon({ className = "w-4 h-4" }: IconProps) {
   );
 }
 
+export function AlertIcon({ className = "w-5 h-5" }: IconProps) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2.2"
+      strokeLinecap="square"
+      strokeLinejoin="miter"
+      aria-hidden="true"
+      className={className}
+    >
+      <path d="M12 8v5" />
+      <path d="M12 16.5h.01" />
+      <rect x="3" y="3" width="18" height="18" />
+    </svg>
+  );
+}
+
 export function StarIcon({ className = "w-4 h-4" }: IconProps) {
   return (
     <svg
