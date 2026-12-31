@@ -7,6 +7,7 @@ import {
   PhoneIcon,
   WhatsAppIcon,
 } from "@/components/Icons";
+import { QuoteTracker } from "@/components/QuoteTracker";
 import { PHONE_DISPLAY, PHONE_HREF, WHATSAPP_HREF } from "@/lib/site";
 
 function getErrorCopy(code: string): string {
@@ -36,7 +37,8 @@ export async function QuoteStatusModal() {
     return null;
   }
 
-  const isSuccess = status === "sent";
+  const leadId = status.startsWith("sent:") ? status.slice(5) : null;
+  const isSuccess = status === "sent" || leadId !== null;
   const errorCode = status.startsWith("error:") ? status.slice(6) : "send";
 
   return (
@@ -47,6 +49,8 @@ export async function QuoteStatusModal() {
       aria-labelledby="quote-status-heading"
       className="fixed inset-0 z-50 flex items-center justify-center p-4"
     >
+      {leadId && <QuoteTracker id={leadId} />}
+
       {/* Clickable dark backdrop (closes popup without client JS) */}
       <form action={dismissQuoteStatus} className="fixed inset-0">
         <button

@@ -492,5 +492,9 @@ export async function submitQuote(formData: FormData): Promise<void> {
     );
   }
 
-  await setQuoteStatusCookie(sentOk ? "sent" : "error:send");
+  // The ID lets QuoteTracker count each real request once. The honeypot path
+  // above sets plain "sent", so spam bots are never counted.
+  await setQuoteStatusCookie(
+    sentOk ? `sent:${crypto.randomUUID()}` : "error:send"
+  );
 }
