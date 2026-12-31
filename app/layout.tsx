@@ -14,6 +14,7 @@ import {
   SITEWIDE_JSON_LD,
 } from "@/lib/site";
 import "./globals.css";
+import GTM from "@/components/GTM";
 
 const firaSans = Fira_Sans({
   subsets: ["latin"],
@@ -69,6 +70,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en-AE"
       className={`${firaSans.variable} ${kumbhSans.variable} h-full antialiased`}
     >
+      <GTM />
       <body className="min-h-full flex flex-col bg-white text-[#5F6367]">
         <a
           href="#main-content"
